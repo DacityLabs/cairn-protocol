@@ -47,9 +47,9 @@ jobs:
           solc-select install 0.8.24
           solc-select use 0.8.24
 
-      - name: Run Slither on Production Contracts
+      - name: Run Slither on Production Contracts (Fail on High Severity)
         working-directory: contracts
-        run: slither . --filter-paths "lib/|test/|script/" --exclude-informational --exclude-low || true
+        run: slither . --filter-paths "lib/|test/|script/" --exclude-informational --exclude-low --fail-high
 
   formal-verification-halmos:
     name: Halmos Symbolic Formal Verification

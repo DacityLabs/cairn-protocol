@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://yields.llama.fi/pools",
+    "fetched_utc": "2026-12-11T17:02:26.312468+00:00",
+    "bytes": 10304088,
+    "sha256": "9f389f38a10e25db254a8abf034cf82d02ea70568851356536fd21634b87bb34"
+  },
+  {
+    "url": "https://blue-api.morpho.org/graphql",
+    "fetched_utc": "2026-12-11T17:02:27.135181+00:00",
+    "bytes": 87099,
+    "sha256": "1e9f7f2af2dda0500688f7307fa8a185efdc4a8fff2c3cd986354954f3080af0"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/8276be38-acc6-4005-ab0d-62680f49f4df",
+    "fetched_utc": "2026-12-11T17:02:27.232860+00:00",
+    "bytes": 31139,
+    "sha256": "71705ed266df779265f72d4258d66cd64f1f4dba0e78167240ce801023c1ed58"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/e0672197-9f3e-4414-bca5-e6b4c90aa469",
+    "fetched_utc": "2026-12-11T17:02:27.494119+00:00",
+    "bytes": 142794,
+    "sha256": "7e307546d15f121a770691738f20bb200f9ba99f7e0a82d519bcb672e774dd98"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/ba68527f-8ec2-4c55-827a-8f4673ae047c",
+    "fetched_utc": "2026-12-11T17:02:27.743240+00:00",
+    "bytes": 58482,
+    "sha256": "d3583aedbca814dc2f8a2b7e28eb23945dd7917f34030e250d20e8018fd16765"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/70267deb-6203-537d-b013-c861e063419c",
+    "fetched_utc": "2026-12-11T17:02:27.982888+00:00",
+    "bytes": 13931,
+    "sha256": "7db68c32c23fd8610ac20d83380f51fdb46af25186344651d7cbe131bf1b3ea3"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/df7ccfd1-2642-4d79-851a-a5b07d9b8a97",
+    "fetched_utc": "2026-12-11T17:02:28.810558+00:00",
+    "bytes": 58384,
+    "sha256": "bb906499b5987ba3788974c023d4dfed2db80cddf9fefc481c8db9a9709c505c"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/81ae8812-f04f-4f6e-9d71-ee5778f3a178",
+    "fetched_utc": "2026-12-11T17:02:29.801602+00:00",
+    "bytes": 142298,
+    "sha256": "0b6dc83689dfb888722d53c5601b21643fbaf69e9a58f9248f891df8004e6a50"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/0a2b0036-c8a3-5654-92d0-95f04abc1591",
+    "fetched_utc": "2026-12-11T17:02:30.412552+00:00",
+    "bytes": 2347,
+    "sha256": "6e44d5c36654fcd5b574937f2940ceb5794043f4b37a412dde03f785f4260525"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/7e0661bf-8cf3-45e6-9424-31916d4c7b84",
+    "fetched_utc": "2026-12-11T17:02:30.767195+00:00",
+    "bytes": 158879,
+    "sha256": "7f1ff2a492710edfa892ebdb4217d631ff3da801b747196799d68b5cb7ee9876"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/097b18e2-9232-4c44-bd2e-502de4ba889e",
+    "fetched_utc": "2026-12-11T17:02:31.505050+00:00",
+    "bytes": 27147,
+    "sha256": "ec9dba540eb335b5b46cc0d71341c34b2233f098b90f5a634172cd9d59a94ab4"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/82469f6f-951d-4578-b47e-fb4df326f059",
+    "fetched_utc": "2026-12-11T17:02:32.330536+00:00",
+    "bytes": 33351,
+    "sha256": "bb86f0a996fbe8fa6a629df9593db3a11dd7ca02f5ad90f441743c89acca762a"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/a5fab52f-73fa-4f44-9c09-9af1eb20996c",
+    "fetched_utc": "2026-12-11T17:02:33.036136+00:00",
+    "bytes": 109120,
+    "sha256": "81ffb950a42aee0c5ab65630fff0986a1c3e2e9a827083a9f1eb86f4d7e25709"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/832c94db-4948-4f14-aa65-af6e737d984e",
+    "fetched_utc": "2026-12-11T17:02:33.898839+00:00",
+    "bytes": 58309,
+    "sha256": "9bc1e0337db2f0e99de50a208e61db20a9632f63aff5e90f72d1dde991bd160c"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/79788d49-3f2f-4dd3-ac58-50c191486b6f",
+    "fetched_utc": "2026-12-11T17:02:34.712064+00:00",
+    "bytes": 38138,
+    "sha256": "4def703d960225d10eb0be6beaccbfa06df112d863d46998bbd2ba70193a0707"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/ae3397ed-1f0f-4aa4-ab62-44413ea8cd9e",
+    "fetched_utc": "2026-12-11T17:02:35.806098+00:00",
+    "bytes": 160064,
+    "sha256": "946dc0c5856e8ffddf1c5c34221c752d245ba441cae96edfe097bed7846b7e05"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/ca125e22-b9c3-5422-b8e2-49e104121f77",
+    "fetched_utc": "2026-12-11T17:02:36.208805+00:00",
+    "bytes": 3711,
+    "sha256": "d75fdbe1167a5ace010ddbf65051cc6436fd073b08b82bb11b2d7863a5bc5559"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/7820bd3c-461a-4811-9f0b-1d39c1503c3f",
+    "fetched_utc": "2026-12-11T17:02:37.083959+00:00",
+    "bytes": 77917,
+    "sha256": "72b189078d0878418e40f819b3ebd5e54e5e00eebb83e4bef794f7c1f281102a"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/7372edda-f07f-4598-83e5-4edec48c4039",
+    "fetched_utc": "2026-12-11T17:02:38.279565+00:00",
+    "bytes": 119444,
+    "sha256": "72be611949fbc854ee321de30bd35f90b0f069bb5b7fe1190a26b1975afe15b6"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/92a97f48-005e-4819-a838-f442ea92c401",
+    "fetched_utc": "2026-12-11T17:02:39.114641+00:00",
+    "bytes": 57941,
+    "sha256": "cc858b2191ab02c92df8376a21e06a5fc1eecbca1d06caaad9f96052045a22bd"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/89c36167-17ae-571a-8adf-fca819b3a600",
+    "fetched_utc": "2026-12-11T17:02:39.831389+00:00",
+    "bytes": 13989,
+    "sha256": "bec277b6e19b157cca4bf70f106d64d0168a4693a0c01d995cc03a87836258fa"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/3e7c5e93-b741-573d-b699-22d823038e61",
+    "fetched_utc": "2026-12-11T17:02:40.623445+00:00",
+    "bytes": 13362,
+    "sha256": "0fb87007f513b11097357f46600b0538ecbb4d476ee7e4e6e3f40fb820441c38"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/1994cc35-a2b9-434e-b197-df6742fb5d81",
+    "fetched_utc": "2026-12-11T17:02:41.454048+00:00",
+    "bytes": 91725,
+    "sha256": "757619e31f22b0023c296372a9b6ef34862d8555d5545a12579414e96c636bcd"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/f03ea9e8-b17a-46f2-8a02-ff8486f939d2",
+    "fetched_utc": "2026-12-11T17:02:42.340905+00:00",
+    "bytes": 90846,
+    "sha256": "97a8142a3cc98e84e55b015168e2cc66ea97ee6c2ce2f28630fb15d3577d9cf3"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/ea721c71-9a61-481d-aa52-b0198f325c66",
+    "fetched_utc": "2026-12-11T17:02:43.203730+00:00",
+    "bytes": 83130,
+    "sha256": "a22f3388f8621691252d49d68103abd86eb1989d54fd3453fe125dccc8c879c1"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/0c8567f8-ba5b-41ad-80de-00a71895eb19",
+    "fetched_utc": "2026-12-11T17:02:44.271507+00:00",
+    "bytes": 156079,
+    "sha256": "094f46b17ca4763d71ed3d5150c6833f221c4fda22f52bf60151cc1f15427eb6"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/062ba2ef-c132-4989-8e67-0ea2ebd37888",
+    "fetched_utc": "2026-12-11T17:02:45.150701+00:00",
+    "bytes": 87390,
+    "sha256": "ca6f76943f4295004dd6f747e9bfdf9d2561cfb8bf06b424de7996ef167701d4"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/2f6ff86c-3d82-4cd9-8e7d-bc3eb3471493",
+    "fetched_utc": "2026-12-11T17:02:45.458933+00:00",
+    "bytes": 43800,
+    "sha256": "75c34cf1c2158c223f26c3554fe78f8f7b1b3555d991c203de7e60a9af374a04"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/4aa0a5d8-860a-4ca2-af92-69c99c6d98f2",
+    "fetched_utc": "2026-12-11T17:02:46.351166+00:00",
+    "bytes": 81007,
+    "sha256": "0857dffc5bbd3da5c6d33344f2d433fde10c6a7dcc6104cb726f48a60f7c7da4"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/d8c4eff5-c8a9-46fc-a888-057c4c668e72",
+    "fetched_utc": "2026-12-11T17:02:47.399681+00:00",
+    "bytes": 100315,
+    "sha256": "82e78b8584901fe6daa91fbd18e5d76576f26db8ac868c32e691d07b91eb0e5b"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/66985a81-9c51-46ca-9977-42b4fe7bc6df",
+    "fetched_utc": "2026-12-11T17:02:47.775785+00:00",
+    "bytes": 165274,
+    "sha256": "da84b4bcae93eaf63b45e8ffeb5030024765f15f6d8feceee2e4196412b08c53"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/aa70268e-4b52-42bf-a116-608b370f9501",
+    "fetched_utc": "2026-12-11T17:03:08.169927+00:00",
+    "bytes": 223005,
+    "sha256": "6e7208b93a73e87fe26c16b08374139f74b7e4e3ebd11ffbd53c959d3432f20b"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/29932dea-cd71-44c3-95bd-3e1525f4e3dd",
+    "fetched_utc": "2026-12-11T17:03:09.211796+00:00",
+    "bytes": 132648,
+    "sha256": "a5d63b1533e78f49e745e9b8dccf88a071448ccc242207d711288903fe95e202"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/7da72d09-56ca-4ec5-a45f-59114353e487",
+    "fetched_utc": "2026-12-11T17:03:10.233817+00:00",
+    "bytes": 243007,
+    "sha256": "f924bc2e0aca22c611f55b16bd0a204e77f0bad897a9e17b378711869dcc6295"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/4438dabc-7f0c-430b-8136-2722711ae663",
+    "fetched_utc": "2026-12-11T17:03:11.264138+00:00",
+    "bytes": 142366,
+    "sha256": "820159cc57280e93c42727325bf611773318bbb38b7f3afa1b0b4f071a18cc6e"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/931ea9be-5f4d-428e-beaf-205fc5b4e2b5",
+    "fetched_utc": "2026-12-11T17:03:11.501101+00:00",
+    "bytes": 58607,
+    "sha256": "fb48be47c1dc7801f574e9f455838cc4b9567626ebb7557447872b167ed5e351"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/71b34441-5a46-431b-a9b3-8c081cd0d74c",
+    "fetched_utc": "2026-12-11T17:03:11.744294+00:00",
+    "bytes": 58930,
+    "sha256": "1f0a2f1f55d2d638d741a168651d3a9b3ef7b6ffb308e274ab5d7223717658a8"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/747c1d2a-c668-4682-b9f9-296708a3dd90",
+    "fetched_utc": "2026-12-11T17:03:12.104986+00:00",
+    "bytes": 260987,
+    "sha256": "c7b4e3428a32b1d5330891c988cf5844ac5bebe61b5fb54e102ba67af343bfb6"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/46bd2bdf-6d92-4066-b482-e885ee172264",
+    "fetched_utc": "2026-12-11T17:03:12.475175+00:00",
+    "bytes": 154050,
+    "sha256": "922693518236ab2fe6012543c5620f129b246b6357c1ae5b163e64d553dcb157"
+  },
+  {
+    "url": "https://yields.llama.fi/chart/90bfb3c2-5d35-4959-a275-ba5085b08aa3",
+    "fetched_utc": "2026-12-11T17:03:13.529879+00:00",
+    "bytes": 199518,
+    "sha256": "9961cd3fc6260acb93d37f2e5bfa0733dfeb85dc9711fd89b9e246ad166c7ea1"
+  }
+]

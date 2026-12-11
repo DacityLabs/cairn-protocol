@@ -77,17 +77,23 @@ contract ERC4626Adapter is BaseAdapter {
                 );
                 return bps > MAX_ESTIMATED_APY_BPS ? MAX_ESTIMATED_APY_BPS : bps;
             }
-            return 0;
+            // ADV-04: Avoid flashing 0 bps across short 1h rounding/lumpy-rebase intervals; require >=24h flat
+            return elapsed >= 1 days ? 0 : cachedApyBps;
         }
         return cachedApyBps;
     }
 
-    /// @notice Refreshes the observed on-chain share-rate checkpoint.
-    function refreshRateCheckpoint() public {
+    /// @notice Refreshes the observed on-chain share-rate checkpoint (vault-restricted, ADV-04).
+    function refreshRateCheckpoint() external onlyVault {
+        _refreshRateCheckpoint();
+    }
+
+    function _refreshRateCheckpoint() internal {
         uint256 elapsed = block.timestamp - lastRateTimestamp;
         if (elapsed < MIN_RATE_WINDOW) return;
 
         uint256 cur = _currentShareRate();
+        if (cur == 0) return;
         if (lastShareRate > 0 && cur > lastShareRate) {
             uint256 bps = Math.mulDiv(
                 cur - lastShareRate,
@@ -95,17 +101,19 @@ contract ERC4626Adapter is BaseAdapter {
                 lastShareRate * elapsed
             );
             cachedApyBps = bps > MAX_ESTIMATED_APY_BPS ? MAX_ESTIMATED_APY_BPS : bps;
-        } else {
+            lastShareRate = cur;
+            lastRateTimestamp = block.timestamp;
+        } else if (elapsed >= 1 days) {
             cachedApyBps = 0;
+            lastShareRate = cur;
+            lastRateTimestamp = block.timestamp;
         }
-        lastShareRate = cur;
-        lastRateTimestamp = block.timestamp;
     }
 
     /// @inheritdoc IYieldAdapter
     function deposit(uint256 assets) external override onlyVault returns (uint256 deposited) {
         if (assets == 0) revert ZeroAmount();
-        refreshRateCheckpoint();
+        _refreshRateCheckpoint();
 
         IERC20(asset).safeTransferFrom(msg.sender, address(this), assets);
         IERC20(asset).forceApprove(address(targetVault), assets);
@@ -122,7 +130,7 @@ contract ERC4626Adapter is BaseAdapter {
     /// @inheritdoc IYieldAdapter
     function withdraw(uint256 assets) external override onlyVault returns (uint256 withdrawn) {
         if (assets == 0) revert ZeroAmount();
-        refreshRateCheckpoint();
+        _refreshRateCheckpoint();
 
         uint256 localIdle = IERC20(asset).balanceOf(address(this));
         if (localIdle >= assets) {
@@ -175,8 +183,11 @@ contract ERC4626Adapter is BaseAdapter {
 
     function _currentShareRate() internal view returns (uint256) {
         uint256 sampleShares = unitShares * 1e6;
-        uint256 assetsOut = targetVault.convertToAssets(sampleShares);
-        return Math.mulDiv(assetsOut, 1e30, sampleShares);
+        try targetVault.convertToAssets(sampleShares) returns (uint256 assetsOut) {
+            return Math.mulDiv(assetsOut, 1e30, sampleShares);
+        } catch {
+            return 0;
+        }
     }
 
     function _isProtectedToken(address token) internal view override returns (bool) {

@@ -1,0 +1,232 @@
+{
+  "captured_utc": "2026-12-11T17:19:23.958633+00:00",
+  "eth_blocks": {
+    "now": {
+      "block": 26608412,
+      "ts": 1797009419
+    },
+    "1d": {
+      "block": 26601240,
+      "ts": 1796923043
+    },
+    "7d": {
+      "block": 26558232,
+      "ts": 1796404667
+    },
+    "30d": {
+      "block": 26393122,
+      "ts": 1794417431
+    },
+    "90d": {
+      "block": 25962764,
+      "ts": 1789233323
+    }
+  },
+  "base_blocks": {
+    "now": {
+      "block": 69095264,
+      "ts": 1797009428
+    },
+    "1d": {
+      "block": 68663264,
+      "ts": 1796923028
+    },
+    "7d": {
+      "block": 66071264,
+      "ts": 1796404628
+    },
+    "30d": {
+      "block": 56135264,
+      "ts": 1794417428
+    },
+    "90d": {
+      "block": 51222067,
+      "ts": 1789233481
+    }
+  },
+  "protocols": [
+    {
+      "protocol": "Lido (wstETH)",
+      "chain": "Ethereum",
+      "address": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+      "method": "wstETH.stEthPerToken()",
+      "realized_apy_pct": {
+        "1d": 2.302,
+        "7d": 2.996,
+        "30d": 2.615,
+        "90d": 2.555
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 2.275,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 2.59,
+        "lido_api_7d_sma_pct": 2.953,
+        "lido_api_last_apr_pct": 2.276
+      },
+      "rate_now": "1251631558898765838"
+    },
+    {
+      "protocol": "Ether.fi (weETH)",
+      "chain": "Ethereum",
+      "address": "0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee",
+      "method": "weETH.getRate()",
+      "realized_apy_pct": {
+        "1d": 2.481,
+        "7d": 3.599,
+        "30d": 2.678,
+        "90d": 2.531
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 3.477,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 2.562
+      },
+      "rate_now": "1110331337300172647"
+    },
+    {
+      "protocol": "Stader (ETHx)",
+      "chain": "Ethereum",
+      "address": "0xcf5EA1b38380f6aF39068375516Daf40Ed70D299",
+      "method": "StakePoolsManager.getExchangeRate()",
+      "realized_apy_pct": {
+        "1d": 2.288,
+        "7d": 2.273,
+        "30d": 2.13,
+        "90d": 2.367
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 2.248,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 2.112
+      },
+      "rate_now": "1103373103429967215"
+    },
+    {
+      "protocol": "Aave V3 Ethereum (USDC)",
+      "chain": "Ethereum",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "method": "AaveV3Pool.getReserveData(USDC).liquidityIndex",
+      "realized_apy_pct": {
+        "1d": 3.338,
+        "7d": 3.25,
+        "30d": 3.612,
+        "90d": 3.997
+      },
+      "spot_or_advertised": {
+        "aave_spot_apr_pct": 3.337,
+        "aave_spot_apy_pct": 3.394,
+        "defillama_apyBase_pct": 3.357,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 3.561
+      },
+      "rate_now": "1196897644007883458275664771"
+    },
+    {
+      "protocol": "Aave V3 Base (USDC)",
+      "chain": "Base",
+      "address": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
+      "method": "AaveV3Pool.getReserveData(USDC).liquidityIndex",
+      "realized_apy_pct": {
+        "1d": 3.286,
+        "7d": 3.235,
+        "30d": 4.557,
+        "90d": 4.422
+      },
+      "spot_or_advertised": {
+        "aave_spot_apr_pct": 3.229,
+        "aave_spot_apy_pct": 3.282,
+        "defillama_apyBase_pct": 3.225,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 4.494
+      },
+      "rate_now": "1157771892457062248115671173"
+    },
+    {
+      "protocol": "Morpho Gauntlet Prime Base (gtUSDCp)",
+      "chain": "Base",
+      "address": "0xeE8F4eC5672F09119b96Ab6fB59C27E1b7e44b61",
+      "method": "ERC4626.convertToAssets(1e24)",
+      "realized_apy_pct": {
+        "1d": 4.278,
+        "7d": 4.471,
+        "30d": 4.589,
+        "90d": 4.745
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 4.32,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 4.605,
+        "morpho_fee_pct": 0,
+        "morpho_spot_gross_apy_pct": 3.663,
+        "morpho_spot_net_ex_rew_pct": 3.663,
+        "morpho_spot_net_incl_rew_pct": 3.663,
+        "morpho_avgNetApy_pct": 4.34
+      },
+      "rate_now": "1123783789637"
+    },
+    {
+      "protocol": "Morpho Spark Base (sparkUSDC)",
+      "chain": "Base",
+      "address": "0x7BfA7C4f149E7415b73bdeDfe609237e29CBF34A",
+      "method": "ERC4626.convertToAssets(1e24)",
+      "realized_apy_pct": {
+        "1d": 3.843,
+        "7d": 4.249,
+        "30d": 4.189,
+        "90d": 4.282
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 3.879,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 4.201,
+        "morpho_fee_pct": 10.0,
+        "morpho_spot_gross_apy_pct": 3.661,
+        "morpho_spot_net_ex_rew_pct": 3.289,
+        "morpho_spot_net_incl_rew_pct": 3.289,
+        "morpho_avgNetApy_pct": 3.901
+      },
+      "rate_now": "1089915441767"
+    },
+    {
+      "protocol": "Fluid Lending Base (fUSDC)",
+      "chain": "Base",
+      "address": "0xf42f5795D9ac7e9D757dB633D693cD548Cfd9169",
+      "method": "ERC4626.convertToAssets(1e12)",
+      "realized_apy_pct": {
+        "1d": 5.269,
+        "7d": 5.359,
+        "30d": 5.209,
+        "90d": 4.944
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 5.15,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 5.072
+      },
+      "rate_now": "1146456192511"
+    },
+    {
+      "protocol": "Morpho Steakhouse USDC (steakUSDC)",
+      "chain": "Base",
+      "address": "0xbeeF010f9cb27031ad51e3333f9aF9C6B1228183",
+      "method": "ERC4626.convertToAssets(1e24)",
+      "realized_apy_pct": {
+        "1d": 3.192,
+        "7d": 3.525,
+        "30d": 3.478,
+        "90d": 3.556
+      },
+      "spot_or_advertised": {
+        "defillama_apyBase_pct": 4.311,
+        "defillama_apyReward_pct": 0,
+        "defillama_apyMean30d_pct": 4.692,
+        "morpho_fee_pct": 25.0,
+        "morpho_spot_gross_apy_pct": 3.663,
+        "morpho_spot_net_ex_rew_pct": 2.735,
+        "morpho_spot_net_incl_rew_pct": 2.735,
+        "morpho_avgNetApy_pct": 3.24
+      },
+      "rate_now": "1110604812989"
+    }
+  ]
+}
