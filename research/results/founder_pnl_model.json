@@ -1,0 +1,173 @@
+{
+  "Bear (4.2% Gross)": [
+    {
+      "tvl": 100000,
+      "gross_fee": 336.0,
+      "dist_share": 0.0,
+      "proto_rev": 336.0,
+      "opex": 10000,
+      "ebt": -9664.0,
+      "tax": 0.0,
+      "net_profit": -9664.0,
+      "margin_pct": -2876.2
+    },
+    {
+      "tvl": 1000000,
+      "gross_fee": 3360.0,
+      "dist_share": 168.0,
+      "proto_rev": 3192.0,
+      "opex": 22000,
+      "ebt": -18808.0,
+      "tax": 0.0,
+      "net_profit": -18808.0,
+      "margin_pct": -589.2
+    },
+    {
+      "tvl": 10000000,
+      "gross_fee": 33600.0,
+      "dist_share": 4032.0,
+      "proto_rev": 29568.0,
+      "opex": 61000,
+      "ebt": -31432.0,
+      "tax": 0.0,
+      "net_profit": -31432.0,
+      "margin_pct": -106.3
+    },
+    {
+      "tvl": 100000000,
+      "gross_fee": 336000.0,
+      "dist_share": 60480.0,
+      "proto_rev": 275520.0,
+      "opex": 209000,
+      "ebt": 66520.0,
+      "tax": 16630.0,
+      "net_profit": 49890.0,
+      "margin_pct": 18.1
+    },
+    {
+      "tvl": 1000000000,
+      "gross_fee": 3360000.0,
+      "dist_share": 739200.0,
+      "proto_rev": 2620800.0,
+      "opex": 780000,
+      "ebt": 1840800.0,
+      "tax": 460200.0,
+      "net_profit": 1380600.0,
+      "margin_pct": 52.7
+    }
+  ],
+  "Base (5.5% Gross)": [
+    {
+      "tvl": 100000,
+      "gross_fee": 440.0,
+      "dist_share": 0.0,
+      "proto_rev": 440.0,
+      "opex": 10000,
+      "ebt": -9560.0,
+      "tax": 0.0,
+      "net_profit": -9560.0,
+      "margin_pct": -2172.7
+    },
+    {
+      "tvl": 1000000,
+      "gross_fee": 4400.0,
+      "dist_share": 220.0,
+      "proto_rev": 4180.0,
+      "opex": 22000,
+      "ebt": -17820.0,
+      "tax": 0.0,
+      "net_profit": -17820.0,
+      "margin_pct": -426.3
+    },
+    {
+      "tvl": 10000000,
+      "gross_fee": 44000.0,
+      "dist_share": 5280.0,
+      "proto_rev": 38720.0,
+      "opex": 61000,
+      "ebt": -22280.0,
+      "tax": 0.0,
+      "net_profit": -22280.0,
+      "margin_pct": -57.5
+    },
+    {
+      "tvl": 100000000,
+      "gross_fee": 440000.0,
+      "dist_share": 79200.0,
+      "proto_rev": 360800.0,
+      "opex": 209000,
+      "ebt": 151800.0,
+      "tax": 37950.0,
+      "net_profit": 113850.0,
+      "margin_pct": 31.6
+    },
+    {
+      "tvl": 1000000000,
+      "gross_fee": 4400000.0,
+      "dist_share": 968000.0,
+      "proto_rev": 3432000.0,
+      "opex": 780000,
+      "ebt": 2652000.0,
+      "tax": 663000.0,
+      "net_profit": 1989000.0,
+      "margin_pct": 58.0
+    }
+  ],
+  "Bull (8.0% Gross)": [
+    {
+      "tvl": 100000,
+      "gross_fee": 640.0,
+      "dist_share": 0.0,
+      "proto_rev": 640.0,
+      "opex": 10000,
+      "ebt": -9360.0,
+      "tax": 0.0,
+      "net_profit": -9360.0,
+      "margin_pct": -1462.5
+    },
+    {
+      "tvl": 1000000,
+      "gross_fee": 6400.0,
+      "dist_share": 320.0,
+      "proto_rev": 6080.0,
+      "opex": 22000,
+      "ebt": -15920.0,
+      "tax": 0.0,
+      "net_profit": -15920.0,
+      "margin_pct": -261.8
+    },
+    {
+      "tvl": 10000000,
+      "gross_fee": 64000.0,
+      "dist_share": 7680.0,
+      "proto_rev": 56320.0,
+      "opex": 61000,
+      "ebt": -4680.0,
+      "tax": 0.0,
+      "net_profit": -4680.0,
+      "margin_pct": -8.3
+    },
+    {
+      "tvl": 100000000,
+      "gross_fee": 640000.0,
+      "dist_share": 115200.0,
+      "proto_rev": 524800.0,
+      "opex": 209000,
+      "ebt": 315800.0,
+      "tax": 78950.0,
+      "net_profit": 236850.0,
+      "margin_pct": 45.1
+    },
+    {
+      "tvl": 1000000000,
+      "gross_fee": 6400000.0,
+      "dist_share": 1408000.0,
+      "proto_rev": 4992000.0,
+      "opex": 780000,
+      "ebt": 4212000.0,
+      "tax": 1053000.0,
+      "net_profit": 3159000.0,
+      "margin_pct": 63.3
+    }
+  ]
+}

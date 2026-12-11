@@ -1,0 +1,27 @@
+# Foundry & Solidity
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+contracts/lcov.info
+*.sol.json
+
+# Environment & Secrets (NEVER commit private keys or RPC keys)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+dist/
+.DS_Store
+
+# Monitoring & Local Runtime
+*.log
+*.sqlite
+tmp/

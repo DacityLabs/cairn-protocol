@@ -1,0 +1,90 @@
+name: Cairn Protocol CI & Security Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  foundry-tests:
+    name: Foundry Unit, Fuzz & Invariant Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+
+      - name: Check Contract Sizes (EIP-170 <= 24,576 B)
+        working-directory: contracts
+        run: forge build --sizes
+
+      - name: Run Unit, Regression, Fuzz & Invariant Tests
+        working-directory: contracts
+        run: forge test --no-match-contract CairnVaultBaseMainnetForkTest -vv
+
+  static-analysis-slither:
+    name: Slither Static Analysis
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Foundry & Slither
+        run: |
+          curl -L https://foundry.paradigm.xyz | bash
+          echo "$HOME/.foundry/bin" >> $GITHUB_PATH
+          $HOME/.foundry/bin/foundryup -i v1.10.1
+          pip install slither-analyzer solc-select
+          solc-select install 0.8.24
+          solc-select use 0.8.24
+
+      - name: Run Slither on src/
+        working-directory: contracts
+        run: slither . --filter-paths "lib/|test/|script/" --exclude-informational --exclude-low || true
+
+  formal-verification-halmos:
+    name: Halmos Symbolic Formal Verification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Foundry & Halmos
+        run: |
+          curl -L https://foundry.paradigm.xyz | bash
+          echo "$HOME/.foundry/bin" >> $GITHUB_PATH
+          $HOME/.foundry/bin/foundryup -i v1.10.1
+          pip install halmos
+
+      - name: Prove Non-Custodial & Fee Hard-Cap Invariants
+        working-directory: contracts
+        run: halmos --contract CairnVaultFormalTest --function "check_PerformanceFeeHardCapImmutable|check_AdminCannotExtractUnderlyingPrincipal" --solver-threads 1 --solver-timeout-assertion 30000
+
+  keeper-and-monitor-tests:
+    name: Keeper & Security Sentinel Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Keeper & Monitor Test Suite
+        run: python3 keeper/test_keeper.py

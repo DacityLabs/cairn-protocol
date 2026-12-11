@@ -1,0 +1,63 @@
+groups:
+  - name: cairn_protocol_security_and_yield
+    interval: 30s
+    rules:
+      - alert: CairnUsdcDepegWarning
+        expr: abs(cairn_chainlink_usdc_usd - 1.0) > 0.005
+        for: 2m
+        labels:
+          severity: high
+          component: peg_guard
+        annotations:
+          summary: "USDC/USD price deviating > 0.50% from $1.00 peg"
+          description: "Chainlink Base USDC/USD moved outside $0.995-$1.005 warning band. On-chain circuit breaker trips at $0.985/$1.015."
+
+      - alert: CairnSequencerDowntime
+        expr: cairn_base_sequencer_up == 0
+        for: 1m
+        labels:
+          severity: critical
+          component: l2_sequencer
+        annotations:
+          summary: "Base L2 Sequencer Uptime Feed reports DOWN"
+          description: "ChainlinkPegGuard automatically blocks deposits/rebalance pushes during downtime and for 3600s post-recovery."
+
+      - alert: CairnTier1LiquidityFloorBreach
+        expr: cairn_tier1_liquidity_ratio_bps < 2000
+        for: 5m
+        labels:
+          severity: critical
+          component: liquidity_engine
+        annotations:
+          summary: "Tier-1 instant liquidity below 20.00% floor"
+          description: "Trigger pull-only crisis rebalance from lower-liquidity adapters back into idle USDC / Aave V3 / Compound V3."
+
+      - alert: CairnAdapterBadDebtOrLossSpike
+        expr: cairn_adapter_drawdown_bps > 25
+        for: 1m
+        labels:
+          severity: critical
+          component: risk_circuit_breaker
+        annotations:
+          summary: "External yield adapter lost > 0.25% vs lastRecordedAssets"
+          description: "Escalate immediately to Guardian Safe to call quarantineAdapter() and emergencyRecall()."
+
+      - alert: CairnSharePriceRegression
+        expr: delta(cairn_share_price_e18[15m]) < 0
+        for: 1m
+        labels:
+          severity: critical
+          component: accounting_invariant
+        annotations:
+          summary: "CairnVault share price decreased over 15 minutes"
+          description: "Inspect underlying adapters immediately for bad debt, slashing, or oracle anomaly."
+
+      - alert: CairnYieldCompetitivenessLag
+        expr: cairn_net_apy_bps < (cairn_benchmark_base_aave_apy_bps + 20)
+        for: 72h
+        labels:
+          severity: info
+          component: yield_optimization
+        annotations:
+          summary: "Cairn net APY spread vs Base Aave V3 below +20 bps for 72h"
+          description: "Review keeper allocation weights and Morpho/Fluid opportunity scanner."

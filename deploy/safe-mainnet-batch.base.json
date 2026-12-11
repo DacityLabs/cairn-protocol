@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "chainId": "8453",
+  "createdAt": 1797004800000,
+  "meta": {
+    "name": "Cairn Protocol — Base Mainnet Post-Deploy Safe Governance Stage-2 Cap Expansion Template",
+    "description": "Pre-built Gnosis Safe Transaction Builder batch for Founder Treasury Multisig -> 48h TimelockController. NEVER execute until independent human audit, Australian legal clearance, and Stage-1 $250k cap validation complete.",
+    "txBuilderVersion": "1.17.0",
+    "createdFromSafeAddress": "<REPLACE_WITH_FOUNDER_TREASURY_SAFE_ADDRESS>",
+    "createdFromOwnerAddress": ""
+  },
+  "verifiedBaseMainnetDependencies": {
+    "USDC": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "AaveV3Pool": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
+    "AaveV3_aBasUSDC": "0x4e65fE4DbA92790696d040ac24Aa414708F5c0AB",
+    "MorphoGauntletPrime_gtUSDCp": "0xeE8F4eC5672F09119b96Ab6fB59C27E1b7e44b61",
+    "FluidLending_fUSDC": "0xf42f5795D9ac7e9D757dB633D693cD548Cfd9169",
+    "CompoundV3Comet_cUSDCv3": "0xb125E6687d4313864e53df431d5425969c15Eb2F",
+    "Chainlink_USDC_USD": "0x7e860098F58bBFC8648a4311b374B1D669a2bc6B",
+    "Chainlink_Base_L2_Sequencer": "0xBCF85224fc0756B9Fa45aA7892530B47e10b6433"
+  },
+  "guardedLaunchSchedule": {
+    "stage1_initialDepositCapUSDC": 250000,
+    "stage2_after14DaysCleanOpUSDC": 2000000,
+    "stage3_after30DaysAndAuditUSDC": 25000000,
+    "stage4_institutionalScaleUSDC": 250000000,
+    "performanceFeeBps": 800,
+    "timelockDelaySeconds": 172800,
+    "adapterCapsBps": {
+      "AaveV3Adapter_Tier1": 3500,
+      "ERC4626Adapter_MorphoPrime": 4000,
+      "ERC4626Adapter_Fluid_fUSDC": 3000,
+      "CompoundV3Adapter_Tier1": 2500
+    },
+    "minLiquidTierBps": 2000,
+    "maxAdapterLossBps": 50,
+    "maxRebalanceSlippageBps": 10,
+    "minRebalanceIntervalSeconds": 3600
+  },
+  "transactions": [
+    {
+      "to": "<TIMELOCK_CONTROLLER_ADDRESS>",
+      "value": "0",
+      "data": null,
+      "contractMethod": {
+        "inputs": [
+          { "internalType": "address", "name": "target", "type": "address" },
+          { "internalType": "uint256", "name": "value", "type": "uint256" },
+          { "internalType": "bytes", "name": "data", "type": "bytes" },
+          { "internalType": "bytes32", "name": "predecessor", "type": "bytes32" },
+          { "internalType": "bytes32", "name": "salt", "type": "bytes32" },
+          { "internalType": "uint256", "name": "delay", "type": "uint256" }
+        ],
+        "name": "schedule",
+        "payable": false
+      },
+      "contractInputsValues": {
+        "target": "<CAIRN_VAULT_ADDRESS>",
+        "value": "0",
+        "data": "0x86651203000000000000000000000000000000000000000000000000000001d1a94a2000",
+        "predecessor": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "salt": "0x0000000000000000000000000000000000000000000000000000000000000002",
+        "delay": "172800"
+      },
+      "note": "Schedules setDepositCap(2_000_000e6) via 48-hour TimelockController (selector 0x86651203 verified via cast calldata)"
+    }
+  ]
+}

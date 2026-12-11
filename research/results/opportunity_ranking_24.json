@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "name": "Contagion-Isolated Multi-Venue Stablecoin Meta-Vault (ERC-4626 + Liquidity Floor + Direct Zero-Fee Adapters)",
+    "category": "ERC-4626 / Onchain Allocator",
+    "scores": {
+      "founder_rev": 8.8,
+      "risk_adj_ret": 9.2,
+      "market_tvl": 9.5,
+      "comp_adv": 8.8,
+      "security": 9.0,
+      "cap_eff": 9.4,
+      "dev_cost": 8.5
+    },
+    "weighted_score": 9.05,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 2,
+    "name": "All-Weather Core+Satellite Stablecoin Vault (75% Overcollateralized Credit + <=25% Capped Basis Sleeve)",
+    "category": "ERC-4626 / Hybrid Allocator",
+    "scores": {
+      "founder_rev": 9.0,
+      "risk_adj_ret": 9.0,
+      "market_tvl": 9.2,
+      "comp_adv": 8.5,
+      "security": 8.0,
+      "cap_eff": 9.2,
+      "dev_cost": 7.8
+    },
+    "weighted_score": 8.815,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 3,
+    "name": "DAO & SME Treasury Autonomous Cash-Management ERC-4626 Suite (B2B2C + Allocator)",
+    "category": "Institutional Treasury Vaults",
+    "scores": {
+      "founder_rev": 8.2,
+      "risk_adj_ret": 8.8,
+      "market_tvl": 8.5,
+      "comp_adv": 8.4,
+      "security": 9.0,
+      "cap_eff": 9.0,
+      "dev_cost": 7.5
+    },
+    "weighted_score": 8.52,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 5,
+    "name": "RWA + DeFi Liquid Hybrid Treasury Vault (Permissionless sUSDS Floor + Credit Alpha)",
+    "category": "RWA / Credit Hybrid",
+    "scores": {
+      "founder_rev": 7.8,
+      "risk_adj_ret": 8.6,
+      "market_tvl": 8.6,
+      "comp_adv": 7.4,
+      "security": 8.6,
+      "cap_eff": 8.8,
+      "dev_cost": 8.2
+    },
+    "weighted_score": 8.22,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 4,
+    "name": "Single-Protocol Morpho Vault V2 Curator (Base/Eth USDC)",
+    "category": "Risk Curation",
+    "scores": {
+      "founder_rev": 6.8,
+      "risk_adj_ret": 8.2,
+      "market_tvl": 8.8,
+      "comp_adv": 5.0,
+      "security": 9.2,
+      "cap_eff": 9.0,
+      "dev_cost": 9.5
+    },
+    "weighted_score": 7.705,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 6,
+    "name": "Automated Pendle PT Fixed-Yield Ladder / Auto-Roller Vault",
+    "category": "Yield Tokenization",
+    "scores": {
+      "founder_rev": 7.2,
+      "risk_adj_ret": 7.4,
+      "market_tvl": 6.2,
+      "comp_adv": 7.8,
+      "security": 7.0,
+      "cap_eff": 7.5,
+      "dev_cost": 6.8
+    },
+    "weighted_score": 7.17,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 7,
+    "name": "Automated Smart Debt Refinancer (Cross-Venue Borrow Rate Optimizer)",
+    "category": "Lending Optimization",
+    "scores": {
+      "founder_rev": 6.2,
+      "risk_adj_ret": 7.6,
+      "market_tvl": 6.8,
+      "comp_adv": 7.6,
+      "security": 7.2,
+      "cap_eff": 8.5,
+      "dev_cost": 6.5
+    },
+    "weighted_score": 7.125,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 8,
+    "name": "Multi-Chain Cross-L2 USDC Rate Arbitrage Vault (CCTP Base/Arb/Eth)",
+    "category": "Cross-Chain Yield",
+    "scores": {
+      "founder_rev": 6.5,
+      "risk_adj_ret": 6.8,
+      "market_tvl": 8.0,
+      "comp_adv": 6.6,
+      "security": 5.2,
+      "cap_eff": 7.2,
+      "dev_cost": 5.8
+    },
+    "weighted_score": 6.705,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 23,
+    "name": "MEV-Protected DEX Aggregator / Intent Solver Network",
+    "category": "Intent Solver / DEX Agg",
+    "scores": {
+      "founder_rev": 7.8,
+      "risk_adj_ret": 6.5,
+      "market_tvl": 8.0,
+      "comp_adv": 5.0,
+      "security": 7.2,
+      "cap_eff": 5.2,
+      "dev_cost": 4.5
+    },
+    "weighted_score": 6.665,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 16,
+    "name": "Fixed-to-Floating Interest Rate Swap / Term-Lending Protocol",
+    "category": "Fixed-Rate Credit",
+    "scores": {
+      "founder_rev": 6.8,
+      "risk_adj_ret": 7.0,
+      "market_tvl": 6.5,
+      "comp_adv": 6.0,
+      "security": 6.5,
+      "cap_eff": 5.8,
+      "dev_cost": 4.8
+    },
+    "weighted_score": 6.445,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 9,
+    "name": "Correlated-Pair Concentrated LP Manager (USDC-USDT / wstETH-ETH / cbBTC-WBTC)",
+    "category": "Liquidity Management",
+    "scores": {
+      "founder_rev": 5.2,
+      "risk_adj_ret": 5.5,
+      "market_tvl": 7.0,
+      "comp_adv": 5.5,
+      "security": 7.5,
+      "cap_eff": 7.8,
+      "dev_cost": 7.0
+    },
+    "weighted_score": 6.155,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 15,
+    "name": "Automated Liquidation Backstop / Dutch Auction Pool",
+    "category": "MEV / Liquidations",
+    "scores": {
+      "founder_rev": 4.8,
+      "risk_adj_ret": 5.8,
+      "market_tvl": 5.5,
+      "comp_adv": 4.2,
+      "security": 6.5,
+      "cap_eff": 6.0,
+      "dev_cost": 5.5
+    },
+    "weighted_score": 5.34,
+    "disqualified": false,
+    "dq_reason": null
+  },
+  {
+    "id": 11,
+    "name": "Delta-Neutral Perp Funding Rate Capture Vault (Spot + Short Perp)",
+    "category": "Basis / Funding Trading",
+    "scores": {
+      "founder_rev": 8.4,
+      "risk_adj_ret": 7.2,
+      "market_tvl": 8.2,
+      "comp_adv": 6.4,
+      "security": 5.5,
+      "cap_eff": 7.0,
+      "dev_cost": 5.2
+    },
+    "weighted_score": 7.24,
+    "disqualified": true,
+    "dq_reason": "REGULATORY & OPERATIONAL BARRIER: Derivative classification under AU High Court ASIC v Web3 Ventures [2026] HCA 21 + off-chain/perp liquidation & negative funding drawdown"
+  },
+  {
+    "id": 21,
+    "name": "Autonomous Overcollateralized CDP Stablecoin Issuer",
+    "category": "Stablecoin / CDP",
+    "scores": {
+      "founder_rev": 9.2,
+      "risk_adj_ret": 6.8,
+      "market_tvl": 9.5,
+      "comp_adv": 4.5,
+      "security": 6.2,
+      "cap_eff": 4.5,
+      "dev_cost": 4.0
+    },
+    "weighted_score": 7.03,
+    "disqualified": true,
+    "dq_reason": "CAPITAL & REGULATORY BARRIER: Requires $20M+ cold-start liquidity incentives + AU NCP/SVF & EU MiCA EMT licensing"
+  },
+  {
+    "id": 20,
+    "name": "Undercollateralized Institutional Private Credit Pool (Maple/Goldfinch style)",
+    "category": "Private Credit RWA",
+    "scores": {
+      "founder_rev": 8.0,
+      "risk_adj_ret": 7.5,
+      "market_tvl": 8.0,
+      "comp_adv": 6.5,
+      "security": 5.8,
+      "cap_eff": 5.0,
+      "dev_cost": 3.5
+    },
+    "weighted_score": 6.93,
+    "disqualified": true,
+    "dq_reason": "REGULATORY & SCALABILITY BARRIER: Requires off-chain credit underwriting, KYC/AFSL licensing, debt collection, and proportional human OpEx"
+  },
+  {
+    "id": 22,
+    "name": "Decentralized Perpetual Futures Exchange (Perp DEX)",
+    "category": "Derivatives DEX",
+    "scores": {
+      "founder_rev": 9.5,
+      "risk_adj_ret": 5.5,
+      "market_tvl": 9.2,
+      "comp_adv": 4.2,
+      "security": 4.8,
+      "cap_eff": 4.0,
+      "dev_cost": 3.2
+    },
+    "weighted_score": 6.525,
+    "disqualified": true,
+    "dq_reason": "CAPITAL & REGULATORY BARRIER: Heavy market-making capital + extreme derivative regulatory exposure (ASIC/CFTC) vs Hyperliquid moat"
+  },
+  {
+    "id": 14,
+    "name": "Hedged Perp-DEX LP Vault (GMX GM / Hyperliquid HLP Tranching)",
+    "category": "Perp Liquidity",
+    "scores": {
+      "founder_rev": 7.4,
+      "risk_adj_ret": 6.0,
+      "market_tvl": 6.5,
+      "comp_adv": 6.2,
+      "security": 5.0,
+      "cap_eff": 6.2,
+      "dev_cost": 5.0
+    },
+    "weighted_score": 6.325,
+    "disqualified": true,
+    "dq_reason": "REGULATORY & COUNTERPARTY RISK: Derivative classification + trader-PnL drawdown + oracle exploit exposure (e.g. Drift $285M Apr 2026)"
+  },
+  {
+    "id": 12,
+    "name": "LST/LRT Recursive Leverage Loop Vault (wstETH/WETH 4x-6x E-Mode)",
+    "category": "Leveraged Staking",
+    "scores": {
+      "founder_rev": 7.0,
+      "risk_adj_ret": 4.5,
+      "market_tvl": 7.8,
+      "comp_adv": 5.2,
+      "security": 4.0,
+      "cap_eff": 6.5,
+      "dev_cost": 7.2
+    },
+    "weighted_score": 6.01,
+    "disqualified": true,
+    "dq_reason": "UNACCEPTABLE SECURITY/LIQUIDITY RISK: April 2026 Kelp/Aave 100% WETH utilization spike proved severe liquidation & negative-carry spiral risk"
+  },
+  {
+    "id": 24,
+    "name": "Prediction Market Automated Liquidity Provision Vault",
+    "category": "Prediction Markets",
+    "scores": {
+      "founder_rev": 7.5,
+      "risk_adj_ret": 4.2,
+      "market_tvl": 6.5,
+      "comp_adv": 5.5,
+      "security": 4.5,
+      "cap_eff": 5.5,
+      "dev_cost": 5.0
+    },
+    "weighted_score": 5.765,
+    "disqualified": true,
+    "dq_reason": "CUSTODY & REGULATORY BARRIER: Off-chain CLOB signing breaks non-custodial on-chain rules + severe informed-flow adverse selection + event-contract regulation"
+  },
+  {
+    "id": 13,
+    "name": "Volatile-Pair Concentrated LP Manager (WETH-USDC Aerodrome/Uni v4)",
+    "category": "Liquidity Management",
+    "scores": {
+      "founder_rev": 5.8,
+      "risk_adj_ret": 3.8,
+      "market_tvl": 7.5,
+      "comp_adv": 4.8,
+      "security": 6.8,
+      "cap_eff": 6.5,
+      "dev_cost": 6.2
+    },
+    "weighted_score": 5.695,
+    "disqualified": true,
+    "dq_reason": "UNSUSTAINABLE ECONOMICS: Severe LVR / Impermanent Loss empirically underperforms passive HODL net of fees"
+  },
+  {
+    "id": 19,
+    "name": "Auto-Swapping Multi-Stablecoin Depeg-Protection Basket",
+    "category": "Stablecoin Index",
+    "scores": {
+      "founder_rev": 4.5,
+      "risk_adj_ret": 4.8,
+      "market_tvl": 6.2,
+      "comp_adv": 5.0,
+      "security": 6.8,
+      "cap_eff": 7.5,
+      "dev_cost": 7.5
+    },
+    "weighted_score": 5.57,
+    "disqualified": true,
+    "dq_reason": "UNSUSTAINABLE ECONOMICS: Selling a temporarily depegged stablecoin into panic liquidity locks in permanent principal loss (SVB 2023 whipsaw)"
+  },
+  {
+    "id": 10,
+    "name": "Institutional cbBTC/WBTC Lending Yield Vault (Base/Eth)",
+    "category": "BTC Yield",
+    "scores": {
+      "founder_rev": 3.0,
+      "risk_adj_ret": 4.0,
+      "market_tvl": 7.5,
+      "comp_adv": 5.0,
+      "security": 8.8,
+      "cap_eff": 7.5,
+      "dev_cost": 8.5
+    },
+    "weighted_score": 5.48,
+    "disqualified": true,
+    "dq_reason": "UNSUSTAINABLE ECONOMICS: Live organic BTC lending base APY is 0.00%-0.02% across Aave/Morpho/Compound"
+  },
+  {
+    "id": 18,
+    "name": "Liquid Restaking / EigenLayer AVS Delegation Optimizer",
+    "category": "Restaking",
+    "scores": {
+      "founder_rev": 5.2,
+      "risk_adj_ret": 4.8,
+      "market_tvl": 6.0,
+      "comp_adv": 4.5,
+      "security": 4.2,
+      "cap_eff": 6.8,
+      "dev_cost": 6.0
+    },
+    "weighted_score": 5.235,
+    "disqualified": true,
+    "dq_reason": "UNACCEPTABLE SECURITY/CONTAGION RISK: Post-April 2026 $292M KelpDAO exploit, slashing & bridge contagion remain unpriced vs <0.5% incremental AVS yield"
+  },
+  {
+    "id": 17,
+    "name": "DeFi Options Vault (DOV) \u2014 Weekly OTM Covered Calls / Puts",
+    "category": "Structured Derivatives",
+    "scores": {
+      "founder_rev": 5.0,
+      "risk_adj_ret": 3.2,
+      "market_tvl": 4.0,
+      "comp_adv": 4.5,
+      "security": 6.2,
+      "cap_eff": 6.5,
+      "dev_cost": 6.0
+    },
+    "weighted_score": 4.735,
+    "disqualified": true,
+    "dq_reason": "UNSUSTAINABLE ECONOMICS & REGULATORY: Severely negative tail-risk skewness (DOV TVL collapsed >90%) + regulated derivative"
+  }
+]
