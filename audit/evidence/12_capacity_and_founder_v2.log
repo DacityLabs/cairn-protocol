@@ -1,0 +1,51 @@
+=== LIVE ON-CHAIN BASE MAINNET VENUE CAPACITY & UTILIZATION ===
+  Aave V3 Base USDC                  | Supply=$ 161.40M | Borrow=$ 131.11M | InstantLiq=$ 30.29M | Util= 81.2% | LiveAPY= 3.28%
+  Compound V3 Base cUSDCv3           | Supply=$   5.25M | Borrow=$   3.59M | InstantLiq=$  2.48M | Util= 68.5% | LiveAPY= 2.47%
+  Fluid Lending Base fUSDC           | Supply=$   6.21M | Borrow=$   5.28M | InstantLiq=$  0.93M | Util= 85.0% | LiveAPY= 5.15%
+  Morpho Gauntlet Prime (gtUSDCp)    | Supply=$1329.93M | Borrow=$1065.32M | InstantLiq=$264.61M | Util= 80.1% | LiveAPY= 3.66%
+
+=== MORPHO GAUNTLET PRIME UNDERLYING COLLATERAL CONCENTRATION (CORRELATED CONTAGION CHECK!) ===
+  Collateral cbBTC         : $ 265.96M ( 89.1% of gtUSDCp)
+  Collateral WETH          : $  27.43M (  9.2% of gtUSDCp)
+  Collateral cbETH         : $   4.52M (  1.5% of gtUSDCp)
+  Collateral wstETH        : $   0.46M (  0.2% of gtUSDCp)
+
+=== CAPITAL CAPACITY & ENDOGENOUS YIELD COMPRESSION ($250k -> $1B TVL ON BASE MAINNET) ===
+  TVL=$   0.25M | Gross=3.86% | Net(8%)=3.55% | vsAave= +27.2bps | vsGT= -11.1bps | StressMaxExit=100.0% | Idle= 3.0%
+  TVL=$   1.00M | Gross=3.76% | Net(8%)=3.46% | vsAave= +18.2bps | vsGT= -20.0bps | StressMaxExit=100.0% | Idle= 3.0%
+  TVL=$  10.00M | Gross=3.21% | Net(8%)=2.96% | vsAave= -32.5bps | vsGT= -70.8bps | StressMaxExit= 90.6% | Idle= 3.0%
+  TVL=$  50.00M | Gross=2.63% | Net(8%)=2.42% | vsAave= -86.3bps | vsGT=-124.6bps | StressMaxExit= 84.7% | Idle= 3.0%
+  TVL=$ 100.00M | Gross=2.32% | Net(8%)=2.14% | vsAave=-114.5bps | vsGT=-152.8bps | StressMaxExit= 77.5% | Idle= 3.0%
+  TVL=$ 500.00M | Gross=1.47% | Net(8%)=1.35% | vsAave=-192.9bps | vsGT=-231.1bps | StressMaxExit= 67.8% | Idle=16.0%
+  TVL=$1000.00M | Gross=1.08% | Net(8%)=0.99% | vsAave=-229.1bps | vsGT=-267.3bps | StressMaxExit= 55.4% | Idle=21.0%
+
+=== FOUNDER ECONOMICS V2 (REALISTIC INSTITUTIONAL COST STRUCTURE, 8% HWM FEE) ===
+
+  [Conservative (3.6% Base Gross, Compressed at Scale)]
+    TVL=$   0.25M | EffGross=3.60% | CoRev=$      720 | OpEx=$  160,000 | CoNet=$  -159,280 | FounderDist=$        0
+    TVL=$   1.00M | EffGross=3.60% | CoRev=$    2,880 | OpEx=$  160,000 | CoNet=$  -157,120 | FounderDist=$        0
+    TVL=$  10.00M | EffGross=3.60% | CoRev=$   24,480 | OpEx=$  190,000 | CoNet=$  -165,520 | FounderDist=$        0
+    TVL=$  50.00M | EffGross=2.89% | CoRev=$   86,772 | OpEx=$  320,000 | CoNet=$  -233,228 | FounderDist=$        0
+    TVL=$ 100.00M | EffGross=2.67% | CoRev=$  160,000 | OpEx=$  480,000 | CoNet=$  -320,000 | FounderDist=$        0
+    TVL=$ 500.00M | EffGross=2.26% | CoRev=$  632,118 | OpEx=$  980,000 | CoNet=$  -347,882 | FounderDist=$        0
+    TVL=$1000.00M | EffGross=2.12% | CoRev=$1,185,882 | OpEx=$1,520,000 | CoNet=$  -334,118 | FounderDist=$        0
+
+  [Base (4.4% Blended Gross, Compressed at Scale)]
+    TVL=$   0.25M | EffGross=4.40% | CoRev=$      880 | OpEx=$  160,000 | CoNet=$  -159,120 | FounderDist=$        0
+    TVL=$   1.00M | EffGross=4.40% | CoRev=$    3,520 | OpEx=$  160,000 | CoNet=$  -156,480 | FounderDist=$        0
+    TVL=$  10.00M | EffGross=4.40% | CoRev=$   29,920 | OpEx=$  190,000 | CoNet=$  -160,080 | FounderDist=$        0
+    TVL=$  50.00M | EffGross=3.54% | CoRev=$  106,055 | OpEx=$  320,000 | CoNet=$  -213,945 | FounderDist=$        0
+    TVL=$ 100.00M | EffGross=3.26% | CoRev=$  195,556 | OpEx=$  480,000 | CoNet=$  -284,444 | FounderDist=$        0
+    TVL=$ 500.00M | EffGross=2.76% | CoRev=$  772,588 | OpEx=$  980,000 | CoNet=$  -207,412 | FounderDist=$        0
+    TVL=$1000.00M | EffGross=2.59% | CoRev=$1,449,412 | OpEx=$1,520,000 | CoNet=$   -70,588 | FounderDist=$        0
+
+  [Optimistic (6.5% Multi-Chain Bull Gross)]
+    TVL=$   0.25M | EffGross=6.50% | CoRev=$    1,300 | OpEx=$  160,000 | CoNet=$  -158,700 | FounderDist=$        0
+    TVL=$   1.00M | EffGross=6.50% | CoRev=$    5,200 | OpEx=$  160,000 | CoNet=$  -154,800 | FounderDist=$        0
+    TVL=$  10.00M | EffGross=6.50% | CoRev=$   44,200 | OpEx=$  190,000 | CoNet=$  -145,800 | FounderDist=$        0
+    TVL=$  50.00M | EffGross=6.50% | CoRev=$  195,000 | OpEx=$  320,000 | CoNet=$  -125,000 | FounderDist=$        0
+    TVL=$ 100.00M | EffGross=6.50% | CoRev=$  390,000 | OpEx=$  480,000 | CoNet=$   -90,000 | FounderDist=$        0
+    TVL=$ 500.00M | EffGross=5.88% | CoRev=$1,647,289 | OpEx=$  980,000 | CoNet=$  +500,467 | FounderDist=$  350,327
+    TVL=$1000.00M | EffGross=5.65% | CoRev=$3,165,217 | OpEx=$1,520,000 | CoNet=$+1,233,913 | FounderDist=$  863,739
+
+Saved capacity, liquidity & founder economics V2 model to /home/antigravity/cairn-independent-audit/audit/data/capacity_and_founder_v2.json

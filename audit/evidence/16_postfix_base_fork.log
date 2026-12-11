@@ -1,0 +1,37 @@
+Compiling 1 files with Solc 0.8.24
+Solc 0.8.24 finished in 4.41s
+Compiler run successful!
+
+Ran 3 tests for test/CairnVaultFork.t.sol:CairnVaultBaseMainnetForkTest
+[PASS] testFork_BaseMainnetLiveFluidAndAave() (gas: 6859037)
+Logs:
+  Aave V3 live assets: 29999999999
+  Fluid fUSDC assets : 29999999999
+  30-Day Real Aave+Fluid Gross Profit (micro-USDC): 191521139
+  Founder Treasury 30d Fee (micro-USDC): 15321690
+  Depositor Net Redeemed (micro-USDC): 100176023425
+
+[PASS] testFork_BaseMainnetLiveFourProtocolLifecycle() (gas: 19259754)
+Logs:
+  === LIVE BASE MAINNET 4-PROTOCOL ALLOCATION ===
+  Aave V3 assets      : 24999999999 APY bps: 322
+  Morpho Prime assets : 29999999999
+  Fluid fUSDC assets  : 29999999999
+  Compound V3 assets  : 9999999999 APY bps: 246
+  Tier-1 Liquid Floor : 40099999998
+  30-Day 4-Protocol Gross Profit (micro-USDC): 270977140
+  Founder Treasury Realized 30d Fee (micro-USDC): 21678170
+  Depositor Net Redeemed (micro-USDC): 100249049920
+
+[PASS] testFork_BaseMainnetLiveTier1AaveAndCompound() (gas: 6698740)
+Logs:
+  Base Chainlink USDC/USD: 99993439 updatedAt: 1796994497
+  Aave V3 live assets    : 29999999999 APY bps: 322
+  Compound V3 live assets: 19999999999 APY bps: 245
+  30-Day Real Tier-1 Gross Profit (micro-USDC): 119988780
+  Founder Treasury Realized 30d Fee (micro-USDC): 9599101
+  Depositor Net Redeemed (micro-USDC): 100110279399
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 8.89s (12.79s CPU time)
+
+Ran 1 test suite in 8.90s (8.89s CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)

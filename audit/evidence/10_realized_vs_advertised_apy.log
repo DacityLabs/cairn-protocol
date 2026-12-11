@@ -1,0 +1,15 @@
+Ethereum head: 26608348 (2026-12-11T17:04:11+00:00)
+Base head    : 69091435 (2026-12-11T17:04:22+00:00)
+
+=== REALIZED ON-CHAIN APY (EXACT SHARE-PRICE GROWTH) VS ADVERTISED APY ===
+  Lido (wstETH)                          | Realized 1d=ERR: HTTP Error 403: Forbidden 7d=ERR: HTTP Error 403: Forbidden 30d=ERR: HTTP Error 403: Forbidden 90d=ERR: HTTP Error 403: Forbidden | Adv={'defillama_apyBase_pct': 2.275, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.59, 'lido_api_7d_sma_pct': 2.953, 'lido_api_last_apr_pct': 2.276}
+  Ether.fi (weETH)                       | Realized 1d=ERR: HTTP Error 403: Forbidden 7d=ERR: HTTP Error 403: Forbidden 30d=ERR: HTTP Error 403: Forbidden 90d=ERR: HTTP Error 403: Forbidden | Adv={'defillama_apyBase_pct': 3.477, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.562}
+  Stader (ETHx)                          | Realized 1d=ERR: HTTP Error 403: Forbidden 7d=ERR: HTTP Error 403: Forbidden 30d=ERR: HTTP Error 403: Forbidden 90d=ERR: HTTP Error 403: Forbidden | Adv={'defillama_apyBase_pct': 2.248, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.112}
+  Aave V3 Ethereum (USDC)                | Realized 1d=ERR: HTTP Error 403: Forbidden 7d=ERR: HTTP Error 403: Forbidden 30d=ERR: HTTP Error 403: Forbidden 90d=ERR: HTTP Error 403: Forbidden | Adv={'aave_spot_apr_pct': 3.338, 'aave_spot_apy_pct': 3.395, 'defillama_apyBase_pct': 3.357, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 3.561}
+  Aave V3 Base (USDC)                    | Realized 1d=3.264 7d=3.281 30d=3.268 90d=3.463 | Adv={'aave_spot_apr_pct': 3.228, 'aave_spot_apy_pct': 3.281, 'defillama_apyBase_pct': 3.225, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.494}
+  Morpho Gauntlet Prime Base (gtUSDCp)   | Realized 1d=3.931 7d=4.327 30d=5.005 90d=4.444 | Adv={'defillama_apyBase_pct': 4.32, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.605, 'morpho_fee_pct': 0, 'morpho_spot_gross_apy_pct': 3.663, 'morpho_spot_net_ex_rew_pct': 3.663, 'morpho_spot_net_incl_rew_pct': 3.663, 'morpho_avgNetApy_pct': 4.34}
+  Morpho Spark Base (sparkUSDC)          | Realized 1d=3.529 7d=3.886 30d=4.507 90d=4.195 | Adv={'defillama_apyBase_pct': 3.879, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.201, 'morpho_fee_pct': 10.0, 'morpho_spot_gross_apy_pct': 3.661, 'morpho_spot_net_ex_rew_pct': 3.289, 'morpho_spot_net_incl_rew_pct': 3.289, 'morpho_avgNetApy_pct': 3.901}
+  Fluid Lending Base (fUSDC)             | Realized 1d=5.169 7d=5.364 30d=5.587 90d=5.273 | Adv={'defillama_apyBase_pct': 5.15, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 5.072}
+  Morpho Steakhouse USDC (steakUSDC)     | Realized 1d=2.934 7d=3.229 30d=3.735 90d=3.481 | Adv={'defillama_apyBase_pct': 4.311, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.692, 'morpho_fee_pct': 25.0, 'morpho_spot_gross_apy_pct': 3.663, 'morpho_spot_net_ex_rew_pct': 2.735, 'morpho_spot_net_incl_rew_pct': 2.735, 'morpho_avgNetApy_pct': 3.24}
+
+Saved realized vs advertised APY audit to /home/antigravity/cairn-independent-audit/audit/data/realized_vs_advertised_apy.json

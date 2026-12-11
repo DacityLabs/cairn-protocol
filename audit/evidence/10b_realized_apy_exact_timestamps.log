@@ -1,0 +1,19 @@
+Ethereum head: 26608412 (2026-12-11T17:16:59+00:00)
+Base head    : 69095264 (2026-12-11T17:17:08+00:00)
+  Base 1d : block 68663264 (actual dt = 1.000 days)
+  Base 7d : block 66071264 (actual dt = 7.000 days)
+  Base 30d: block 56135264 (actual dt = 30.000 days)
+  Base 90d: block 51222067 (actual dt = 89.999 days)
+
+=== REALIZED ON-CHAIN APY (EXACT SHARE-PRICE GROWTH) VS ADVERTISED APY ===
+  Lido (wstETH)                          | Realized 1d=2.302 7d=2.996 30d=2.615 90d=2.555 | Adv={'defillama_apyBase_pct': 2.275, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.59, 'lido_api_7d_sma_pct': 2.953, 'lido_api_last_apr_pct': 2.276}
+  Ether.fi (weETH)                       | Realized 1d=2.481 7d=3.599 30d=2.678 90d=2.531 | Adv={'defillama_apyBase_pct': 3.477, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.562}
+  Stader (ETHx)                          | Realized 1d=2.288 7d=2.273 30d=2.13 90d=2.367 | Adv={'defillama_apyBase_pct': 2.248, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 2.112}
+  Aave V3 Ethereum (USDC)                | Realized 1d=3.338 7d=3.25 30d=3.612 90d=3.997 | Adv={'aave_spot_apr_pct': 3.337, 'aave_spot_apy_pct': 3.394, 'defillama_apyBase_pct': 3.357, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 3.561}
+  Aave V3 Base (USDC)                    | Realized 1d=3.286 7d=3.235 30d=4.557 90d=4.422 | Adv={'aave_spot_apr_pct': 3.229, 'aave_spot_apy_pct': 3.282, 'defillama_apyBase_pct': 3.225, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.494}
+  Morpho Gauntlet Prime Base (gtUSDCp)   | Realized 1d=4.278 7d=4.471 30d=4.589 90d=4.745 | Adv={'defillama_apyBase_pct': 4.32, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.605, 'morpho_fee_pct': 0, 'morpho_spot_gross_apy_pct': 3.663, 'morpho_spot_net_ex_rew_pct': 3.663, 'morpho_spot_net_incl_rew_pct': 3.663, 'morpho_avgNetApy_pct': 4.34}
+  Morpho Spark Base (sparkUSDC)          | Realized 1d=3.843 7d=4.249 30d=4.189 90d=4.282 | Adv={'defillama_apyBase_pct': 3.879, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.201, 'morpho_fee_pct': 10.0, 'morpho_spot_gross_apy_pct': 3.661, 'morpho_spot_net_ex_rew_pct': 3.289, 'morpho_spot_net_incl_rew_pct': 3.289, 'morpho_avgNetApy_pct': 3.901}
+  Fluid Lending Base (fUSDC)             | Realized 1d=5.269 7d=5.359 30d=5.209 90d=4.944 | Adv={'defillama_apyBase_pct': 5.15, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 5.072}
+  Morpho Steakhouse USDC (steakUSDC)     | Realized 1d=3.192 7d=3.525 30d=3.478 90d=3.556 | Adv={'defillama_apyBase_pct': 4.311, 'defillama_apyReward_pct': 0, 'defillama_apyMean30d_pct': 4.692, 'morpho_fee_pct': 25.0, 'morpho_spot_gross_apy_pct': 3.663, 'morpho_spot_net_ex_rew_pct': 2.735, 'morpho_spot_net_incl_rew_pct': 2.735, 'morpho_avgNetApy_pct': 3.24}
+
+Saved realized vs advertised APY audit to /home/antigravity/cairn-independent-audit/audit/data/realized_vs_advertised_apy.json

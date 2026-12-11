@@ -1,0 +1,784 @@
+Compiling 68 files with Solc 0.8.24
+Solc 0.8.24 finished in 20.19s
+Compiler run successful!
+warning[unsafe-typecast]: typecast can truncate values
+   ╭▸ src/CairnFeeSplitter.sol:86:27
+   │
+86 │         founderShareBps = uint16(BPS);
+   │                           ━━━━━━━━━━━
+   │
+   ├ note: consider disabling this lint if you're certain the cast is safe
+   │       
+   │       // casting to 'uint16' is safe because [explain why]
+   │       // forge-lint: disable-next-line(unsafe-typecast)
+   │       
+   │       
+   ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/CairnFeeSplitter.sol:97:56
+   │
+97 │             if (_partners[i].recipient == newTreasury) revert DuplicatePartner(newTreasury);
+   │                                                        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:127:34
+    │
+127 │             if (r == address(0)) revert ZeroAddress();
+    │                                  ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:128:37
+    │
+128 │             if (r == address(this)) revert InvalidRecipient(r);
+    │                                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:129:39
+    │
+129 │             if (r == founderTreasury) revert DuplicatePartner(r);
+    │                                       ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:130:27
+    │
+130 │             if (bps == 0) revert ZeroSharePartner(r);
+    │                           ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:133:41
+    │
+133 │                 if (recipients[j] == r) revert DuplicatePartner(r);
+    │                                         ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[unsafe-typecast]: typecast can truncate values
+    ╭▸ src/CairnFeeSplitter.sol:144:27
+    │
+144 │         founderShareBps = uint16(BPS - partnerSum);
+    │                           ━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ├ note: consider disabling this lint if you're certain the cast is safe
+    │       
+    │       // casting to 'uint16' is safe because [explain why]
+    │       // forge-lint: disable-next-line(unsafe-typecast)
+    │       
+    │       
+    ╰ help: https://getfoundry.sh/forge/linting/unsafe-typecast
+
+warning[reentrancy-no-eth]: external call can be reentered before `totalClaimableShares` is updated
+    ╭▸ src/CairnFeeSplitter.sol:274:39
+    │
+274 │           (bool ok, bytes memory ret) = address(token).call(
+    │ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+275 │ ┃             abi.encodeCall(IERC20.transfer, (to, amount))
+276 │ ┃         );
+    │ ┗━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnFeeSplitter.sol:151:13
+    │
+151 │         try ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() {} catch {}
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnFeeSplitter.sol:274:39
+    │
+274 │           (bool ok, bytes memory ret) = address(token).call(
+    │ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+275 │ ┃             abi.encodeCall(IERC20.transfer, (to, amount))
+276 │ ┃         );
+    │ ┗━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnFeeSplitter.sol:171:21
+    │
+171 │                     emit PartnerPayoutDeferred(address(shareToken), p.recipient, pAmount);
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnFeeSplitter.sol:181:9
+    │
+181 │         emit FeeSharesDistributed(distributed, founderAmount, partnerTotal);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-no-eth]: external call can be reentered before `totalClaimableAssets` is updated
+    ╭▸ src/CairnFeeSplitter.sol:274:39
+    │
+274 │           (bool ok, bytes memory ret) = address(token).call(
+    │ ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+275 │ ┃             abi.encodeCall(IERC20.transfer, (to, amount))
+276 │ ┃         );
+    │ ┗━━━━━━━━━┛
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnFeeSplitter.sol:187:13
+    │
+187 │         try ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() {} catch {}
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnFeeSplitter.sol:195:32
+    │
+195 │             uint256 redeemed = vault.redeem(toRedeem, address(this), address(this));
+    │                                ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnFeeSplitter.sol:218:21
+    │
+218 │                     emit PartnerPayoutDeferred(address(underlyingAsset), p.recipient, pAmount);
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnFeeSplitter.sol:228:9
+    │
+228 │         emit FeeAssetsDistributed(assetsDistributed, founderAmount, partnerTotal);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[missing-events-arithmetic]: `lastShareRate` is changed without an event but is used in arithmetic
+    ╭▸ src/adapters/ERC4626Adapter.sol:101:9
+    │
+101 │         lastShareRate = cur;
+    │         ━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[missing-events-arithmetic]: `lastRateTimestamp` is changed without an event but is used in arithmetic
+    ╭▸ src/adapters/ERC4626Adapter.sol:102:9
+    │
+102 │         lastRateTimestamp = block.timestamp;
+    │         ━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/missing-events-arithmetic
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/adapters/ERC4626Adapter.sol:70:13
+   │
+70 │         if (elapsed >= MIN_RATE_WINDOW && lastShareRate > 0) {
+   │             ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/adapters/ERC4626Adapter.sol:88:13
+   │
+88 │         if (elapsed < MIN_RATE_WINDOW) return;
+   │             ━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[incorrect-strict-equality]: dangerous strict equality check on an externally-influenced value
+    ╭▸ src/adapters/ERC4626Adapter.sol:167:35
+    │
+167 │             if (outAssets == 0 && IERC20(asset).balanceOf(address(this)) == 0) return 0;
+    │                                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/incorrect-strict-equality
+
+warning[incorrect-strict-equality]: dangerous strict equality check on an externally-influenced value
+    ╭▸ src/adapters/AaveV3Adapter.sol:122:37
+    │
+122 │                 if (poolOut == 0 && IERC20(asset).balanceOf(address(this)) == 0) return 0;
+    │                                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/incorrect-strict-equality
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:947:13
+    │
+947 │         try IYieldAdapter(adapter).totalAssets() returns (uint256 v) { ta = v; } catch { return 0; }
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:948:13
+    │
+948 │         try IYieldAdapter(adapter).maxWithdraw() returns (uint256 v) { mw = v; } catch { return 0; }
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:232:26
+    │
+232 │                 total += IYieldAdapter(a).totalAssets();
+    │                          ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:246:17
+    │
+246 │             try IYieldAdapter(_adapters[i]).maxWithdraw() returns (uint256 avail) {
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:259:21
+    │
+259 │                 try IYieldAdapter(a).maxWithdraw() returns (uint256 avail) {
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:433:17
+    │
+433 │             if (available == 0) continue;
+    │                 ━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:428:17
+    │
+428 │             try IYieldAdapter(a).maxWithdraw() returns (uint256 avail) {
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:436:17
+    │
+436 │             try IYieldAdapter(a).totalAssets() returns (uint256 ta) {
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:443:17
+    │
+443 │             try IYieldAdapter(a).withdraw(toPull) returns (uint256 pulled) {
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnVault.sol:559:30
+    │
+559 │             uint256 pulled = IYieldAdapter(a).withdraw(amt);
+    │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnVault.sol:583:33
+    │
+583 │             uint256 deposited = IYieldAdapter(a).deposit(amt);
+    │                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/CairnVault.sol:536:37
+    │
+536 │         if (lastRebalanceAt != 0 && block.timestamp < lastRebalanceAt + minRebalanceInterval) {
+    │                                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:558:33
+    │
+558 │             uint256 preAssets = IYieldAdapter(a).totalAssets();
+    │                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:559:30
+    │
+559 │             uint256 pulled = IYieldAdapter(a).withdraw(amt);
+    │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:574:37
+    │
+574 │             uint256 prePushAssets = IYieldAdapter(a).totalAssets();
+    │                                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:583:33
+    │
+583 │             uint256 deposited = IYieldAdapter(a).deposit(amt);
+    │                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:588:38
+    │
+588 │             uint256 postPushAssets = IYieldAdapter(a).totalAssets();
+    │                                      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:602:34
+    │
+602 │             uint256 adapterBal = IYieldAdapter(a).totalAssets();
+    │                                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnVault.sol:618:9
+    │
+618 │         emit Rebalanced(msg.sender, totalBefore, totalAfter, tier1After);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:555:30
+    │
+555 │             if (!cfg.exists) revert AdapterNotRegistered(a);
+    │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:556:27
+    │
+556 │             if (amt == 0) revert ZeroAmount();
+    │                           ━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:568:30
+    │
+568 │             if (!cfg.exists) revert AdapterNotRegistered(a);
+    │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:569:34
+    │
+569 │             if (cfg.quarantined) revert AdapterIsQuarantined(a);
+    │                                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:570:30
+    │
+570 │             if (!cfg.active) revert AdapterNotActive(a);
+    │                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:571:27
+    │
+571 │             if (amt == 0) revert ZeroAmount();
+    │                           ━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:578:21
+    │
+578 │                     revert AdapterLossCircuitBreaker(a, prePushAssets, cfg.lastRecordedAssets);
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:585:33
+    │
+585 │             if (deposited == 0) revert ZeroAmount();
+    │                                 ━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:605:17
+    │
+605 │                 revert AdapterCapExceeded(a, adapterBal, maxAllowed);
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[reentrancy-no-eth]: external call can be reentered before `_status` is updated
+    ╭▸ src/CairnVault.sol:675:21
+    │
+675 │         recovered = IYieldAdapter(adapter).emergencyWithdraw();
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:676:40
+    │
+676 │         _updateWatermarkAfterPull(cfg, preAssets, recovered);
+    │                                        ━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnVault.sol:678:25
+    │
+678 │         if (oldCap > 0) emit AdapterCapUpdated(adapter, oldCap, 0);
+    │                         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnVault.sol:679:9
+    │
+679 │         emit AdapterStatusUpdated(adapter, false, cfg.isTier1Liquid);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+    ╭▸ src/CairnVault.sol:680:9
+    │
+680 │         emit EmergencyRecalled(adapter, recovered, msg.sender);
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-no-eth]: external call can be reentered before `adapterConfigs` is updated
+    ╭▸ src/CairnVault.sol:774:13
+    │
+774 │         try IYieldAdapter(adapter).emergencyWithdraw() {} catch {}
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[reentrancy-events]: event emitted after an external call; reentrancy can reorder or fabricate logs that off-chain consumers rely on
+     ╭▸ src/CairnVault.sol:1001:9
+     │
+1001 │         emit AdapterRemoved(adapter, forced);
+     │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     │
+     ╰ help: https://getfoundry.sh/forge/linting/reentrancy-events
+
+warning[reentrancy-no-eth]: external call can be reentered before `adapterConfigs` is updated
+    ╭▸ src/CairnVault.sol:788:13
+    │
+788 │         try IYieldAdapter(adapter).emergencyWithdraw() {} catch {}
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/reentrancy-no-eth
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:912:57
+    │
+912 │                 totalAssets: cfg.quarantined ? Math.min(ta, mw) : ta,
+    │                                                         ━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:912:61
+    │
+912 │                 totalAssets: cfg.quarantined ? Math.min(ta, mw) : ta,
+    │                                                             ━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:914:34
+    │
+914 │                 estimatedApyBps: apy,
+    │                                  ━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:901:17
+    │
+901 │             try adapter.totalAssets() returns (uint256 v) { ta = v; } catch {}
+    │                 ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:902:17
+    │
+902 │             try adapter.maxWithdraw() returns (uint256 v) { mw = v; } catch {}
+    │                 ━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:903:17
+    │
+903 │             try adapter.estimatedApyBps() returns (uint256 v) { apy = v; } catch {}
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:907:31
+    │
+907 │                 protocolName: adapter.protocolName(),
+    │                               ━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:927:75
+    │
+927 │             uint256 bal = cfg.quarantined ? _quarantinedAdapterValue(a) : IYieldAdapter(a).totalAssets();
+    │                                                                           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[calls-loop]: external call inside a loop
+    ╭▸ src/CairnVault.sol:930:21
+    │
+930 │                 try IYieldAdapter(a).estimatedApyBps() returns (uint256 apy) {
+    │                     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:949:29
+    │
+949 │         return Math.min(ta, mw);
+    │                             ━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[uninitialized-local]: local variable is read before being initialized
+    ╭▸ src/CairnVault.sol:949:25
+    │
+949 │         return Math.min(ta, mw);
+    │                         ━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/uninitialized-local
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:977:44
+    │
+977 │                 if (pulls[j].adapter == a) revert DuplicateAdapterInRebalance(a);
+    │                                            ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:980:45
+    │
+980 │                 if (pushes[k].adapter == a) revert DuplicateAdapterInRebalance(a);
+    │                                             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+    ╭▸ src/CairnVault.sol:986:45
+    │
+986 │                 if (pushes[j].adapter == a) revert DuplicateAdapterInRebalance(a);
+    │                                             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[unused-return]: return value of an external call is not used
+     ╭▸ src/CairnVault.sol:1006:30
+     │
+1006 │         (bool healthy, , ) = pegGuard.isPegHealthy();
+     │                              ━━━━━━━━━━━━━━━━━━━━━━━
+     │
+     ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/ChainlinkPegGuard.sol:83:31
+   │
+83 │         if (updatedAt == 0 || updatedAt > block.timestamp) {
+   │                               ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/ChainlinkPegGuard.sol:86:13
+   │
+86 │         if (block.timestamp - updatedAt > maxStaleness) {
+   │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unused-return]: return value of an external call is not used
+   ╭▸ src/ChainlinkPegGuard.sol:81:52
+   │
+81 │         (, int256 answer, , uint256 updatedAt, ) = feed.latestRoundData();
+   │                                                    ━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:116:17
+    │
+116 │                 _updatedAt <= block.timestamp &&
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:117:17
+    │
+117 │                 (block.timestamp - _updatedAt) <= maxStaleness &&
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:135:31
+    │
+135 │         if (updatedAt == 0 || updatedAt > block.timestamp || block.timestamp - updatedAt > maxStaleness) {
+    │                               ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:135:62
+    │
+135 │         if (updatedAt == 0 || updatedAt > block.timestamp || block.timestamp - updatedAt > maxStaleness) {
+    │                                                              ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/ChainlinkPegGuard.sol:133:9
+    │
+133 │         (, price, , updatedAt, ) = feed.latestRoundData();
+    │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:145:31
+    │
+145 │         if (startedAt == 0 || block.timestamp < startedAt) revert SequencerDown();
+    │                               ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:147:13
+    │
+147 │         if (timeSinceUp <= gracePeriod) revert GracePeriodNotOver(timeSinceUp, gracePeriod);
+    │             ━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[unused-return]: return value of an external call is not used
+    ╭▸ src/ChainlinkPegGuard.sol:143:52
+    │
+143 │         (, int256 answer, uint256 startedAt, , ) = sequencerUptimeFeed.latestRoundData();
+    │                                                    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/unused-return
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:162:17
+    │
+162 │                 block.timestamp >= startedAt &&
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+    ╭▸ src/ChainlinkPegGuard.sol:163:17
+    │
+163 │                 (block.timestamp - startedAt) > gracePeriod
+    │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    │
+    ╰ help: https://getfoundry.sh/forge/linting/block-timestamp
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+   ╭▸ test/CairnFeeSplitter.t.sol:66:59
+   │
+66 │         bytes32 salt = keccak256(abi.encode(target, data, block.timestamp));
+   │                                                           ━━━━━━━━━━━━━━━
+   ‡
+69 │         vm.warp(block.timestamp + TIMELOCK_DELAY + 1);
+   │         ───────────────────────────────────────────── `vm.warp` changes this environment here
+   │
+   ├ help: capture it with `vm.getBlockTimestamp()` instead
+   ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+   ╭▸ test/CairnFeeSplitter.t.sol:69:17
+   │
+69 │         vm.warp(block.timestamp + TIMELOCK_DELAY + 1);
+   │         ────────━━━━━━━━━━━━━━━────────────────────── `vm.warp` changes this environment here
+   │
+   ├ help: capture it with `vm.getBlockTimestamp()` instead
+   ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+   ╭▸ test/CairnFeeSplitter.t.sol:82:17
+   │
+82 │         vm.warp(block.timestamp + 24 hours);
+   │         ────────━━━━━━━━━━━━━━━──────────── `vm.warp` changes this environment here
+   │
+   ├ help: capture it with `vm.getBlockTimestamp()` instead
+   ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+    ╭▸ test/CairnSecurityRegressions.t.sol:238:17
+    │
+238 │         vm.warp(block.timestamp + 88_200);
+    │         ────────━━━━━━━━━━━━━━━────────── `vm.warp` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockTimestamp()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+warning[environment-read-across-mutation]: `block.timestamp` may be reused across `vm.warp`
+    ╭▸ test/CairnSecurityRegressions.t.sol:279:17
+    │
+279 │         vm.warp(block.timestamp + 2 hours);
+    │         ────────━━━━━━━━━━━━━━━─────────── `vm.warp` changes this environment here
+    │
+    ├ help: capture it with `vm.getBlockTimestamp()` instead
+    ╰ help: https://getfoundry.sh/forge/linting/environment-read-across-mutation
+
+WARNING  Skipped CairnVaultBaseMainnetForkTest.json due to parsing failure:     
+         KeyError: 'ast'                                                        
+         (see https://github.com/a16z/halmos/wiki/warnings#parsing-error)       
+
+Running 2 tests for test/CairnVaultFormal.t.sol:CairnVaultFormalTest
+[32m[PASS][0m check_AdminCannotExtractUnderlyingPrincipal(uint256,address) (paths: 15, time: 1.40s, bounds: [])
+[32m[PASS][0m check_PerformanceFeeHardCapImmutable(uint16) (paths: 2, time: 0.04s, bounds: [])
+Symbolic test result: 2 passed; 0 failed; time: 1.69s

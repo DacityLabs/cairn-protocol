@@ -1,0 +1,8 @@
+Compiling 70 files with Solc 0.8.24
+Solc 0.8.24 finished in 19.63s
+Compiler run successful!
+
+Running 2 tests for test/CairnVaultFormal.t.sol:CairnVaultFormalTest
+[32m[PASS][0m check_AdminCannotExtractUnderlyingPrincipal(uint256,address) (paths: 12, time: 1.38s, bounds: [])
+[32m[PASS][0m check_PerformanceFeeHardCapImmutable(uint16) (paths: 2, time: 0.03s, bounds: [])
+Symbolic test result: 2 passed; 0 failed; time: 1.60s

@@ -1,0 +1,65 @@
+Compiling 29 files with Solc 0.8.24
+Solc 0.8.24 finished in 10.60s
+Compiler run successful!
+
+Ran 2 tests for test/CairnFeeSplitter.t.sol:CairnFeeSplitterAndTimelockTest
+[PASS] test_MultiPartnerRevenueDistributionAndFloorEnforcement() (gas: 1511240)
+[PASS] test_TimelockEnforces48HourDelayOnGovernanceChanges() (gas: 160579)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 12.92ms (2.19ms CPU time)
+
+Ran 6 tests for test/CairnSecurityRegressions.t.sol:CairnSecurityRegressionsTest
+[PASS] test_Regression_C01_OneWeiMintCannotDestroyProtocolRevenue() (gas: 997099)
+[PASS] test_Regression_C02_BadDebtQuarantineAndForceRemoveUnbricksVault() (gas: 2101324)
+[PASS] test_Regression_H01_PausedRevertingTier1AdapterDoesNotDoSWithdrawals() (gas: 1410419)
+[PASS] test_Regression_H02_M01_SequencerFeedAnd25hHeartbeat() (gas: 315962)
+[PASS] test_Regression_H03_H05_M05_WatermarkSlowBleedCrisisPullAndWashCheck() (gas: 2060099)
+[PASS] test_Regression_H04_M02_M03_M07_SplitterAndDustDefenses() (gas: 1962581)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 10.97ms (8.10ms CPU time)
+
+Ran 12 tests for test/CairnVault.t.sol:CairnVaultTest
+[PASS] test_AdapterLossCircuitBreakerHaltsDepositsToImpairedVenue() (gas: 1490096)
+[PASS] test_April2026LiquidityFreezeWithdrawalWaterfall() (gas: 2287889)
+[PASS] test_ChainlinkDepegAndStaleOracleFailClosedWhileWithdrawalsStayOpen() (gas: 2225422)
+[PASS] test_DepositCapEnforced() (gas: 642866)
+[PASS] test_DepositRebalanceYieldHwmFeeAndFullRedeem() (gas: 3372818)
+[PASS] test_GuardianCanOnlyReduceRiskNeverExtractPrincipalOrRaiseCaps() (gas: 1788269)
+[PASS] test_HwmZeroFeeDuringDrawdownAndRecovery() (gas: 2179643)
+[PASS] test_InflationAndPreDepositDonationAttackNeutralized() (gas: 6629890)
+[PASS] test_RebalanceEnforcesCooldownAndSlippageGuard() (gas: 1757586)
+[PASS] test_RebalanceEnforcesHardPerAdapterCap() (gas: 733353)
+[PASS] test_RebalanceEnforcesTier1LiquidityFloor() (gas: 999393)
+[PASS] test_ZeroFounderCustodyAdminCannotRescuePrincipalOrExceedHardCeilings() (gas: 411530)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 30.04ms (21.57ms CPU time)
+
+Ran 2 tests for test/CairnVaultFuzz.t.sol:CairnVaultFuzzTest
+[PASS] testFuzz_DepositYieldFeeAndRedeemParity(uint256,uint256,uint16) (runs: 1000, μ: 1403128, ~: 1437767)
+[PASS] testFuzz_MultiDepositorFairness(uint256,uint256,uint256,uint256) (runs: 1000, μ: 1667850, ~: 1652672)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.71s (3.71s CPU time)
+
+Ran 1 test for test/CairnVaultInvariant.t.sol:CairnVaultInvariantTest
+[PASS]
+CairnVaultInvariantTest invariants:
+[PASS] invariant_GlobalAssetConservation
+[PASS] invariant_HighWaterMarkMonotonicWhileFunded
+[PASS] invariant_ImmutableSafetyCeilings
+[PASS] invariant_TotalAssetsAccountingConservation
+[PASS] invariant_ZeroNonCustodialLeakageToOperators
+ CairnVaultInvariantTest invariants (runs: 256, calls: 16384, reverts: 0)
+
+╭-------------------+--------------------+-------+---------+----------╮
+| Contract          | Selector           | Calls | Reverts | Discards |
++=====================================================================+
+| CairnVaultHandler | accrueFee          | 3317  | 0       | 0        |
+|-------------------+--------------------+-------+---------+----------|
+| CairnVaultHandler | accrueOrganicYield | 3247  | 0       | 0        |
+|-------------------+--------------------+-------+---------+----------|
+| CairnVaultHandler | deposit            | 3274  | 0       | 0        |
+|-------------------+--------------------+-------+---------+----------|
+| CairnVaultHandler | rebalanceToCaps    | 3327  | 0       | 0        |
+|-------------------+--------------------+-------+---------+----------|
+| CairnVaultHandler | redeem             | 3219  | 0       | 0        |
+╰-------------------+--------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 9.98s (9.97s CPU time)
+
+Ran 5 test suites in 10.03s (13.74s CPU time): 23 tests passed, 0 failed, 0 skipped (23 total tests)

@@ -1,0 +1,38 @@
+Compiling 1 files with Solc 0.8.24
+Solc 0.8.24 finished in 4.48s
+Compiler run successful!
+
+Ran 6 tests for test/CairnAdversarialAudit.t.sol:CairnAdversarialAuditPoCTest
+[PASS] testPoC_ADV01_DepositIgnoresAdapterLossCircuitBreaker() (gas: 395879)
+Logs:
+  [PoC ADV-01] Deposit SUCCEEDED despite -25% adapter bad debt! Minted shares: 54791894852109573
+
+[FAIL: Error != expected error: AdapterLossCircuitBreaker(0x212224D2F2d262cd093eE13240ca4873fcCBbA3C, 70000000000 [7e10], 70699999999 [7.069e10]) != AdapterLossCircuitBreaker(0x212224D2F2d262cd093eE13240ca4873fcCBbA3C, 70000000000 [7e10], 70700000000 [7.07e10])] testPoC_ADV02_PermissionlessSyncAdapterHighWaterDos() (gas: 379405)
+[PASS] testPoC_ADV03_QuarantineRecoveryChargesPhantomFeeOnForfeitedPrincipal() (gas: 1198209)
+Logs:
+  [PoC ADV-03] ZERO yield earned, yet Founder extracted phantom fee (micro-USDC): 2798600698
+
+[PASS] testPoC_ADV04_PermissionlessRefreshRateCheckpointZeroesApy() (gas: 186042)
+Logs:
+  [PoC ADV-04] Healthy APY bps: 499 -> Poisoned by attacker to: 0
+
+[PASS] testPoC_ADV06_RebalancePullRevertsOnQuarantinedAdapterWithRevertingTotalAssets() (gas: 370179)
+Logs:
+  [PoC ADV-06] Confirmed: pull-only crisis rebalance reverted due to unwrapped totalAssets()
+
+[PASS] testPoC_ADV07_CompromisedKeeperRepeatedSlippageChurnBleed() (gas: 18791506)
+Logs:
+  [PoC ADV-07] Compromised keeper bled totalAssets by (bps) in 48h: 207 micro-USDC: 4160086435
+
+Suite result: FAILED. 5 passed; 1 failed; 0 skipped; finished in 21.16ms (20.56ms CPU time)
+
+Ran 1 test suite in 26.51ms (21.16ms CPU time): 5 tests passed, 1 failed, 0 skipped (6 total tests)
+
+Failing tests:
+Encountered 1 failing test in test/CairnAdversarialAudit.t.sol:CairnAdversarialAuditPoCTest
+[FAIL: Error != expected error: AdapterLossCircuitBreaker(0x212224D2F2d262cd093eE13240ca4873fcCBbA3C, 70000000000 [7e10], 70699999999 [7.069e10]) != AdapterLossCircuitBreaker(0x212224D2F2d262cd093eE13240ca4873fcCBbA3C, 70000000000 [7e10], 70700000000 [7.07e10])] testPoC_ADV02_PermissionlessSyncAdapterHighWaterDos() (gas: 379405)
+
+Encountered a total of 1 failing tests, 5 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 1 failed test
+Tip: Run `forge test --debug --match-test <TEST_NAME>` to inspect one failing test in the debugger

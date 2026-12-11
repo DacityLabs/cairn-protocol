@@ -1,0 +1,45 @@
+[1/4] Fetching fresh DeFiLlama Yields snapshot...
+      Total DeFiLlama pools fetched: 15050
+      Base USDC pools (>= $1M TVL): 40
+        - morpho-blue          | SIRLOINUSDC        | TVL=$ 381.51M | base= 3.14% | rew= 1.74% | meta=None
+        - morpho-blue          | GTUSDCP            | TVL=$ 298.38M | base= 4.32% | rew= 0.00% | meta=None
+        - morpho-blue          | STEAKUSDC          | TVL=$ 153.02M | base= 4.31% | rew= 0.00% | meta=None
+        - midas-rwa            | USDC               | TVL=$ 103.79M | base= 6.54% | rew= 0.00% | meta=mGLO
+        - morpho-blue          | GTUSDCP            | TVL=$  95.45M | base= 4.31% | rew= 0.00% | meta=None
+        - morpho-blue          | STEAKUSDC          | TVL=$  91.75M | base= 3.22% | rew= 0.00% | meta=None
+        - morpho-blue          | OGUSDCB            | TVL=$  40.08M | base= 4.31% | rew= 0.00% | meta=None
+        - aave-v3              | USDC               | TVL=$  30.35M | base= 3.23% | rew= 0.00% | meta=None
+        - morpho-blue          | CSCBUSDC           | TVL=$  28.75M | base= 5.38% | rew= 0.64% | meta=None
+        - centrifuge-protocol  | USDC               | TVL=$  22.85M | base= 4.65% | rew= 0.00% | meta=Janus Henderson AAA CLO Fund
+        - morpho-blue          | SPARKUSDC          | TVL=$  11.18M | base= 3.88% | rew= 0.00% | meta=None
+        - morpho-blue          | BBQUSDC            | TVL=$  11.12M | base= 4.68% | rew= 0.00% | meta=None
+        - zerobase-cedefi      | USDC               | TVL=$  10.52M | base= 7.00% | rew= 2.00% | meta=None
+        - veranta              | USDC               | TVL=$   9.14M | base=23.57% | rew= 0.00% | meta=vault
+        - morpho-blue          | RE7VENICEUSDC      | TVL=$   7.30M | base= 2.25% | rew= 6.15% | meta=None
+        - morpho-blue          | STEAKUSDC          | TVL=$   7.16M | base= 4.10% | rew= 0.00% | meta=None
+        - fluid-lending        | USDC               | TVL=$   6.11M | base= 5.15% | rew= 0.00% | meta=None
+        - morpho-blue          | GTUSDCF            | TVL=$   4.31M | base= 5.20% | rew= 0.00% | meta=None
+        - morpho-blue          | NOONECOUSDC        | TVL=$   4.10M | base= 5.25% | rew= 3.33% | meta=None
+        - centrifuge-protocol  | USDC               | TVL=$   3.93M | base= 2.67% | rew= 0.00% | meta=Janus Henderson Treasury Fund
+
+[2/4] Fetching fresh Morpho Blue GraphQL live vaults & market allocations (Base + Ethereum)...
+      Live Morpho Base USDC vaults fetched: 17
+        - Gauntlet USDC Prime            | TVL=$298.39M | Liq= 88.7% | Fee= 0.0% | gross= 3.66% | netExRew= 3.66% | avgNet= 4.34%
+        - Steakhouse USDC                | TVL=$ 91.74M | Liq= 95.8% | Fee=25.0% | gross= 3.66% | netExRew= 2.73% | avgNet= 3.24%
+        - Steakhouse Prime USDC          | TVL=$  7.17M | Liq=100.0% | Fee= 5.0% | gross= 3.66% | netExRew= 3.48% | avgNet= 4.13%
+        - OUSD Vault V1                  | TVL=$  4.28M | Liq= 91.7% | Fee= 5.0% | gross= 4.13% | netExRew= 3.92% | avgNet= 4.60%
+        - Spark USDC Vault               | TVL=$  3.24M | Liq=100.0% | Fee=10.0% | gross= 3.66% | netExRew= 3.29% | avgNet= 3.90%
+        - Apostro Resolv USDC            | TVL=$  2.20M | Liq=  0.0% | Fee=10.0% | gross=297995.80% | netExRew=133843.08% | avgNet=135830.73%
+        - Moonwell Flagship USDC         | TVL=$  2.15M | Liq= 95.7% | Fee=15.0% | gross= 4.08% | netExRew= 3.45% | avgNet= 4.10%
+        - Yearn OG USDC                  | TVL=$  2.02M | Liq=100.0% | Fee=10.0% | gross= 4.31% | netExRew= 3.87% | avgNet= 4.56%
+        - Pangolins USDC                 | TVL=$  1.71M | Liq=100.0% | Fee=10.0% | gross= 3.66% | netExRew= 3.29% | avgNet= 3.90%
+        - Gauntlet USDC Core             | TVL=$  1.34M | Liq= 98.7% | Fee=10.0% | gross= 3.76% | netExRew= 3.37% | avgNet= 4.00%
+        - Steakhouse High Yield USDC v1. | TVL=$  0.77M | Liq= 99.9% | Fee= 0.0% | gross= 4.66% | netExRew= 4.66% | avgNet= 4.76%
+        - Seamless USDC Vault            | TVL=$  0.70M | Liq= 45.1% | Fee=15.0% | gross= 0.00% | netExRew= 0.00% | avgNet= 0.00%
+        - Safe x Steakhouse USDC         | TVL=$  0.51M | Liq=100.0% | Fee=10.0% | gross= 3.66% | netExRew= 3.29% | avgNet= 3.92%
+        - Extrafi XLend USDC             | TVL=$  0.43M | Liq=  0.0% | Fee=10.0% | gross= 0.00% | netExRew= 0.00% | avgNet= 0.00%
+        - UltraYield USDC                | TVL=$  0.34M | Liq= 37.9% | Fee= 0.0% | gross= 7.10% | netExRew= 7.10% | avgNet= 7.28%
+
+[3/4] Downloading full historical daily charts from DeFiLlama for Base USDC competitors & Eth benchmarks...
+
+[4/4] Done! Downloaded 38 historical daily series + provenance hashes.

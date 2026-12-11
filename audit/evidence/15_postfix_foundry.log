@@ -1,0 +1,104 @@
+Compiling 7 files with Solc 0.8.24
+Solc 0.8.24 finished in 11.55s
+Compiler run successful!
+
+Ran 2 tests for test/CairnAccountingAudit.t.sol:CairnAccountingAuditTest
+[PASS] test_ForensicReconciliation_CleanSingleDepositor50k() (gas: 25261692)
+Logs:
+  === CLEAN SINGLE-DEPOSITOR ($100 dead + $50k user + $6k yield) ===
+  Founder Fee ($480 expected)       : 479999998
+  User1 Redeemed (~$55,508.98)      : 55508982037
+  0xdead Seed + Pro-Rata (~$111.02) : 111017965
+
+[PASS] test_ForensicReconciliation_ExactDiscrepancyTrace() (gas: 27587850)
+Logs:
+  === EXACT WEI-BY-WEI RECONCILIATION (micro-USDC = 1e-6) ===
+  Total Inflows (100 + 250,000 + 50,000 + 6,000): 306100000000
+  Founder Treasury 8% HWM Fee                  : 479999998
+  User #1 Redeemed (16.6611% of pool)          : 50919693435
+  Deployer Redeemed (83.3056% of pool)         : 254598467180
+  Remaining 0xdead Seed + Yield + Dust         : 101839387
+  SUM OF ALL OUTFLOWS + REMAINING              : 306100000000
+  UNACCOUNTED WEI DELTA                        : 0
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 15.84ms (14.99ms CPU time)
+
+Ran 6 tests for test/CairnSecurityRegressions.t.sol:CairnSecurityRegressionsTest
+[PASS] test_Regression_C01_OneWeiMintCannotDestroyProtocolRevenue() (gas: 1066500)
+[PASS] test_Regression_C02_BadDebtQuarantineAndForceRemoveUnbricksVault() (gas: 2163508)
+[PASS] test_Regression_H01_PausedRevertingTier1AdapterDoesNotDoSWithdrawals() (gas: 1469880)
+[PASS] test_Regression_H02_M01_SequencerFeedAnd25hHeartbeat() (gas: 315962)
+[PASS] test_Regression_H03_H05_M05_WatermarkSlowBleedCrisisPullAndWashCheck() (gas: 2134723)
+[PASS] test_Regression_H04_M02_M03_M07_SplitterAndDustDefenses() (gas: 2050111)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 13.63ms (10.32ms CPU time)
+
+Ran 6 tests for test/CairnAdversarialAudit.t.sol:CairnAdversarialRegressionTest
+[PASS] test_Regression_ADV01_AdapterLossHaltsDepositsAndMints() (gas: 893422)
+[PASS] test_Regression_ADV02_SyncAdapterHighWaterRestrictedToAuthorizedRoles() (gas: 507470)
+[PASS] test_Regression_ADV03_ZeroPhantomFeeDuringAndAfterQuarantineRecovery() (gas: 1429794)
+[PASS] test_Regression_ADV04_RefreshRateCheckpointProtectedAgainstGriefing() (gas: 223049)
+[PASS] test_Regression_ADV06_RebalancePullSucceedsWhenQuarantinedTotalAssetsReverts() (gas: 457083)
+[PASS] test_Regression_ADV07_DailyCumulativeSlippageBudgetHaltsKeeperChurn() (gas: 2586179)
+Logs:
+  [Regression ADV-07] Compromised keeper halted cleanly! Total 24h loss bps: 17
+
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 9.66ms (6.28ms CPU time)
+
+Ran 2 tests for test/CairnFeeSplitter.t.sol:CairnFeeSplitterAndTimelockTest
+[PASS] test_MultiPartnerRevenueDistributionAndFloorEnforcement() (gas: 1562152)
+[PASS] test_TimelockEnforces48HourDelayOnGovernanceChanges() (gas: 160662)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 3.10ms (1.38ms CPU time)
+
+Ran 12 tests for test/CairnVault.t.sol:CairnVaultTest
+[PASS] test_AdapterLossCircuitBreakerHaltsDepositsToImpairedVenue() (gas: 1548966)
+[PASS] test_April2026LiquidityFreezeWithdrawalWaterfall() (gas: 2388468)
+[PASS] test_ChainlinkDepegAndStaleOracleFailClosedWhileWithdrawalsStayOpen() (gas: 2316049)
+[PASS] test_DepositCapEnforced() (gas: 702658)
+[PASS] test_DepositRebalanceYieldHwmFeeAndFullRedeem() (gas: 3520878)
+[PASS] test_GuardianCanOnlyReduceRiskNeverExtractPrincipalOrRaiseCaps() (gas: 1863729)
+[PASS] test_HwmZeroFeeDuringDrawdownAndRecovery() (gas: 2303584)
+[PASS] test_InflationAndPreDepositDonationAttackNeutralized() (gas: 6952298)
+[PASS] test_RebalanceEnforcesCooldownAndSlippageGuard() (gas: 1806208)
+[PASS] test_RebalanceEnforcesHardPerAdapterCap() (gas: 767821)
+[PASS] test_RebalanceEnforcesTier1LiquidityFloor() (gas: 1033883)
+[PASS] test_ZeroFounderCustodyAdminCannotRescuePrincipalOrExceedHardCeilings() (gas: 443859)
+Suite result: ok. 12 passed; 0 failed; 0 skipped; finished in 23.32ms (20.42ms CPU time)
+
+Ran 2 tests for test/CairnVaultFuzz.t.sol:CairnVaultFuzzTest
+[PASS] testFuzz_DepositYieldFeeAndRedeemParity(uint256,uint256,uint16) (runs: 1000, μ: 1470934, ~: 1508590)
+[PASS] testFuzz_MultiDepositorFairness(uint256,uint256,uint256,uint256) (runs: 1000, μ: 1807616, ~: 1789926)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 4.55s (4.55s CPU time)
+
+Ran 1 test for test/CairnVaultInvariant.t.sol:CairnVaultInvariantTest
+[PASS]
+CairnVaultInvariantTest invariants:
+[PASS] invariant_GlobalAssetConservation
+[PASS] invariant_HighWaterMarkMonotonicWhileFunded
+[PASS] invariant_ImmutableSafetyCeilings
+[PASS] invariant_TotalAssetsAccountingConservation
+[PASS] invariant_ZeroNonCustodialLeakageToOperators
+ CairnVaultInvariantTest invariants (runs: 256, calls: 16384, reverts: 8)
+
+╭-------------------+-----------------------------+-------+---------+----------╮
+| Contract          | Selector                    | Calls | Reverts | Discards |
++==============================================================================+
+| CairnVaultHandler | accrueAndDistributeFees     | 2013  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | accrueOrganicYield          | 2092  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | deposit                     | 1973  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | mintShares                  | 2057  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | rebalanceToCaps             | 1995  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | redeem                      | 2088  | 8       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | simulateMinorLossAndRecover | 2144  | 0       | 0        |
+|-------------------+-----------------------------+-------+---------+----------|
+| CairnVaultHandler | withdrawAssets              | 2022  | 0       | 0        |
+╰-------------------+-----------------------------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 12.97s (12.96s CPU time)
+
+Ran 7 test suites in 13.02s (17.58s CPU time): 31 tests passed, 0 failed, 0 skipped (31 total tests)
