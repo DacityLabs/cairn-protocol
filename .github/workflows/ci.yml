@@ -12,17 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: recursive
 
       - name: Install Foundry
         uses: foundry-rs/foundry-toolchain@v1
         with:
           version: v1.10.1
 
-      - name: Check Contract Sizes (EIP-170 <= 24,576 B)
+      - name: Check Production Contract Sizes (EIP-170 <= 24,576 B)
         working-directory: contracts
-        run: forge build --sizes
+        run: forge build --sizes --skip test --skip script
 
       - name: Run Unit, Regression, Fuzz & Invariant Tests
         working-directory: contracts
@@ -33,23 +31,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
         with:
-          submodules: recursive
+          version: v1.10.1
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install Foundry & Slither
+      - name: Install Slither & Solc 0.8.24
         run: |
-          curl -L https://foundry.paradigm.xyz | bash
-          echo "$HOME/.foundry/bin" >> $GITHUB_PATH
-          $HOME/.foundry/bin/foundryup -i v1.10.1
           pip install slither-analyzer solc-select
           solc-select install 0.8.24
           solc-select use 0.8.24
 
-      - name: Run Slither on src/
+      - name: Run Slither on Production Contracts
         working-directory: contracts
         run: slither . --filter-paths "lib/|test/|script/" --exclude-informational --exclude-low || true
 
@@ -58,19 +56,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
         with:
-          submodules: recursive
+          version: v1.10.1
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install Foundry & Halmos
-        run: |
-          curl -L https://foundry.paradigm.xyz | bash
-          echo "$HOME/.foundry/bin" >> $GITHUB_PATH
-          $HOME/.foundry/bin/foundryup -i v1.10.1
-          pip install halmos
+      - name: Install Halmos
+        run: pip install halmos
 
       - name: Prove Non-Custodial & Fee Hard-Cap Invariants
         working-directory: contracts

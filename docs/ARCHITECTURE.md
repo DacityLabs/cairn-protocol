@@ -39,7 +39,7 @@ All contracts compile cleanly well beneath the EIP-170 runtime bytecode ceiling 
 | `CairnFeeSplitter` | `contracts/src/CairnFeeSplitter.sol` | `9,842 B` | `14,734 B` | Permissionless fee share/USDC distributor with >=50% founder floor & blacklist-safe claims |
 | `ChainlinkPegGuard` | `contracts/src/ChainlinkPegGuard.sol` | `2,642 B` | `21,934 B` | Immutable Chainlink USDC/USD peg, 25h staleness & Base L2 sequencer guard |
 | `AaveV3Adapter` | `contracts/src/adapters/AaveV3Adapter.sol` | `7,216 B` | `17,360 B` | Direct Aave V3 Pool supply/withdraw adapter with active/paused bitmap checks |
-| `ERC4626Adapter` | `contracts/src/adapters/ERC4626Adapter.sol` | `7,312 B` | `17,264 B` | Generic zero-middleman ERC-4626 adapter (Morpho Gauntlet Prime & Fluid Lending `fUSDC`) |
+| `ERC4626Adapter` | `contracts/src/adapters/ERC4626Adapter.sol` | `7,771 B` | `16,805 B` | Generic zero-middleman ERC-4626 adapter (Morpho Gauntlet Prime & Fluid Lending `fUSDC`) |
 | `CompoundV3Adapter` | `contracts/src/adapters/CompoundV3Adapter.sol` | `6,778 B` | `17,798 B` | Direct Compound V3 Comet (`cUSDCv3`) adapter with `isWithdrawPaused()` guard |
 
 ---
