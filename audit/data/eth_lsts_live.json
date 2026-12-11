@@ -1,0 +1,112 @@
+[
+  {
+    "chain": "Ethereum",
+    "project": "lido",
+    "symbol": "STETH",
+    "tvlUsd": 13618175803,
+    "apyBase": 2.27488,
+    "apyReward": null,
+    "apy": 2.27488,
+    "rewardTokens": null,
+    "pool": "747c1d2a-c668-4682-b9f9-296708a3dd90",
+    "apyPct1D": -0.06129,
+    "apyPct7D": -0.50742,
+    "apyPct30D": -0.05625,
+    "stablecoin": false,
+    "ilRisk": "no",
+    "exposure": "single",
+    "predictions": {
+      "predictedClass": "Stable/Up",
+      "predictedProbability": 70,
+      "binnedConfidence": 2
+    },
+    "poolMeta": null,
+    "mu": 3.38033,
+    "sigma": 0.05573,
+    "count": 1650,
+    "outlier": false,
+    "underlyingTokens": [
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "il7d": null,
+    "apyBase7d": null,
+    "apyMean30d": 2.58969,
+    "volumeUsd1d": null,
+    "volumeUsd7d": null,
+    "apyBaseInception": null
+  },
+  {
+    "chain": "Ethereum",
+    "project": "ether.fi-stake",
+    "symbol": "WEETH",
+    "tvlUsd": 3199641346,
+    "apyBase": 3.47713,
+    "apyReward": 0,
+    "apy": 3.47713,
+    "rewardTokens": [
+      "0x8F08B70456eb22f6109F57b8fafE862ED28E6040"
+    ],
+    "pool": "46bd2bdf-6d92-4066-b482-e885ee172264",
+    "apyPct1D": -0.16574,
+    "apyPct7D": 1.0575,
+    "apyPct30D": 0.71376,
+    "stablecoin": false,
+    "ilRisk": "no",
+    "exposure": "single",
+    "predictions": {
+      "predictedClass": "Stable/Up",
+      "predictedProbability": 60,
+      "binnedConfidence": 1
+    },
+    "poolMeta": null,
+    "mu": 3.01769,
+    "sigma": 0.08281,
+    "count": 918,
+    "outlier": false,
+    "underlyingTokens": [
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "il7d": null,
+    "apyBase7d": 3.47713,
+    "apyMean30d": 2.56237,
+    "volumeUsd1d": null,
+    "volumeUsd7d": null,
+    "apyBaseInception": null
+  },
+  {
+    "chain": "Ethereum",
+    "project": "stader",
+    "symbol": "ETHX",
+    "tvlUsd": 56656445,
+    "apyBase": 2.24754,
+    "apyReward": null,
+    "apy": 2.24754,
+    "rewardTokens": null,
+    "pool": "90bfb3c2-5d35-4959-a275-ba5085b08aa3",
+    "apyPct1D": 0.08199,
+    "apyPct7D": 0.35454,
+    "apyPct30D": 0.02978,
+    "stablecoin": false,
+    "ilRisk": "no",
+    "exposure": "single",
+    "predictions": {
+      "predictedClass": "Stable/Up",
+      "predictedProbability": 68,
+      "binnedConfidence": 2
+    },
+    "poolMeta": null,
+    "mu": 2.84484,
+    "sigma": 0.07548,
+    "count": 1216,
+    "outlier": false,
+    "underlyingTokens": [
+      "0x0000000000000000000000000000000000000000"
+    ],
+    "il7d": null,
+    "apyBase7d": 2.24754,
+    "apyMean30d": 2.1125,
+    "volumeUsd1d": null,
+    "volumeUsd7d": null,
+    "apyBaseInception": null
+  }
+]

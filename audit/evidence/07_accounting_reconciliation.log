@@ -1,0 +1,26 @@
+Compiling 26 files with Solc 0.8.24
+Solc 0.8.24 finished in 5.01s
+Compiler run successful!
+
+Ran 2 tests for test/CairnAccountingAudit.t.sol:CairnAccountingAuditTest
+[PASS] test_ForensicReconciliation_CleanSingleDepositor50k() (gas: 24778219)
+Logs:
+  === CLEAN SINGLE-DEPOSITOR ($100 dead + $50k user + $6k yield) ===
+  Founder Fee ($480 expected)       : 479999998
+  User1 Redeemed (~$55,508.98)      : 55508982037
+  0xdead Seed + Pro-Rata (~$111.02) : 111017965
+
+[PASS] test_ForensicReconciliation_ExactDiscrepancyTrace() (gas: 26930014)
+Logs:
+  === EXACT WEI-BY-WEI RECONCILIATION (micro-USDC = 1e-6) ===
+  Total Inflows (100 + 250,000 + 50,000 + 6,000): 306100000000
+  Founder Treasury 8% HWM Fee                  : 479999998
+  User #1 Redeemed (16.6611% of pool)          : 50919693435
+  Deployer Redeemed (83.3056% of pool)         : 254598467180
+  Remaining 0xdead Seed + Yield + Dust         : 101839387
+  SUM OF ALL OUTFLOWS + REMAINING              : 306100000000
+  UNACCOUNTED WEI DELTA                        : 0
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 9.82ms (10.28ms CPU time)
+
+Ran 1 test suite in 15.72ms (9.82ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)

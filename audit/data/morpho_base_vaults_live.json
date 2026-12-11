@@ -1,0 +1,4650 @@
+{
+  "data": {
+    "vaults": {
+      "items": [
+        {
+          "address": "0xeE8F4eC5672F09119b96Ab6fB59C27E1b7e44b61",
+          "name": "Gauntlet USDC Prime",
+          "symbol": "gtUSDCp",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 298431833213110,
+            "totalAssetsUsd": 298392906.36164933,
+            "fee": 0,
+            "apy": 0.0366330251119996,
+            "netApy": 0.0366330251119996,
+            "netApyExcludingRewards": 0.0366330251119996,
+            "avgNetApy": 0.04339704052979787,
+            "sharePriceNumber": 1.123782638893964,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 48.828716049052325,
+                    "borrowAssetsUsd": 44.2151659098109,
+                    "liquidityAssetsUsd": 4.613550139241423,
+                    "utilization": 0.9055156368517504,
+                    "supplyApy": 0.0017329063458824373,
+                    "borrowApy": 0.001913896202748291
+                  }
+                }
+              },
+              {
+                "supplyAssets": 462990785014,
+                "supplyAssetsUsd": 462930.39342198434,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 331051.0645529804,
+                    "borrowAssetsUsd": 302256.9242140274,
+                    "liquidityAssetsUsd": 28794.140338952984,
+                    "utilization": 0.9130220578573465,
+                    "supplyApy": 0.04953205637612903,
+                    "borrowApy": 0.05437679362962617
+                  }
+                }
+              },
+              {
+                "supplyAssets": 4525255230754,
+                "supplyAssetsUsd": 4524664.9655122105,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              },
+              {
+                "supplyAssets": 6847664719,
+                "supplyAssetsUsd": 6846.771523309382,
+                "supplyCap": "100000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 27437447394483,
+                "supplyAssetsUsd": 27433868.508719753,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 265999292138140,
+                "supplyAssetsUsd": 265964595.72247204,
+                "supplyCap": 750000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 264648690780805,
+            "usd": 264614170.53487688
+          }
+        },
+        {
+          "address": "0xbeeF010f9cb27031ad51e3333f9aF9C6B1228183",
+          "name": "Steakhouse USDC",
+          "symbol": "steakUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 91749439558066,
+            "totalAssetsUsd": 91737471.9446689,
+            "fee": 0.25,
+            "apy": 0.036631638186260924,
+            "netApy": 0.027349809139198898,
+            "netApyExcludingRewards": 0.027349809155398145,
+            "avgNetApy": 0.03239839520339771,
+            "sharePriceNumber": 1.110603973360861,
+            "allocation": [
+              {
+                "supplyAssets": 193762685660,
+                "supplyAssetsUsd": 193737.41164280786,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 76107439597830,
+                "supplyAssetsUsd": 76097512.29562372,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 7963189325645,
+                "supplyAssetsUsd": 7962150.62315574,
+                "supplyCap": 200000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 7485004809222,
+                "supplyAssetsUsd": 7484028.480164694,
+                "supplyCap": 200000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 87868059723573,
+            "usd": 87856598.38959877
+          }
+        },
+        {
+          "address": "0xBEEFE94c8aD530842bfE7d8B397938fFc1cb83b2",
+          "name": "Steakhouse Prime USDC",
+          "symbol": "steakUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 7169285172109,
+            "totalAssetsUsd": 7168350.02488972,
+            "fee": 0.05,
+            "apy": 0.03664395117680648,
+            "netApy": 0.034780264095631015,
+            "netApyExcludingRewards": 0.03478026411357907,
+            "avgNetApy": 0.041258733846117,
+            "sharePriceNumber": 1.067763949688428,
+            "allocation": [
+              {
+                "supplyAssets": 5399632752410,
+                "supplyAssetsUsd": 5398928.435113041,
+                "supplyCap": 200000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 132120774900,
+                "supplyAssetsUsd": 132103.54133036357,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 738471803559,
+                "supplyAssetsUsd": 738375.4787738873,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 897924780592,
+                "supplyAssetsUsd": 897807.6570794691,
+                "supplyCap": 200000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 7168150111461,
+            "usd": 7167215.11229676
+          }
+        },
+        {
+          "address": "0x43Cd00De63485618A5CEEBE0de364cD6cBeB26E7",
+          "name": "Metronome msETH Vault",
+          "symbol": "gtmsETHc",
+          "asset": {
+            "symbol": "msETH",
+            "address": "0x7Ba6F01772924a82D9626c126347A28299E98c98",
+            "decimals": 18
+          },
+          "state": {
+            "totalAssets": "3540959388039936440054",
+            "totalAssetsUsd": 4407871.954582855,
+            "fee": 0.05,
+            "apy": 8.178864922921069e-05,
+            "netApy": 7.769905001483563e-05,
+            "netApyExcludingRewards": 7.769905789944822e-05,
+            "avgNetApy": 7.784686816370012e-05,
+            "sharePriceNumber": 1.0377924181042912,
+            "allocation": [
+              {
+                "supplyAssets": "3534948016961832533537",
+                "supplyAssetsUsd": 4400388.854360565,
+                "supplyCap": "1000000000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "msETH"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 4400388.854360565,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 4400388.854360565,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": "5962171219621946869",
+                "supplyAssetsUsd": 7421.855047577923,
+                "supplyCap": "5000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "msETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wsuperOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 7423.163673929552,
+                    "borrowAssetsUsd": 6427.5945445849975,
+                    "liquidityAssetsUsd": 995.5691293445549,
+                    "utilization": 0.8658834463207333,
+                    "supplyApy": 0.04787104263115303,
+                    "borrowApy": 0.05548804124155167
+                  }
+                }
+              },
+              {
+                "supplyAssets": "49199858481959648",
+                "supplyAssetsUsd": 61.245174712980756,
+                "supplyCap": "1000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "msETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 61.372141488605095,
+                    "borrowAssetsUsd": 61.371882332817115,
+                    "liquidityAssetsUsd": 0.000259155787987907,
+                    "utilization": 0.999995777305766,
+                    "supplyApy": 0.24559006132826994,
+                    "borrowApy": 0.2455912164237794
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": "3535747784016996250573",
+            "usd": 4401384.423749064
+          }
+        },
+        {
+          "address": "0x581Cc9a73Ec7431723A4a80699B8f801205841F1",
+          "name": "OUSD Vault V1",
+          "symbol": "OUSDb-V1",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 4278419093292,
+            "totalAssetsUsd": 4277861.024862308,
+            "fee": 0.05,
+            "apy": 0.04131473872128483,
+            "netApy": 0.03920903679770766,
+            "netApyExcludingRewards": 0.039209036822287026,
+            "avgNetApy": 0.04595865213670036,
+            "sharePriceNumber": 1.041682581768122,
+            "allocation": [
+              {
+                "supplyAssets": 392994256517,
+                "supplyAssetsUsd": 392942.99513216835,
+                "supplyCap": 6650000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "superOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 403730.1519664478,
+                    "borrowAssetsUsd": 365377.52096654975,
+                    "liquidityAssetsUsd": 38352.63099989809,
+                    "utilization": 0.9050042935532707,
+                    "supplyApy": 0.05758232573168748,
+                    "borrowApy": 0.06381564877258235
+                  }
+                }
+              },
+              {
+                "supplyAssets": 2631733879188,
+                "supplyAssetsUsd": 2631390.6010842663,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 161228405323,
+                "supplyAssetsUsd": 161207.37501226648,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              },
+              {
+                "supplyAssets": 5338634986,
+                "supplyAssetsUsd": 5337.9386251296955,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 38750002860,
+                "supplyAssetsUsd": 38744.94838712694,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 1048373914418,
+                "supplyAssetsUsd": 1048237.166621351,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 46768321.60903757,
+                    "borrowAssetsUsd": 38356454.58664301,
+                    "liquidityAssetsUsd": 8411867.022394551,
+                    "utilization": 0.8201375047684193,
+                    "supplyApy": 0.04804305528376642,
+                    "borrowApy": 0.05888409274134023
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 3923782471068,
+            "usd": 3923270.6607300383
+          }
+        },
+        {
+          "address": "0x7BfA7C4f149E7415b73bdeDfe609237e29CBF34A",
+          "name": "Spark USDC Vault",
+          "symbol": "sparkUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 3240328020423,
+            "totalAssetsUsd": 3239905.3585166717,
+            "fee": 0.1,
+            "apy": 0.03660612545848208,
+            "netApy": 0.032886006660731264,
+            "netApyExcludingRewards": 0.03288600669004705,
+            "avgNetApy": 0.03900990983152819,
+            "sharePriceNumber": 1.089914384776829,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "24519928653854221733733552434404946937899825954937634815",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 3240328020423,
+                "supplyAssetsUsd": 3239905.3585166717,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 3240328020423,
+            "usd": 3239905.3585166717
+          }
+        },
+        {
+          "address": "0xa0E430870c4604CcfC7B38Ca7845B1FF653D0ff1",
+          "name": "Moonwell Flagship ETH",
+          "symbol": "mwETH",
+          "asset": {
+            "symbol": "WETH",
+            "address": "0x4200000000000000000000000000000000000006",
+            "decimals": 18
+          },
+          "state": {
+            "totalAssets": "1536163405504742890617",
+            "totalAssetsUsd": 2210143.013319042,
+            "fee": 0.15,
+            "apy": 0.017758513645877404,
+            "netApy": 0.016679089264975605,
+            "netApyExcludingRewards": 0.015074767660661821,
+            "avgNetApy": 0.01667052919866172,
+            "sharePriceNumber": 1.0356165034287865,
+            "allocation": [
+              {
+                "supplyAssets": "53150969921451975873",
+                "supplyAssetsUsd": 76470.5397889814,
+                "supplyCap": "1000000000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 396353.88142977434,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 396353.88142977434,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "30000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 3032318.738269,
+                    "borrowAssetsUsd": 2713564.9781602817,
+                    "liquidityAssetsUsd": 318753.7601087182,
+                    "utilization": 0.8948811824806125,
+                    "supplyApy": 0.0183776297322885,
+                    "borrowApy": 0.02055843865390294
+                  }
+                }
+              },
+              {
+                "supplyAssets": "137348853812588147402",
+                "supplyAssetsUsd": 197609.58277842068,
+                "supplyCap": "500000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "rETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 197663.43102027453,
+                    "borrowAssetsUsd": 177908.84411516564,
+                    "liquidityAssetsUsd": 19754.586905108914,
+                    "utilization": 0.9000594758315075,
+                    "supplyApy": 0.01855875892019933,
+                    "borrowApy": 0.020640610328788944
+                  }
+                }
+              },
+              {
+                "supplyAssets": "843737854914782487650",
+                "supplyAssetsUsd": 1213921.200329586,
+                "supplyCap": "5000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 5670123.9482121905,
+                    "borrowAssetsUsd": 5096113.598333381,
+                    "liquidityAssetsUsd": 574010.3498788091,
+                    "utilization": 0.898765819738421,
+                    "supplyApy": 0.018561021930358367,
+                    "borrowApy": 0.020673147866859608
+                  }
+                }
+              },
+              {
+                "supplyAssets": "16271296473187904419",
+                "supplyAssetsUsd": 23410.199780174346,
+                "supplyCap": "5000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USDC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 23411.151877005577,
+                    "borrowAssetsUsd": 16660.84795179704,
+                    "liquidityAssetsUsd": 6750.30392520854,
+                    "utilization": 0.7116628878120822,
+                    "supplyApy": 0.0006518672629525189,
+                    "borrowApy": 0.0009160985635825751
+                  }
+                }
+              },
+              {
+                "supplyAssets": "2893232393103816328",
+                "supplyAssetsUsd": 4162.615341969874,
+                "supplyCap": "10000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 88306.0331600399,
+                    "borrowAssetsUsd": 80141.29295275056,
+                    "liquidityAssetsUsd": 8164.74020728933,
+                    "utilization": 0.9075404033550901,
+                    "supplyApy": 0.01881511809983055,
+                    "borrowApy": 0.020751748841844993
+                  }
+                }
+              },
+              {
+                "supplyAssets": "482761197989628558945",
+                "supplyAssetsUsd": 694568.8752999096,
+                "supplyCap": "5000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "weETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 694695.4263663305,
+                    "borrowAssetsUsd": 626090.2235353078,
+                    "liquidityAssetsUsd": 68605.20283102272,
+                    "utilization": 0.9012441996489473,
+                    "supplyApy": 0.018676665769853214,
+                    "borrowApy": 0.020744291087497646
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": "521117427462046228079",
+            "usd": 749753.5986711005
+          }
+        },
+        {
+          "address": "0xcdDCDd18A16ED441F6CB10c3909e5e7ec2B9e8f3",
+          "name": "Apostro Resolv USDC",
+          "symbol": "aprUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 2204791951088,
+            "totalAssetsUsd": 2204504.362435484,
+            "fee": 0.1,
+            "apy": 2979.9579868427436,
+            "netApy": 1338.430764305501,
+            "netApyExcludingRewards": 1338.43076431395,
+            "avgNetApy": 1358.3072830755527,
+            "sharePriceNumber": 120.46601576566391,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "24519928653854221733733552434404946937899825954937634815",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "PT-USR-24APR2025"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 30.505935347707226,
+                    "borrowAssetsUsd": 30.484600130993268,
+                    "liquidityAssetsUsd": 0.021335216713955996,
+                    "utilization": 0.9993006207981897,
+                    "supplyApy": 2841.5919177384208,
+                    "borrowApy": 2857.4570002013356
+                  }
+                }
+              },
+              {
+                "supplyAssets": 2204791951084,
+                "supplyAssetsUsd": 2204504.3624314843,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "RLP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2296293.201461993,
+                    "borrowAssetsUsd": 2296293.201461993,
+                    "liquidityAssetsUsd": 0,
+                    "utilization": 1,
+                    "supplyApy": 2979.9579868427436,
+                    "borrowApy": 2979.9579868427436
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USR"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 152328698.49974954,
+                    "borrowAssetsUsd": 152328698.49974856,
+                    "liquidityAssetsUsd": 9.998695619999999e-07,
+                    "utilization": 0.9999999999999934,
+                    "supplyApy": 2979.957986654728,
+                    "borrowApy": 2979.9579867487373
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USR"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 66.31445094722132,
+                    "borrowAssetsUsd": 66.31392301609259,
+                    "liquidityAssetsUsd": 0.000527931128736,
+                    "utilization": 0.9999920389730866,
+                    "supplyApy": 2978.3446936915457,
+                    "borrowApy": 2978.534437599318
+                  }
+                }
+              },
+              {
+                "supplyAssets": 4,
+                "supplyAssetsUsd": 3.9994782479999994e-06,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "PT-USR-25SEP2025"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 14398.769794251913,
+                    "borrowAssetsUsd": 14398.769794251913,
+                    "liquidityAssetsUsd": 0,
+                    "utilization": 1,
+                    "supplyApy": 2979.9579868427436,
+                    "borrowApy": 2979.9579868427436
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "aprUSR"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 0.027548406172223996,
+                    "borrowAssetsUsd": 3.499543466999999e-05,
+                    "liquidityAssetsUsd": 0.027513410737553996,
+                    "utilization": 0.001270325203252032,
+                    "supplyApy": 3.1892361885612653e-07,
+                    "borrowApy": 0.00025109008688009696
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 0,
+            "usd": 0
+          }
+        },
+        {
+          "address": "0xc1256Ae5FF1cf2719D4937adb3bbCCab2E00A2Ca",
+          "name": "Moonwell Flagship USDC",
+          "symbol": "mwUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 2149006057948,
+            "totalAssetsUsd": 2148725.7458958128,
+            "fee": 0.15,
+            "apy": 0.04076756302912105,
+            "netApy": 0.03567565842071847,
+            "netApyExcludingRewards": 0.03454809684277838,
+            "avgNetApy": 0.0410268359430392,
+            "sharePriceNumber": 1.098152907908533,
+            "allocation": [
+              {
+                "supplyAssets": 108579505327,
+                "supplyAssetsUsd": 108565.34243348415,
+                "supplyCap": 30000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 1917371735922,
+                "supplyAssetsUsd": 1917121.6377875095,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "100000000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 123054816699,
+                "supplyAssetsUsd": 123038.7656748194,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 2055907508224,
+            "usd": 2055639.339760442
+          }
+        },
+        {
+          "address": "0xef417a2512C5a41f69AE4e021648b69a7CdE5D03",
+          "name": "Yearn OG USDC",
+          "symbol": "ymvOG-USDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 2016986852831,
+            "totalAssetsUsd": 2016723.76109989,
+            "fee": 0.1,
+            "apy": 0.04312589491097957,
+            "netApy": 0.038730906700288885,
+            "netApyExcludingRewards": 0.03873090672977056,
+            "avgNetApy": 0.04556866849298591,
+            "sharePriceNumber": 1.098920171837739,
+            "allocation": [
+              {
+                "supplyAssets": 1075725293402,
+                "supplyAssetsUsd": 1075584.9779461792,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 46768321.60903757,
+                    "borrowAssetsUsd": 38356454.58664301,
+                    "liquidityAssetsUsd": 8411867.022394551,
+                    "utilization": 0.8201375047684193,
+                    "supplyApy": 0.04804305528376642,
+                    "borrowApy": 0.05888409274134023
+                  }
+                }
+              },
+              {
+                "supplyAssets": 8513891048,
+                "supplyAssetsUsd": 8512.780513079479,
+                "supplyCap": 500000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1118212.1682053795,
+                    "borrowAssetsUsd": 981101.9869423098,
+                    "liquidityAssetsUsd": 137110.1812630696,
+                    "utilization": 0.8773844667751041,
+                    "supplyApy": 0.04719750425536278,
+                    "borrowApy": 0.053968470700836345
+                  }
+                }
+              },
+              {
+                "supplyAssets": 54691719507,
+                "supplyAssetsUsd": 54684.58562849094,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbDOGE"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2105985.469462272,
+                    "borrowAssetsUsd": 1704340.445693391,
+                    "liquidityAssetsUsd": 401645.0237688808,
+                    "utilization": 0.8092840479704572,
+                    "supplyApy": 0.04705411348626141,
+                    "borrowApy": 0.05846147040427913
+                  }
+                }
+              },
+              {
+                "supplyAssets": 6265764676,
+                "supplyAssetsUsd": 6264.947382187191,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 200000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "YFI"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 83.09779147625918,
+                    "borrowAssetsUsd": 0.0027676389476159998,
+                    "liquidityAssetsUsd": 83.09502383731156,
+                    "utilization": 3.3305806309024e-05,
+                    "supplyApy": 3.2267640406001965e-07,
+                    "borrowApy": 0.009735728378876094
+                  }
+                }
+              },
+              {
+                "supplyAssets": 803197040071,
+                "supplyAssetsUsd": 803092.2726554871,
+                "supplyCap": 23129830192658,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 50597012928,
+                "supplyAssetsUsd": 50590.413154827686,
+                "supplyCap": 111919882572410,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 3080064654,
+                "supplyAssetsUsd": 3079.662896526661,
+                "supplyCap": 3159000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "superOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 403730.1519664478,
+                    "borrowAssetsUsd": 365377.52096654975,
+                    "liquidityAssetsUsd": 38352.63099989809,
+                    "utilization": 0.9050042935532707,
+                    "supplyApy": 0.05758232573168748,
+                    "borrowApy": 0.06381564877258235
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 14916066543,
+                "supplyAssetsUsd": 14914.120921112262,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbLTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 567023.4258717402,
+                    "borrowAssetsUsd": 457159.62047526304,
+                    "liquidityAssetsUsd": 109863.80539647714,
+                    "utilization": 0.8062446798779559,
+                    "supplyApy": 0.047077089842261714,
+                    "borrowApy": 0.05871701659106091
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 2016986852829,
+            "usd": 2016723.7610978903
+          }
+        },
+        {
+          "address": "0x1401d1271C47648AC70cBcdfA3776D4A87CE006B",
+          "name": "Pangolins USDC",
+          "symbol": "pUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 1708852374196,
+            "totalAssetsUsd": 1708629.4749100143,
+            "fee": 0.1,
+            "apy": 0.03660606432741574,
+            "netApy": 0.032885951840217024,
+            "netApyExcludingRewards": 0.03288595186953281,
+            "avgNetApy": 0.039008116471442866,
+            "sharePriceNumber": 1.044983848230792,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 500000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 1708852374196,
+                "supplyAssetsUsd": 1708629.4749100143,
+                "supplyCap": 500000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 1708852374196,
+            "usd": 1708629.4749100143
+          }
+        },
+        {
+          "address": "0xc0c5689e6f4D256E861F65465b691aeEcC0dEb12",
+          "name": "Gauntlet USDC Core",
+          "symbol": "gtUSDCc",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 1340641851224,
+            "totalAssetsUsd": 1340466.98058221,
+            "fee": 0.1,
+            "apy": 0.03755625059539859,
+            "netApy": 0.033738011484373207,
+            "netApyExcludingRewards": 0.033738011494153196,
+            "avgNetApy": 0.039968093800456295,
+            "sharePriceNumber": 1.120957258504529,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              },
+              {
+                "supplyAssets": 519668554,
+                "supplyAssetsUsd": 519.6007694731533,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 22617413754,
+                "supplyAssetsUsd": 22614.463583784753,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "LBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 40630.71741509767,
+                    "borrowAssetsUsd": 35767.90390051394,
+                    "liquidityAssetsUsd": 4862.813514583732,
+                    "utilization": 0.8803168188022987,
+                    "supplyApy": 0.09437395706697549,
+                    "borrowApy": 0.10787437176990013
+                  }
+                }
+              },
+              {
+                "supplyAssets": 19595314869,
+                "supplyAssetsUsd": 19592.758895319115,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 500000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "weETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 16526.644344342814,
+                    "borrowAssetsUsd": 13272.847736432308,
+                    "liquidityAssetsUsd": 3253.796607910506,
+                    "utilization": 0.8031181321437281,
+                    "supplyApy": 0.037706304973254175,
+                    "borrowApy": 0.047164853486818564
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 331051.0645529804,
+                    "borrowAssetsUsd": 302256.9242140274,
+                    "liquidityAssetsUsd": 28794.140338952984,
+                    "utilization": 0.9130220578573465,
+                    "supplyApy": 0.04953205637612903,
+                    "borrowApy": 0.05437679362962617
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 48.828716049052325,
+                    "borrowAssetsUsd": 44.2151659098109,
+                    "liquidityAssetsUsd": 4.613550139241423,
+                    "utilization": 0.9055156368517504,
+                    "supplyApy": 0.0017329063458824373,
+                    "borrowApy": 0.001913896202748291
+                  }
+                }
+              },
+              {
+                "supplyAssets": 1297909173550,
+                "supplyAssetsUsd": 1297739.8768732203,
+                "supplyCap": 200000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 280497,
+                "supplyAssetsUsd": 0.28046041253231396,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "100000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 1322887885363,
+            "usd": 1322715.3305130089
+          }
+        },
+        {
+          "address": "0x13f9e48e5240bA49F1f1838c81c6eB79c27FD467",
+          "name": "Jarvis jEUR",
+          "symbol": "mjEUR",
+          "asset": {
+            "symbol": "jEUR",
+            "address": "0x4154550f4Db74Dc38d1FE98e1F3F28ed6daD627d",
+            "decimals": 18
+          },
+          "state": {
+            "totalAssets": "1106039821994381489367409",
+            "totalAssetsUsd": 1192295.7539239011,
+            "fee": 0.1,
+            "apy": 0.011340964553659334,
+            "netApy": 0.010201104230820445,
+            "netApyExcludingRewards": 0.010201104237191986,
+            "avgNetApy": 0.010173217473693708,
+            "sharePriceNumber": 1.0139448305134247,
+            "allocation": [
+              {
+                "supplyAssets": "21997873009287945151609",
+                "supplyAssetsUsd": 23713.40530672542,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "EURCARRY73"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 23724.17690282786,
+                    "borrowAssetsUsd": 21574.635264050237,
+                    "liquidityAssetsUsd": 2149.5416387776218,
+                    "utilization": 0.9093944692967871,
+                    "supplyApy": 0.036708674268771,
+                    "borrowApy": 0.04043908067205906
+                  }
+                }
+              },
+              {
+                "supplyAssets": "650418803020000000000000",
+                "supplyAssetsUsd": 701142.5463096496,
+                "supplyCap": "1000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 701205.0532271658,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 701205.0532271658,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": "27698163981938474336506",
+                "supplyAssetsUsd": 29858.240770756747,
+                "supplyCap": "500000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "steakUSDC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 29966.392420839573,
+                    "borrowAssetsUsd": 27871.494284546738,
+                    "liquidityAssetsUsd": 2094.898136292835,
+                    "utilization": 0.9300917472189286,
+                    "supplyApy": 0.03838734132925069,
+                    "borrowApy": 0.04133148951997343
+                  }
+                }
+              },
+              {
+                "supplyAssets": "65477451583590924731079",
+                "supplyAssetsUsd": 70583.79449674992,
+                "supplyCap": "500000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "gtusdcp"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 70605.36557228923,
+                    "borrowAssetsUsd": 64958.32606669127,
+                    "liquidityAssetsUsd": 5647.03950559797,
+                    "utilization": 0.9200196832092562,
+                    "supplyApy": 0.022224204849145137,
+                    "borrowApy": 0.024179406590687156
+                  }
+                }
+              },
+              {
+                "supplyAssets": "73383360339852805735800",
+                "supplyAssetsUsd": 79106.25567179495,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 79107.34315038049,
+                    "borrowAssetsUsd": 74348.044873125,
+                    "liquidityAssetsUsd": 4759.29827725547,
+                    "utilization": 0.9398374653006839,
+                    "supplyApy": 0.039262304251295274,
+                    "borrowApy": 0.041827498996268045
+                  }
+                }
+              },
+              {
+                "supplyAssets": "19273807387854622782615",
+                "supplyAssetsUsd": 20776.899939325078,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 20778.007655723453,
+                    "borrowAssetsUsd": 18701.04526545921,
+                    "liquidityAssetsUsd": 2076.9623902642406,
+                    "utilization": 0.9000403491673502,
+                    "supplyApy": 0.039564943688377055,
+                    "borrowApy": 0.044054547219871044
+                  }
+                }
+              },
+              {
+                "supplyAssets": "42626490041359059043693",
+                "supplyAssetsUsd": 45950.77145536089,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 45951.867161485396,
+                    "borrowAssetsUsd": 42188.447873888836,
+                    "liquidityAssetsUsd": 3763.419287596548,
+                    "utilization": 0.9181008407259921,
+                    "supplyApy": 0.037436299861658216,
+                    "borrowApy": 0.040843129143895915
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USDC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 4.860338434007154,
+                    "borrowAssetsUsd": 3.2339588418452745e-18,
+                    "liquidityAssetsUsd": 4.860338434007154,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0.00025003122118847645
+                  }
+                }
+              },
+              {
+                "supplyAssets": "50003042508490629507",
+                "supplyAssetsUsd": 53.90259381316613,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "PT-sjEUR(jEURx)-2026/10/13"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 64.73615626867392,
+                    "borrowAssetsUsd": 62.17661853982036,
+                    "liquidityAssetsUsd": 2.559537728853557,
+                    "utilization": 0.9604620064523026,
+                    "supplyApy": 0.004546661722211592,
+                    "borrowApy": 0.004734270165632039
+                  }
+                }
+              },
+              {
+                "supplyAssets": "100000000000000000000",
+                "supplyAssetsUsd": 107.79862806150915,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "EUTBL"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 118.57849086766007,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 118.57849086766007,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0.00025003122118847645
+                  }
+                }
+              },
+              {
+                "supplyAssets": "5000006769433638196295",
+                "supplyAssetsUsd": 5389.938700432046,
+                "supplyCap": "100000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USDC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 5389.938700432046,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 5389.938700432047,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0.00025003122118847645
+                  }
+                }
+              },
+              {
+                "supplyAssets": "200013862818555528760305",
+                "supplyAssetsUsd": 215612.20005123178,
+                "supplyCap": "200000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "jEUR"
+                  },
+                  "collateralAsset": {
+                    "symbol": "PT-sjEUR(jEURx)-2027/01/13"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 237173.92667483,
+                    "borrowAssetsUsd": 203248.3457765829,
+                    "liquidityAssetsUsd": 33925.580898247106,
+                    "utilization": 0.8569590621790407,
+                    "supplyApy": 0.020481474852867877,
+                    "borrowApy": 0.02394080247769401
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": "706001177376439821883536",
+            "usd": 761059.5833099039
+          }
+        },
+        {
+          "address": "0xBeEF086b8807Dc5E5A1740C5E3a7C4c366eA6ab5",
+          "name": "Steakhouse EURC",
+          "symbol": "steakEURC",
+          "asset": {
+            "symbol": "EURC",
+            "address": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 992269159958,
+            "totalAssetsUsd": 1070717.9597442793,
+            "fee": 0.05,
+            "apy": 0.008224458245346337,
+            "netApy": 0.0078116334346579296,
+            "netApyExcludingRewards": 0.007811633447370867,
+            "avgNetApy": 0.00787067323684032,
+            "sharePriceNumber": 1.061891713258795,
+            "allocation": [
+              {
+                "supplyAssets": 499630941066,
+                "supplyAssetsUsd": 539131.763266678,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2920124.75337243,
+                    "borrowAssetsUsd": 1600648.607218045,
+                    "liquidityAssetsUsd": 1319476.1461543846,
+                    "utilization": 0.5481439124713656,
+                    "supplyApy": 0.008184205987691642,
+                    "borrowApy": 0.01498110299564741
+                  }
+                }
+              },
+              {
+                "supplyAssets": 339802212462,
+                "supplyAssetsUsd": 366666.9753792457,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1678534.4189320842,
+                    "borrowAssetsUsd": 922529.1487732724,
+                    "liquidityAssetsUsd": 756005.2701588117,
+                    "utilization": 0.5496039511422132,
+                    "supplyApy": 0.008303727687029156,
+                    "borrowApy": 0.015159946278231544
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 12534.042014682378,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 12534.042014682378,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 226028.63466608332,
+                    "borrowAssetsUsd": 104619.1457210838,
+                    "liquidityAssetsUsd": 121409.48894499955,
+                    "utilization": 0.4628579289329415,
+                    "supplyApy": 0.007687462176557724,
+                    "borrowApy": 0.01668280171443559
+                  }
+                }
+              },
+              {
+                "supplyAssets": 152836006430,
+                "supplyAssetsUsd": 164919.2210983558,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 447347.9927476064,
+                    "borrowAssetsUsd": 262298.57688496757,
+                    "liquidityAssetsUsd": 185049.41586263888,
+                    "utilization": 0.5863412402365608,
+                    "supplyApy": 0.008228411402810509,
+                    "borrowApy": 0.014074185602249316
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 992269159958,
+            "usd": 1070717.9597442793
+          }
+        },
+        {
+          "address": "0xBEEFA7B88064FeEF0cEe02AAeBBd95D30df3878F",
+          "name": "Steakhouse High Yield USDC v1.1",
+          "symbol": "bbqUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 769749384669,
+            "totalAssetsUsd": 769648.9800987625,
+            "fee": 0,
+            "apy": 0.04656956231024576,
+            "netApy": 0.04656956231024576,
+            "netApyExcludingRewards": 0.04656956231024576,
+            "avgNetApy": 0.047560311682578016,
+            "sharePriceNumber": 1.076143109657589,
+            "allocation": [
+              {
+                "supplyAssets": 4128145967,
+                "supplyAssetsUsd": 4127.607499896357,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "weETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 16526.644344342814,
+                    "borrowAssetsUsd": 13272.847736432308,
+                    "liquidityAssetsUsd": 3253.796607910506,
+                    "utilization": 0.8031181321437281,
+                    "supplyApy": 0.037706304973254175,
+                    "borrowApy": 0.047164853486818564
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "reUSD"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 8819.940469522358,
+                    "borrowAssetsUsd": 533.4832884289167,
+                    "liquidityAssetsUsd": 8286.457181093441,
+                    "utilization": 0.06048604185848971,
+                    "supplyApy": 1.952778644073947e-05,
+                    "borrowApy": 0.00032289693730877197
+                  }
+                }
+              },
+              {
+                "supplyAssets": 74288193727,
+                "supplyAssetsUsd": 74278.50372358663,
+                "supplyCap": 1000000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 350650217,
+                "supplyAssetsUsd": 350.6044788869949,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 100000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 74757016045,
+                "supplyAssetsUsd": 74747.26488934111,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "JitoSOL"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 4678662.962082058,
+                    "borrowAssetsUsd": 3898959.9039862053,
+                    "liquidityAssetsUsd": 779703.0580958535,
+                    "utilization": 0.8333491716725676,
+                    "supplyApy": 0.04813070345432391,
+                    "borrowApy": 0.058030204936646415
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 21767526717,
+                "supplyAssetsUsd": 21764.687404350087,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbLTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 567023.4258717402,
+                    "borrowAssetsUsd": 457159.62047526304,
+                    "liquidityAssetsUsd": 109863.80539647714,
+                    "utilization": 0.8062446798779559,
+                    "supplyApy": 0.047077089842261714,
+                    "borrowApy": 0.05871701659106091
+                  }
+                }
+              },
+              {
+                "supplyAssets": 3309346228,
+                "supplyAssetsUsd": 3308.9145634967117,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "deSPXA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 30003.45972617262,
+                    "borrowAssetsUsd": 23580.046012713254,
+                    "liquidityAssetsUsd": 6423.413713459364,
+                    "utilization": 0.7859108992068641,
+                    "supplyApy": 0.03664493780987398,
+                    "borrowApy": 0.046858034232423386
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "USDe"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 148354170.46438515,
+                    "borrowAssetsUsd": 122850905.46132061,
+                    "liquidityAssetsUsd": 25503265.00306454,
+                    "utilization": 0.8280920251636134,
+                    "supplyApy": 0.033336902455785807,
+                    "borrowApy": 0.04039557922899819
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "mGLO"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 5948222.641291425,
+                    "borrowAssetsUsd": 5221692.027722454,
+                    "liquidityAssetsUsd": 726530.6135689706,
+                    "utilization": 0.8778575286463668,
+                    "supplyApy": 0.048558541348710904,
+                    "borrowApy": 0.05549914663150156
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbADA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1005651.9371601542,
+                    "borrowAssetsUsd": 890109.345872783,
+                    "liquidityAssetsUsd": 115542.59128737124,
+                    "utilization": 0.8851067779835932,
+                    "supplyApy": 0.02391467254872104,
+                    "borrowApy": 0.027060618688176767
+                  }
+                }
+              },
+              {
+                "supplyAssets": 2961630272,
+                "supplyAssetsUsd": 2961.24396287058,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "SOL"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 6172855.433918803,
+                    "borrowAssetsUsd": 5543764.49935392,
+                    "liquidityAssetsUsd": 629090.9345648825,
+                    "utilization": 0.8980875315647061,
+                    "supplyApy": 0.04749365212567943,
+                    "borrowApy": 0.05302364823661625
+                  }
+                }
+              },
+              {
+                "supplyAssets": 49291645157,
+                "supplyAssetsUsd": 49285.215653389,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbZEC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 4018415.8876499105,
+                    "borrowAssetsUsd": 3309225.088592155,
+                    "liquidityAssetsUsd": 709190.7990577552,
+                    "utilization": 0.8235148329874559,
+                    "supplyApy": 0.04810328379350878,
+                    "borrowApy": 0.058709532664431296
+                  }
+                }
+              },
+              {
+                "supplyAssets": 71619381700,
+                "supplyAssetsUsd": 71610.03981108981,
+                "supplyCap": 12000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbADA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2105323.8295225203,
+                    "borrowAssetsUsd": 1709466.7870124504,
+                    "liquidityAssetsUsd": 395857.04251007026,
+                    "utilization": 0.8119733235528669,
+                    "supplyApy": 0.0474319986076924,
+                    "borrowApy": 0.05873270318350897
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1118212.1682053795,
+                    "borrowAssetsUsd": 981101.9869423098,
+                    "liquidityAssetsUsd": 137110.1812630696,
+                    "utilization": 0.8773844667751041,
+                    "supplyApy": 0.04719750425536278,
+                    "borrowApy": 0.053968470700836345
+                  }
+                }
+              },
+              {
+                "supplyAssets": 68848857021,
+                "supplyAssetsUsd": 68839.8765137879,
+                "supplyCap": 1000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbHYPE"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1301211.2217828636,
+                    "borrowAssetsUsd": 1074121.8180637255,
+                    "liquidityAssetsUsd": 227089.40371913818,
+                    "utilization": 0.8254784466060859,
+                    "supplyApy": 0.04710304615685029,
+                    "borrowApy": 0.057342186250891755
+                  }
+                }
+              },
+              {
+                "supplyAssets": 322695341922,
+                "supplyAssetsUsd": 322653.2501869903,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 46768321.60903757,
+                    "borrowAssetsUsd": 38356454.58664301,
+                    "liquidityAssetsUsd": 8411867.022394551,
+                    "utilization": 0.8201375047684193,
+                    "supplyApy": 0.04804305528376642,
+                    "borrowApy": 0.05888409274134023
+                  }
+                }
+              },
+              {
+                "supplyAssets": 75731649677,
+                "supplyAssetsUsd": 75721.77139207942,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbDOGE"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2105985.469462272,
+                    "borrowAssetsUsd": 1704340.445693391,
+                    "liquidityAssetsUsd": 401645.0237688808,
+                    "utilization": 0.8092840479704572,
+                    "supplyApy": 0.04705411348626141,
+                    "borrowApy": 0.05846147040427913
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 768875459765,
+            "usd": 768775.1691877791
+          }
+        },
+        {
+          "address": "0x543257eF2161176D7C8cD90BA65C2d4CaEF5a796",
+          "name": "Moonwell Frontier cbBTC",
+          "symbol": "mwcbBTC",
+          "asset": {
+            "symbol": "cbBTC",
+            "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+            "decimals": 8
+          },
+          "state": {
+            "totalAssets": 1615012719,
+            "totalAssetsUsd": 753697.9556329545,
+            "fee": 0.15,
+            "apy": 0.0005155174821271602,
+            "netApy": 0.0022155679573636245,
+            "netApyExcludingRewards": 0.0004381729210651788,
+            "avgNetApy": 0.00222409135228434,
+            "sharePriceNumber": 1.2074086923287446,
+            "allocation": [
+              {
+                "supplyAssets": 803432349,
+                "supplyAssetsUsd": 374947.70896023046,
+                "supplyCap": "10000000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 600853.2914010698,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 600853.2914010698,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 811580370,
+                "supplyAssetsUsd": 378750.24667272414,
+                "supplyCap": 10000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "LBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 378750.6802206414,
+                    "borrowAssetsUsd": 333015.05193274084,
+                    "liquidityAssetsUsd": 45735.62828790058,
+                    "utilization": 0.8792460827759906,
+                    "supplyApy": 0.001026239859109531,
+                    "borrowApy": 0.0011672638722271082
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 901433970,
+            "usd": 420683.3372481311
+          }
+        },
+        {
+          "address": "0xf24608E0CCb972b0b0f4A6446a0BBf58c701a026",
+          "name": "Moonwell Flagship EURC",
+          "symbol": "mwEURC",
+          "asset": {
+            "symbol": "EURC",
+            "address": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 676093165257,
+            "totalAssetsUsd": 729545.0909022184,
+            "fee": 0.15,
+            "apy": 0.009046879863727002,
+            "netApy": 0.008749027774082988,
+            "netApyExcludingRewards": 0.0076846482067058994,
+            "avgNetApy": 0.008877016679975338,
+            "sharePriceNumber": 1.036440129538212,
+            "allocation": [
+              {
+                "supplyAssets": 461333978801,
+                "supplyAssetsUsd": 497807.043165007,
+                "supplyCap": 15000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1678534.4189320842,
+                    "borrowAssetsUsd": 922529.1487732724,
+                    "liquidityAssetsUsd": 756005.2701588117,
+                    "utilization": 0.5496039511422132,
+                    "supplyApy": 0.008303727687029156,
+                    "borrowApy": 0.015159946278231544
+                  }
+                }
+              },
+              {
+                "supplyAssets": 149938679132,
+                "supplyAssetsUsd": 161792.8311041759,
+                "supplyCap": 15000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 226028.63466608332,
+                    "borrowAssetsUsd": 104619.1457210838,
+                    "liquidityAssetsUsd": 121409.48894499955,
+                    "utilization": 0.4628579289329415,
+                    "supplyApy": 0.007687462176557724,
+                    "borrowApy": 0.01668280171443559
+                  }
+                }
+              },
+              {
+                "supplyAssets": 60205264581,
+                "supplyAssetsUsd": 64965.09279877386,
+                "supplyCap": 500000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "rETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 64965.034047194036,
+                    "borrowAssetsUsd": 53587.0039921807,
+                    "liquidityAssetsUsd": 11378.03005501334,
+                    "utilization": 0.8248591689069579,
+                    "supplyApy": 0.019068496912677136,
+                    "borrowApy": 0.023163841865007716
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 15000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 447347.9927476064,
+                    "borrowAssetsUsd": 262298.57688496757,
+                    "liquidityAssetsUsd": 185049.41586263888,
+                    "utilization": 0.5863412402365608,
+                    "supplyApy": 0.008228411402810509,
+                    "borrowApy": 0.014074185602249316
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 15000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2920124.75337243,
+                    "borrowAssetsUsd": 1600648.607218045,
+                    "liquidityAssetsUsd": 1319476.1461543846,
+                    "utilization": 0.5481439124713656,
+                    "supplyApy": 0.008184205987691642,
+                    "borrowApy": 0.01498110299564741
+                  }
+                }
+              },
+              {
+                "supplyAssets": 4615242743,
+                "supplyAssetsUsd": 4980.12383426158,
+                "supplyCap": "5000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "EURC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 12534.042014682378,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 12534.042014682378,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 589007734509,
+            "usd": 635574.6859992815
+          }
+        },
+        {
+          "address": "0x616a4E1db48e22028f6bbf20444Cd3b8e3273738",
+          "name": "Seamless USDC Vault",
+          "symbol": "smUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 696038060651,
+            "totalAssetsUsd": 695947.2708384447,
+            "fee": 0.15,
+            "apy": 0,
+            "netApy": 0,
+            "netApyExcludingRewards": 0,
+            "avgNetApy": 1.1494583063154096e-10,
+            "sharePriceNumber": 1.057683114552706,
+            "allocation": [
+              {
+                "supplyAssets": 314133644731,
+                "supplyAssetsUsd": 314092.66976664856,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 314133644731,
+            "usd": 314092.66976664856
+          }
+        },
+        {
+          "address": "0xbeEFe1372c0A384aCEcBe8a0Adf3c94c389F6704",
+          "name": "Safe x Steakhouse USDC",
+          "symbol": "safe-steakUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 506550435608,
+            "totalAssetsUsd": 506484.3621822801,
+            "fee": 0.1,
+            "apy": 0.03660718093431204,
+            "netApy": 0.032886953202677545,
+            "netApyExcludingRewards": 0.03288695320919217,
+            "avgNetApy": 0.03922483533154009,
+            "sharePriceNumber": 1.078194903052126,
+            "allocation": [
+              {
+                "supplyAssets": 506550433736,
+                "supplyAssetsUsd": 506484.36031052424,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 1872,
+                "supplyAssetsUsd": 0.0018717558200639997,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 506550435608,
+            "usd": 506484.3621822801
+          }
+        },
+        {
+          "address": "0x23479229e52Ab6aaD312D0B03DF9F33B46753B5e",
+          "name": "Extrafi XLend USDC",
+          "symbol": "exmUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 433208022341,
+            "totalAssetsUsd": 433151.5155529818,
+            "fee": 0.1,
+            "apy": 0,
+            "netApy": 0,
+            "netApyExcludingRewards": 0,
+            "avgNetApy": 0,
+            "sharePriceNumber": 1.064825230255958,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "LBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 40630.71741509767,
+                    "borrowAssetsUsd": 35767.90390051394,
+                    "liquidityAssetsUsd": 4862.813514583732,
+                    "utilization": 0.8803168188022987,
+                    "supplyApy": 0.09437395706697549,
+                    "borrowApy": 0.10787437176990013
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "weETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 16526.644344342814,
+                    "borrowAssetsUsd": 13272.847736432308,
+                    "liquidityAssetsUsd": 3253.796607910506,
+                    "utilization": 0.8031181321437281,
+                    "supplyApy": 0.037706304973254175,
+                    "borrowApy": 0.047164853486818564
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "rETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1648.0439314020798,
+                    "borrowAssetsUsd": 1482.2501380340946,
+                    "liquidityAssetsUsd": 165.79379336798516,
+                    "utilization": 0.8993996517878408,
+                    "supplyApy": 0.007259444556627473,
+                    "borrowApy": 0.008074703557927724
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 0,
+            "usd": 0
+          }
+        },
+        {
+          "address": "0x6b13c060F13Af1fdB319F52315BbbF3fb1D88844",
+          "name": "Gauntlet WETH Core",
+          "symbol": "gtWETHc",
+          "asset": {
+            "symbol": "WETH",
+            "address": "0x4200000000000000000000000000000000000006",
+            "decimals": 18
+          },
+          "state": {
+            "totalAssets": "269144828322871425296",
+            "totalAssetsUsd": 387230.00415004394,
+            "fee": 0.1,
+            "apy": 0.01992068036147432,
+            "netApy": 0.01791088388967436,
+            "netApyExcludingRewards": 0.017910883905724786,
+            "avgNetApy": 0.01799718852142962,
+            "sharePriceNumber": 1.0595420687144441,
+            "allocation": [
+              {
+                "supplyAssets": 4813437122815448,
+                "supplyAssetsUsd": 6.92529478890013,
+                "supplyCap": "1700000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 232103.1702454625,
+                    "borrowAssetsUsd": 202507.04111957081,
+                    "liquidityAssetsUsd": 29596.12912589168,
+                    "utilization": 0.8724871827705237,
+                    "supplyApy": 0.018427776615007357,
+                    "borrowApy": 0.021149264689945914
+                  }
+                }
+              },
+              {
+                "supplyAssets": "32349742222122034889",
+                "supplyAssetsUsd": 46542.93709815513,
+                "supplyCap": "2000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 88306.0331600399,
+                    "borrowAssetsUsd": 80141.29295275056,
+                    "liquidityAssetsUsd": 8164.74020728933,
+                    "utilization": 0.9075404033550901,
+                    "supplyApy": 0.01881511809983055,
+                    "borrowApy": 0.020751748841844993
+                  }
+                }
+              },
+              {
+                "supplyAssets": "112568447516122688250",
+                "supplyAssetsUsd": 161956.96818866947,
+                "supplyCap": "3500000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 5670123.9482121905,
+                    "borrowAssetsUsd": 5096113.598333381,
+                    "liquidityAssetsUsd": 574010.3498788091,
+                    "utilization": 0.898765819738421,
+                    "supplyApy": 0.018561021930358367,
+                    "borrowApy": 0.020673147866859608
+                  }
+                }
+              },
+              {
+                "supplyAssets": "1097505576478629062",
+                "supplyAssetsUsd": 1579.0275131153294,
+                "supplyCap": "100000000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 396353.88142977434,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 396353.88142977434,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": "19191816038757162472",
+                "supplyAssetsUsd": 27612.074326836653,
+                "supplyCap": "5000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 3032318.738269,
+                    "borrowAssetsUsd": 2713564.9781602817,
+                    "liquidityAssetsUsd": 318753.7601087182,
+                    "utilization": 0.8948811824806125,
+                    "supplyApy": 0.0183776297322885,
+                    "borrowApy": 0.02055843865390294
+                  }
+                }
+              },
+              {
+                "supplyAssets": "42429292936277590267",
+                "supplyAssetsUsd": 61044.811383440654,
+                "supplyCap": "2000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wsuperOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 160827.82981523735,
+                    "borrowAssetsUsd": 143976.35655680948,
+                    "liquidityAssetsUsd": 16851.473258427854,
+                    "utilization": 0.8952204150377008,
+                    "supplyApy": 0.022065057433636532,
+                    "borrowApy": 0.024679247924518012
+                  }
+                }
+              },
+              {
+                "supplyAssets": "619016874073193433",
+                "supplyAssetsUsd": 890.6056572216904,
+                "supplyCap": "3800000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17415.589589373256,
+                    "borrowAssetsUsd": 15459.270902449902,
+                    "liquidityAssetsUsd": 1956.3186869233532,
+                    "utilization": 0.8876685353152172,
+                    "supplyApy": 0.01847251885915565,
+                    "borrowApy": 0.020834347508234104
+                  }
+                }
+              },
+              {
+                "supplyAssets": "60884193721917311475",
+                "supplyAssetsUsd": 87596.65468781612,
+                "supplyCap": "2000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "WETH"
+                  },
+                  "collateralAsset": {
+                    "symbol": "weETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 382107.0634656728,
+                    "borrowAssetsUsd": 269226.07758181525,
+                    "liquidityAssetsUsd": 112880.98588385756,
+                    "utilization": 0.7045828337742874,
+                    "supplyApy": 0.022421341373923036,
+                    "borrowApy": 0.03197108458369949
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": "211753351996069616667",
+            "usd": 304658.4691341653
+          }
+        },
+        {
+          "address": "0x5435BC53f2C61298167cdB11Cdf0Db2BFa259ca0",
+          "name": "UltraYield USDC",
+          "symbol": "edgeUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 342418351122,
+            "totalAssetsUsd": 342373.68675711635,
+            "fee": 0,
+            "apy": 0.07101798506569361,
+            "netApy": 0.07101798506569361,
+            "netApyExcludingRewards": 0.07101798506569361,
+            "avgNetApy": 0.07277376766709254,
+            "sharePriceNumber": 2.128707867048438,
+            "allocation": [
+              {
+                "supplyAssets": 87853228334,
+                "supplyAssetsUsd": 87841.76893460256,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "mBASIS"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 18479.648759120068,
+                    "borrowAssetsUsd": 15290.821834588458,
+                    "liquidityAssetsUsd": 3188.826924531609,
+                    "utilization": 0.8274411507438495,
+                    "supplyApy": 0.06071491234842985,
+                    "borrowApy": 0.0738340091504315
+                  }
+                }
+              },
+              {
+                "supplyAssets": 254565122788,
+                "supplyAssetsUsd": 254531.91782251376,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "uniBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 281705.8845212454,
+                    "borrowAssetsUsd": 239749.11657809094,
+                    "liquidityAssetsUsd": 41956.76794315443,
+                    "utilization": 0.851061797965423,
+                    "supplyApy": 0.08316538382531379,
+                    "borrowApy": 0.09841499923453387
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 129815469748,
+            "usd": 129798.536877757
+          }
+        },
+        {
+          "address": "0xE74c499fA461AF1844fCa84204490877787cED56",
+          "name": "Yield Clearstar USDC",
+          "symbol": "YCSUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 241003855082,
+            "totalAssetsUsd": 240972.41902115077,
+            "fee": 0.25,
+            "apy": 0.04819029221574622,
+            "netApy": 0.03592925980884868,
+            "netApyExcludingRewards": 0.03592925980884868,
+            "avgNetApy": 0.041596942114889845,
+            "sharePriceNumber": 1.085008704027138,
+            "allocation": [
+              {
+                "supplyAssets": 28902172977,
+                "supplyAssetsUsd": 28898.40303536122,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbADA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2105323.8295225203,
+                    "borrowAssetsUsd": 1709466.7870124504,
+                    "liquidityAssetsUsd": 395857.04251007026,
+                    "utilization": 0.8119733235528669,
+                    "supplyApy": 0.0474319986076924,
+                    "borrowApy": 0.05873270318350897
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 17942495.44259073,
+                    "borrowAssetsUsd": 14339338.376175527,
+                    "liquidityAssetsUsd": 3603157.0664151995,
+                    "utilization": 0.799183058011972,
+                    "supplyApy": 0.03660158967391085,
+                    "borrowApy": 0.046007471460039584
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1118212.1682053795,
+                    "borrowAssetsUsd": 981101.9869423098,
+                    "liquidityAssetsUsd": 137110.1812630696,
+                    "utilization": 0.8773844667751041,
+                    "supplyApy": 0.04719750425536278,
+                    "borrowApy": 0.053968470700836345
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "superOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 403730.1519664478,
+                    "borrowAssetsUsd": 365377.52096654975,
+                    "liquidityAssetsUsd": 38352.63099989809,
+                    "utilization": 0.9050042935532707,
+                    "supplyApy": 0.05758232573168748,
+                    "borrowApy": 0.06381564877258235
+                  }
+                }
+              },
+              {
+                "supplyAssets": 189892043016,
+                "supplyAssetsUsd": 189867.27387769308,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbXRP"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 46768321.60903757,
+                    "borrowAssetsUsd": 38356454.58664301,
+                    "liquidityAssetsUsd": 8411867.022394551,
+                    "utilization": 0.8201375047684193,
+                    "supplyApy": 0.04804305528376642,
+                    "borrowApy": 0.05888409274134023
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbDOGE"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 2105985.469462272,
+                    "borrowAssetsUsd": 1704340.445693391,
+                    "liquidityAssetsUsd": 401645.0237688808,
+                    "utilization": 0.8092840479704572,
+                    "supplyApy": 0.04705411348626141,
+                    "borrowApy": 0.05846147040427913
+                  }
+                }
+              },
+              {
+                "supplyAssets": 13011958075,
+                "supplyAssetsUsd": 13010.260821212612,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "mBASIS"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 18479.648759120068,
+                    "borrowAssetsUsd": 15290.821834588458,
+                    "liquidityAssetsUsd": 3188.826924531609,
+                    "utilization": 0.8274411507438495,
+                    "supplyApy": 0.06071491234842985,
+                    "borrowApy": 0.0738340091504315
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbLTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 567023.4258717402,
+                    "borrowAssetsUsd": 457159.62047526304,
+                    "liquidityAssetsUsd": 109863.80539647714,
+                    "utilization": 0.8062446798779559,
+                    "supplyApy": 0.047077089842261714,
+                    "borrowApy": 0.05871701659106091
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "rETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1648.0439314020798,
+                    "borrowAssetsUsd": 1482.2501380340946,
+                    "liquidityAssetsUsd": 165.79379336798516,
+                    "utilization": 0.8993996517878408,
+                    "supplyApy": 0.007259444556627473,
+                    "borrowApy": 0.008074703557927724
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbADA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1005651.9371601542,
+                    "borrowAssetsUsd": 890109.345872783,
+                    "liquidityAssetsUsd": 115542.59128737124,
+                    "utilization": 0.8851067779835932,
+                    "supplyApy": 0.02391467254872104,
+                    "borrowApy": 0.027060618688176767
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "wstETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1921441.1435333171,
+                    "borrowAssetsUsd": 1539887.9832920525,
+                    "liquidityAssetsUsd": 381553.1602412646,
+                    "utilization": 0.8014234463931429,
+                    "supplyApy": 0.03665906271920044,
+                    "borrowApy": 0.045948306887914944
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 331051.0645529804,
+                    "borrowAssetsUsd": 302256.9242140274,
+                    "liquidityAssetsUsd": 28794.140338952984,
+                    "utilization": 0.9130220578573465,
+                    "supplyApy": 0.04953205637612903,
+                    "borrowApy": 0.05437679362962617
+                  }
+                }
+              },
+              {
+                "supplyAssets": 9066298962,
+                "supplyAssetsUsd": 9065.116372095994,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 15000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "yoUSD"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 80755.66178182662,
+                    "borrowAssetsUsd": 62714.01651395396,
+                    "liquidityAssetsUsd": 18041.645267872653,
+                    "utilization": 0.7765897168100135,
+                    "supplyApy": 0.0490471054766336,
+                    "borrowApy": 0.06359752489750786
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 231049757878,
+            "usd": 231019.6202096819
+          }
+        },
+        {
+          "address": "0x6e6fcac197ee06d0164c0fBA218c7BcB878f9B5C",
+          "name": "Apostro VNX Swiss Franc VCHF",
+          "symbol": "apVCHF",
+          "asset": {
+            "symbol": "VCHF",
+            "address": "0x1fcA74D9ef54a6AC80ffE7D3b14e76c4330Fd5D8",
+            "decimals": 18
+          },
+          "state": {
+            "totalAssets": "200706145132814425248762",
+            "totalAssetsUsd": 235402.51546103173,
+            "fee": 0.1,
+            "apy": 0.0005253811450253093,
+            "netApy": 0.0004728305865335553,
+            "netApyExcludingRewards": 0.0004728306117742843,
+            "avgNetApy": 0.0004780649255491376,
+            "sharePriceNumber": 1.0029825891818032,
+            "allocation": [
+              {
+                "supplyAssets": "862488210374478862706",
+                "supplyAssetsUsd": 1011.58783226733,
+                "supplyCap": "24519928653854221733733552434404946937899825954937634815",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "VCHF"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 1011.7051194163134,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 1011.7051194163134,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": "19277008510619234010644",
+                "supplyAssetsUsd": 22609.453691418476,
+                "supplyCap": "2000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "VCHF"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 22609.58347018452,
+                    "borrowAssetsUsd": 1174.5460655478971,
+                    "liquidityAssetsUsd": 21435.037404636627,
+                    "utilization": 0.051949035996031616,
+                    "supplyApy": 8.962320993593497e-05,
+                    "borrowApy": 0.0017266261129702351
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "VCHF"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 0.011875986268816903,
+                    "borrowAssetsUsd": 9.884875972885616e-07,
+                    "liquidityAssetsUsd": 0.011874997781219613,
+                    "utilization": 8.323414787739e-05,
+                    "supplyApy": 2.0813760216606303e-08,
+                    "borrowApy": 0.0002501006177378499
+                  }
+                }
+              },
+              {
+                "supplyAssets": "180566648411820712375412",
+                "supplyAssetsUsd": 211781.47393734593,
+                "supplyCap": "1000000000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "VCHF"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 211781.48162686807,
+                    "borrowAssetsUsd": 79432.50503088356,
+                    "liquidityAssetsUsd": 132348.97659598457,
+                    "utilization": 0.3750682279711003,
+                    "supplyApy": 0.0005750198041865831,
+                    "borrowApy": 0.0015338417948089621
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": "131980019272717207850394",
+            "usd": 154795.60183288853
+          }
+        },
+        {
+          "address": "0x1D3b1Cd0a0f242d598834b3F2d126dC6bd774657",
+          "name": "Clearstar USDC Reactor",
+          "symbol": "CSUSDC",
+          "asset": {
+            "symbol": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          },
+          "state": {
+            "totalAssets": 214699736540,
+            "totalAssetsUsd": 214671.73153576517,
+            "fee": 0.18,
+            "apy": 0.04564412525364289,
+            "netApy": 0.03727712246615397,
+            "netApyExcludingRewards": 0.03727712247138783,
+            "avgNetApy": 0.03703543684705091,
+            "sharePriceNumber": 1.100931044663186,
+            "allocation": [
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 50000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "WETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 84511315.31131124,
+                    "borrowAssetsUsd": 68182712.18772075,
+                    "liquidityAssetsUsd": 16328603.123590494,
+                    "utilization": 0.8067879660440568,
+                    "supplyApy": 0.03666055109260425,
+                    "borrowApy": 0.045637779414595715
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": "1000000000000000000",
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": null,
+                  "state": {
+                    "supplyAssetsUsd": 472449.40753484314,
+                    "borrowAssetsUsd": 0,
+                    "liquidityAssetsUsd": 472449.40753484314,
+                    "utilization": 0,
+                    "supplyApy": 0,
+                    "borrowApy": 0
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 0,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "mBASIS"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 18479.648759120068,
+                    "borrowAssetsUsd": 15290.821834588458,
+                    "liquidityAssetsUsd": 3188.826924531609,
+                    "utilization": 0.8274411507438495,
+                    "supplyApy": 0.06071491234842985,
+                    "borrowApy": 0.0738340091504315
+                  }
+                }
+              },
+              {
+                "supplyAssets": 59988707216,
+                "supplyAssetsUsd": 59980.882409008154,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "mGLO"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 5948222.641291425,
+                    "borrowAssetsUsd": 5221692.027722454,
+                    "liquidityAssetsUsd": 726530.6135689706,
+                    "utilization": 0.8778575286463668,
+                    "supplyApy": 0.048558541348710904,
+                    "borrowApy": 0.05549914663150156
+                  }
+                }
+              },
+              {
+                "supplyAssets": 69197390607,
+                "supplyAssetsUsd": 69188.364637764,
+                "supplyCap": 10000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "yoUSD"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 80755.66178182662,
+                    "borrowAssetsUsd": 62714.01651395396,
+                    "liquidityAssetsUsd": 18041.645267872653,
+                    "utilization": 0.7765897168100135,
+                    "supplyApy": 0.0490471054766336,
+                    "borrowApy": 0.06359752489750786
+                  }
+                }
+              },
+              {
+                "supplyAssets": 7518941337,
+                "supplyAssetsUsd": 7517.960581329884,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "superOETHb"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 403730.1519664478,
+                    "borrowAssetsUsd": 365377.52096654975,
+                    "liquidityAssetsUsd": 38352.63099989809,
+                    "utilization": 0.9050042935532707,
+                    "supplyApy": 0.05758232573168748,
+                    "borrowApy": 0.06381564877258235
+                  }
+                }
+              },
+              {
+                "supplyAssets": 28355595318,
+                "supplyAssetsUsd": 28351.896670857906,
+                "supplyCap": 20000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbETH"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 448117.41149478295,
+                    "borrowAssetsUsd": 418165.0519553346,
+                    "liquidityAssetsUsd": 29952.35953944831,
+                    "utilization": 0.9331595720872876,
+                    "supplyApy": 0.11159614535934484,
+                    "borrowApy": 0.12005185535500329
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 2000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "deSPXA"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 30003.45972617262,
+                    "borrowAssetsUsd": 23580.046012713254,
+                    "liquidityAssetsUsd": 6423.413713459364,
+                    "utilization": 0.7859108992068641,
+                    "supplyApy": 0.03664493780987398,
+                    "borrowApy": 0.046858034232423386
+                  }
+                }
+              },
+              {
+                "supplyAssets": 0,
+                "supplyAssetsUsd": 0,
+                "supplyCap": 5000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "reUSD"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 8819.940469522358,
+                    "borrowAssetsUsd": 533.4832884289167,
+                    "liquidityAssetsUsd": 8286.457181093441,
+                    "utilization": 0.06048604185848971,
+                    "supplyApy": 1.952778644073947e-05,
+                    "borrowApy": 0.00032289693730877197
+                  }
+                }
+              },
+              {
+                "supplyAssets": 67898048,
+                "supplyAssetsUsd": 67.88919151441497,
+                "supplyCap": 30000000000000,
+                "market": {
+                  "loanAsset": {
+                    "symbol": "USDC"
+                  },
+                  "collateralAsset": {
+                    "symbol": "cbBTC"
+                  },
+                  "state": {
+                    "supplyAssetsUsd": 1225552350.5298445,
+                    "borrowAssetsUsd": 981258244.512311,
+                    "liquidityAssetsUsd": 244294106.01753357,
+                    "utilization": 0.8006661193119025,
+                    "supplyApy": 0.036631615367792865,
+                    "borrowApy": 0.04595816335484196
+                  }
+                }
+              }
+            ]
+          },
+          "liquidity": {
+            "underlying": 113975140810,
+            "usd": 113960.27412058301
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "complexity": 9125,
+    "maximumComplexity": 1000000,
+    "warnings": [
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Query.vaults",
+        "path": "vaults",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "PaginatedMetaMorphos.items",
+        "path": "vaults.items",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.address",
+        "path": "vaults.items.address",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.name",
+        "path": "vaults.items.name",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.symbol",
+        "path": "vaults.items.symbol",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.asset",
+        "path": "vaults.items.asset",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.state",
+        "path": "vaults.items.state",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}/state",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Vault.liquidity",
+        "path": "vaults.items.liquidity",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultLiquidity.underlying",
+        "path": "vaults.items.liquidity.underlying",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultLiquidity.usd",
+        "path": "vaults.items.liquidity.usd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.totalAssets",
+        "path": "vaults.items.state.totalAssets",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}/state",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.totalAssetsUsd",
+        "path": "vaults.items.state.totalAssetsUsd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.fee",
+        "path": "vaults.items.state.fee",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/vaults-v1/{vault-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.apy",
+        "path": "vaults.items.state.apy",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.netApy",
+        "path": "vaults.items.state.netApy",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.netApyExcludingRewards",
+        "path": "vaults.items.state.netApyExcludingRewards",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.avgNetApy",
+        "path": "vaults.items.state.avgNetApy",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.sharePriceNumber",
+        "path": "vaults.items.state.sharePriceNumber",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultState.allocation",
+        "path": "vaults.items.state.allocation",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Asset.symbol",
+        "path": "vaults.items.asset.symbol",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Asset.address",
+        "path": "vaults.items.asset.address",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Asset.decimals",
+        "path": "vaults.items.asset.decimals",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultAllocation.supplyAssets",
+        "path": "vaults.items.state.allocation.supplyAssets",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultAllocation.supplyAssetsUsd",
+        "path": "vaults.items.state.allocation.supplyAssetsUsd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultAllocation.supplyCap",
+        "path": "vaults.items.state.allocation.supplyCap",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "VaultAllocation.market",
+        "path": "vaults.items.state.allocation.market",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Market.loanAsset",
+        "path": "vaults.items.state.allocation.market.loanAsset",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Market.collateralAsset",
+        "path": "vaults.items.state.allocation.market.collateralAsset",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/tokens/{token-selector}",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "Market.state",
+        "path": "vaults.items.state.allocation.market.state",
+        "message": "GraphQL API retirement",
+        "replacement": "GET /v0/blue/markets/{market-selector}/state",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.supplyAssetsUsd",
+        "path": "vaults.items.state.allocation.market.state.supplyAssetsUsd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.borrowAssetsUsd",
+        "path": "vaults.items.state.allocation.market.state.borrowAssetsUsd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.liquidityAssetsUsd",
+        "path": "vaults.items.state.allocation.market.state.liquidityAssetsUsd",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.utilization",
+        "path": "vaults.items.state.allocation.market.state.utilization",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.supplyApy",
+        "path": "vaults.items.state.allocation.market.state.supplyApy",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      },
+      {
+        "type": "DEPRECATED_FIELD",
+        "field": "MarketState.borrowApy",
+        "path": "vaults.items.state.allocation.market.state.borrowApy",
+        "message": "GraphQL API retirement",
+        "replacement": "N/A",
+        "deprecatedAt": "2026-11-19",
+        "removalAt": "2027-01-31"
+      }
+    ]
+  }
+}

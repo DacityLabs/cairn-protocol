@@ -1,0 +1,211 @@
+{
+  "audit_metadata": {
+    "protocol": "Cairn Protocol (crnUSDC)",
+    "audited_repository": "https://github.com/DacityLabs/cairn-protocol",
+    "audited_baseline_commit": "51d739",
+    "remediated_branch": "audit/independent-adversarial-review",
+    "audit_date_utc": "2026-12-11",
+    "methodology": "Independent adversarial reproduction from raw RPC state, archive blocks, DeFiLlama/Morpho APIs, Foundry/Halmos/Slither executions, and primary Australian legal sources."
+  },
+  "summary_counts": {
+    "total_claims_audited": 24,
+    "VERIFIED": 7,
+    "PARTIALLY VERIFIED": 7,
+    "FALSE": 9,
+    "UNVERIFIABLE": 1
+  },
+  "claims": [
+    {
+      "id": "CLM-01",
+      "category": "Build & CI",
+      "original_claim": "GitHub Actions CI passes cleanly across Foundry, Slither, Halmos, and Keeper suites; GitHub Pages live at https://dacitylabs.github.io/cairn-protocol/.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/evidence/01_sizes.log, audit/evidence/04_slither_full.log, audit/evidence/03_halmos.log",
+      "findings": "GitHub Actions run 48827100809 passed and GitHub Pages returned HTTP 200. HOWEVER, `.github/workflows/ci.yml` masked Slither failures with `|| true`, and CI only executed 2 of 4 Halmos proofs in `CairnVaultFormal.t.sol` (the 2 omitted financial-math proofs timed out on `yices-smt2`). Fixed in v1.2 by removing `|| true` and enforcing `slither --fail-high`."
+    },
+    {
+      "id": "CLM-02",
+      "category": "Smart Contracts",
+      "original_claim": "All 6 production contracts compile under EIP-170 24,576 B limit.",
+      "classification": "VERIFIED",
+      "evidence_path": "audit/evidence/01_sizes.log, audit/evidence/14_postfix_sizes.log",
+      "findings": "Baseline v1.1 verified: CairnVault 23,027 B, CairnFeeSplitter 9,842 B, ERC4626Adapter 7,771 B, AaveV3Adapter 7,216 B, CompoundV3Adapter 6,778 B, ChainlinkPegGuard 2,642 B. Post-remediation v1.2 CairnVault is 24,159 B (417 B under EIP-170 limit)."
+    },
+    {
+      "id": "CLM-03",
+      "category": "Smart Contracts",
+      "original_claim": "23/23 local Foundry tests, 2,000 fuzz runs, 16,384 invariant calls, and 3/3 live Base Mainnet fork tests pass.",
+      "classification": "VERIFIED",
+      "evidence_path": "audit/evidence/02_foundry_local.log, audit/evidence/06_base_fork.log, audit/evidence/15_postfix_foundry.log, audit/evidence/16_postfix_base_fork.log",
+      "findings": "Independently reproduced on commit 51d739 (23/23 local, 3/3 Base fork at block 69,088,627). However, the original invariant handler omitted mint(), withdraw(), simulateLoss(), quarantineAdapter(), and CairnFeeSplitter. Expanded in v1.2 to 31/31 local tests + 16,384 calls across all 8 handler paths."
+    },
+    {
+      "id": "CLM-04",
+      "category": "Formal Verification",
+      "original_claim": "Halmos formal proofs verify core CairnVault financial & non-custodial invariants.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/evidence/03_halmos.log, audit/evidence/18_postfix_halmos.log",
+      "findings": "Only 2/4 symbolic tests pass (`check_PerformanceFeeHardCapImmutable` and `check_AdminCannotExtractUnderlyingPrincipal`, 1.60s). The 2 financial-math proofs (`check_DepositRedeemNoArbitrageAndPrincipalSafe`, `check_HwmFeeBoundedAndIdempotent`) were omitted from CI and time out/crash under `yices-smt2` due to nonlinear 512-bit `Math.mulDiv`."
+    },
+    {
+      "id": "CLM-05",
+      "category": "Static Analysis",
+      "original_claim": "Zero unresolved Critical, High, or Medium Slither issues.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/evidence/04_slither_full.log, audit/evidence/17_postfix_slither.log",
+      "findings": "Zero genuine High-severity Slither exploits exist (`--fail-high` passes), but unfiltered Slither reports 165 results (56 Medium+ findings including `reentrancy-no-eth` on nonReentrant/try-catch flows and `unused-return`), and CI had `|| true` suppressing any future High regressions."
+    },
+    {
+      "id": "CLM-06",
+      "category": "Financial Accounting",
+      "original_claim": "End-to-end test scenario reported $50,000 deposit, $6,000 yield, ~$480 fee, and $50,919.693435 final user redemption (appearing to leave $4,600.31 unaccounted).",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/ACCOUNTING_RECONCILIATION.md, contracts/test/CairnAccountingAudit.t.sol, audit/evidence/07_accounting_reconciliation.log",
+      "findings": "NOT a smart contract accounting bug — it was an incomplete/misleading test summary. `DeployTestnet.s.sol` pre-deposited $250,100 ($100 dead seed + $250,000 deployer) BEFORE User #1 deposited $50,000 (giving User #1 16.6611% of the $300,100 pool). Wei-by-wei reconciliation sums to 306,100,000,000 micro-USDC with 0 unaccounted wei. A clean single-user $50k + $100 seed + $6k yield returns $55,508.982037."
+    },
+    {
+      "id": "CLM-07",
+      "category": "Smart Contract Security",
+      "original_claim": "0.50% per-adapter loss circuit breaker halts inflows when an underlying venue suffers bad debt.",
+      "classification": "FALSE",
+      "evidence_path": "audit/ADVERSARIAL_SECURITY_REPORT.md, audit/evidence/08_adversarial_pocs.log, contracts/test/CairnAdversarialAudit.t.sol",
+      "findings": "FALSE on commit 51d739 (ADV-01, HIGH): `deposit()` and `mint()` never checked `maxAdapterLossBps`; PoC proved a $50,000 deposit succeeded after a -25% bad-debt loss on Venue 2. Remediated in v1.2 via `_checkAdaptersHealthyForInflow()` and verified by regression test."
+    },
+    {
+      "id": "CLM-08",
+      "category": "Smart Contract Security",
+      "original_claim": "All Critical, High, and Medium smart contract vulnerabilities were remediated in v1.1.",
+      "classification": "FALSE",
+      "evidence_path": "audit/ADVERSARIAL_SECURITY_REPORT.md, audit/evidence/08_adversarial_pocs.log",
+      "findings": "Adversarial $1B audit reproduced 3 new High defects (ADV-01 inflow breaker bypass, ADV-02 permissionless `syncAdapterHighWater()` 48h push DoS, ADV-03 quarantine recovery extracting $2,798.60 phantom fee from Alice's forfeited principal with zero yield) and 4 Medium defects (ADV-04 permissionless APY-zeroing, ADV-05 optional dead-seed deploy script, ADV-06 unwrapped pull `totalAssets()` revert, ADV-07 compromised keeper bleeding 2.07% in 48h). All 7 remediated and regression-tested in v1.2."
+    },
+    {
+      "id": "CLM-09",
+      "category": "Smart Contract Security",
+      "original_claim": "Founder / admin / guardian / keeper cannot sweep or take custody of user USDC principal.",
+      "classification": "VERIFIED",
+      "evidence_path": "audit/evidence/18_postfix_halmos.log, audit/evidence/15_postfix_foundry.log",
+      "findings": "Verified by source code inspection, Halmos symbolic proof (`check_AdminCannotExtractUnderlyingPrincipal`), and 16,384 stateful invariant calls (`invariant_ZeroNonCustodialLeakageToOperators`). Note: a compromised keeper could still cause bounded slippage churn (reduced in v1.2 from 2.07%/48h to <=0.25%/24h via ADV-07)."
+    },
+    {
+      "id": "CLM-10",
+      "category": "Quantitative Research",
+      "original_claim": "Cairn Base Core Credit outperforms Passive Base Aave V3 by +40 bps in 2026 OOS (3.99% vs 3.59%).",
+      "classification": "FALSE",
+      "evidence_path": "audit/INDEPENDENT_QUANT_VALIDATION.md, audit/data/independent_quant_results.json",
+      "findings": "Prior script leaked 10.42% weight into undeployed Morpho `BBQUSDC` (absent from `DeployBaseMainnet.s.sol`) and used 1% idle instead of 3%. On the exact 4 deployed Base adapters at $1M (zero compression), 2026 OOS spread vs Base Aave is +26.2 bps (3.85% vs 3.59%, p=0.027); over full 781 days Cairn trails Base Aave by -4.4 bps (4.44% vs 4.48%, p=0.653, statistically insignificant). At $10M+ TVL with IRM compression, Cairn underperforms Base Aave by -42 bps in 2026 (3.17% vs 3.59%, p=0.0)."
+    },
+    {
+      "id": "CLM-11",
+      "category": "Quantitative Research",
+      "original_claim": "Cairn outperforms Steakhouse Base USDC (4.10% vs 4.05% CAGR).",
+      "classification": "FALSE",
+      "evidence_path": "audit/INDEPENDENT_QUANT_VALIDATION.md, audit/data/independent_quant_results.json",
+      "findings": "Prior `quant_v2_validation.py` NEVER fetched real Steakhouse Base data — it fabricated a synthetic proxy (`0.75 * gtUSDCp`). Real Steakhouse Base V2 (`$153.0M` TVL) realized 4.44% full / 4.35% 2026 OOS — beating Cairn $1M by +50 bps in 2026! (Steakhouse Base V1 at 25% fee realized 3.48% 30d / 3.56% 90d)."
+    },
+    {
+      "id": "CLM-12",
+      "category": "Quantitative Research",
+      "original_claim": "Cairn achieves institutional Sharpe ratios of 4.46 to 10.46 and Sortino ratios of 6.16 to 59.82.",
+      "classification": "FALSE",
+      "evidence_path": "audit/INDEPENDENT_QUANT_VALIDATION.md, audit/data/independent_quant_results.json",
+      "findings": "Mathematically inflated artifact of dividing excess return by near-zero daily lending-APR variance (0.06%–0.11% annualized vol) while ignoring credit-default and stablecoin-depeg tail risk. Incorporating a conservative 1.0% annualized credit-tail sigma collapses Cairn's 2026 OOS Sharpe to +0.05 at $1M (-0.61 at $10M). A single -25% bad-debt event on a 35%-capped venue yields a -1.09% 2-year CAGR."
+    },
+    {
+      "id": "CLM-13",
+      "category": "Quantitative Research",
+      "original_claim": "Cairn delivers superior net returns to rational depositors compared to direct established lending vaults.",
+      "classification": "FALSE",
+      "evidence_path": "audit/INDEPENDENT_QUANT_VALIDATION.md, audit/data/independent_quant_results.json",
+      "findings": "Direct Morpho Gauntlet Prime (`gtUSDCp`, 0% fee, $298.4M TVL, 88.7% instant liquidity) delivered 5.40% 781d CAGR and 4.38% 2026 OOS — beating Cairn $1M (Net 8%) by +95.6 bps over 781d (p < 0.0001) and +53 bps in 2026, while Fluid fUSDC beat Cairn by +49 bps and Steakhouse V2 by +50 bps in 2026."
+    },
+    {
+      "id": "CLM-14",
+      "category": "Competitive Moat",
+      "original_claim": "Morpho Base vaults average only 34% instant withdrawal liquidity, creating a unique liquidity moat for Cairn's >=20% Tier-1 floor.",
+      "classification": "FALSE",
+      "evidence_path": "audit/COMPETITIVE_LANDSCAPE.md, audit/data/morpho_base_vaults_live.json",
+      "findings": "FALSE on live Base MetaMorpho V1 data (Dec 11, 2026): TVL-weighted instant liquidity across the top 5 Base USDC MetaMorpho vaults is 90.8% (`gtUSDCp` $298.4M = 88.7% [$264.6M], `steakUSDC` $91.7M = 95.8%, `Steakhouse Prime` = 100%, `Spark` = 100%, `Moonwell` = 95.7%)."
+    },
+    {
+      "id": "CLM-15",
+      "category": "Competitive Moat",
+      "original_claim": "No existing competitor combines multi-protocol contagion caps, ERC-4626 routing, and zero/low fee stacking.",
+      "classification": "FALSE",
+      "evidence_path": "audit/COMPETITIVE_LANDSCAPE.md, audit/data/base_usdc_pools_live.json",
+      "findings": "Directly competing multi-protocol ERC-4626 aggregators already operate on Base and Ethereum: Yearn V3 (`yvUSD` launched Jan 2026 with 0% performance & 0% management fee across 9 strategies; Yearn Base USDC holds only $3.11M TVL), Beefy (4.5% fee, $1.20M Base), IPOR Fusion, MEV Capital (cross-protocol Morpho/Aave v4/Euler at 8%), Upshift, Superform, Yo Protocol ($3.34M Base), and Autofinance/Tokemak ($2.69M Base)."
+    },
+    {
+      "id": "CLM-16",
+      "category": "Market Event Citation",
+      "original_claim": "April 18, 2026 KelpDAO ~$292M rsETH exploit caused ~$14B multi-protocol outflows and liquidity crunches across Aave/Compound.",
+      "classification": "VERIFIED",
+      "evidence_path": "audit/COMPETITIVE_LANDSCAPE.md",
+      "findings": "Independently corroborated across multiple primary post-mortems: 116,500 unbacked rsETH minted via LayerZero DVN exploit, ~$236M-$292M extracted across Aave V3/V4, Compound V3, and Euler, ~$14B 72h cross-chain outflows, ~$124M-$230M Aave bad debt covered by a $195M coalition, and ~$1M impact on Morpho."
+    },
+    {
+      "id": "CLM-17",
+      "category": "Capacity & Liquidity",
+      "original_claim": "Base-only Cairn architecture can scale from $100k to $100M–$1B TVL while maintaining ~4.2%–5.5% gross APY.",
+      "classification": "FALSE",
+      "evidence_path": "audit/CAPACITY_AND_LIQUIDITY_REPORT.md, audit/data/capacity_and_founder_v2.json",
+      "findings": "Physically impossible on Base alone. Live Base non-Morpho credit depth is tiny: Fluid fUSDC total supply = $6.21M ($0.79M instant liq), Compound V3 Base = $5.25M ($2.48M avail), Aave V3 Base = $161.40M ($30.29M avail). Endogenous kinked-IRM compression collapses Cairn net APY from 3.46% ($1M) -> 2.96% ($10M) -> 2.42% ($50M) -> 2.14% ($100M) -> 0.99% ($1B, with 21% forced idle). Moreover, 89.1% of Morpho gtUSDCp ($265.96M) is concentrated in cbBTC collateral."
+    },
+    {
+      "id": "CLM-18",
+      "category": "Founder Economics",
+      "original_claim": "Commercial break-even TVL is ~$15.75M with $10k–$209k/yr operating expenses and $113.8k–$1.99M/yr founder net profit.",
+      "classification": "FALSE",
+      "evidence_path": "audit/FOUNDER_ECONOMICS_V2.md, audit/data/capacity_and_founder_v2.json",
+      "findings": "Prior OpEx grossly omitted Tier-1 initial & recurring audits ($90k+$40k-$150k/yr), Australian AFSL/legal compliance ($60k-$180k/yr), bug bounty escrow ($50k+), realistic B2B CAC, and insurance/accounting. Under realistic institutional AU OpEx ($160k-$1.52M/yr), break-even TVL is $55.6M-$222.2M at 3.6% gross ($45.5M-$181.8M at 4.4% gross) — EXCEEDING Base V1's entire uncompressed capacity (~$20M-$30M)! Required 24-month startup capital is ~$441,000, not ~$15k."
+    },
+    {
+      "id": "CLM-19",
+      "category": "Realized vs Advertised APY",
+      "original_claim": "Cairn's live web app displays verifiable live Base Mainnet organic yields transparently.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/data/realized_vs_advertised_apy.json, web/app.js",
+      "findings": "Original frontend displayed spot estimates with hardcoded fallbacks (4.55% Morpho, 5.27% Fluid) and lacked historical realized 24h/7d/30d/90d on-chain proofs, data freshness timestamps, or explicit separation of realized vs forward estimates. Remediated in v1.2 with live browser-side Base archive block proofs (verified via QA)."
+    },
+    {
+      "id": "CLM-20",
+      "category": "Australian Law",
+      "original_claim": "Digital Assets Framework Act 2026 passed Parliament April 1, 2026, received Royal Assent April 8, 2026, and creates DAP/TCP licensing regimes.",
+      "classification": "VERIFIED",
+      "evidence_path": "audit/REGULATORY_FACT_CHECK.md",
+      "findings": "Verified via primary Australian Parliament & ASIC sources (Act No. 38 of 2026; commences 8 April 2027 per Act table & ASIC CP 392, or 9 April 2027 per ASIC April roadmap). HOWEVER, the prior agent completely missed ASIC Consultation Paper 392 (CP 392, published 15 October 2026) detailing custodial net tangible asset (RG 166) and s912BE/s912BF requirements."
+    },
+    {
+      "id": "CLM-21",
+      "category": "Australian Law",
+      "original_claim": "High Court decision in ASIC v Web3 Ventures Pty Ltd [2026] HCA 21 (17 June 2026) unanimously held Block Earner's yield product was a financial investment and derivative.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/REGULATORY_FACT_CHECK.md",
+      "findings": "Date, citation, and 7:0 unanimous holding VERIFIED. HOWEVER, prior agent mischaracterized the risk balance for Cairn: the derivative limb (s 761D) turned specifically on AUD<->crypto conversion at withdrawal (`s 761D(1)(c)`), whereas the `s 763B` financial investment limb (pooling contributions + active operator `ALLOCATOR_ROLE` + 8% fee spread) poses an acute direct licensing risk to Cairn that cannot be waved away solely by non-custodial code. Also ASIC did NOT appeal the MIS Ch 5C rejection, leaving MIS interpretation open."
+    },
+    {
+      "id": "CLM-22",
+      "category": "Australian Law",
+      "original_claim": "ASIC INFO 225 (Oct 2025) and AUSTRAC 2026 AML/CTF reforms apply to digital asset services.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/REGULATORY_FACT_CHECK.md",
+      "findings": "ASIC INFO 225 (29 Oct 2025) and expiry of class no-action relief (30 Sep 2026, >140 AFSL applications) VERIFIED. AUSTRAC core reforms (31 Mar 2026) and Tranche 2/expanded VASPs (1 Jul 2026) VERIFIED. Prior agent missed two critical AUSTRAC updates: (1) *AML/CTF Transitional Rules 2026* deferred unverified self-hosted wallet transfer reporting to 31 March 2029; (2) AUSTRAC explicitly clarified Australian reporting entities are NOT legally required to screen foreign sanctions lists like US OFAC (DFAT applies)."
+    },
+    {
+      "id": "CLM-23",
+      "category": "Australian Tax Law",
+      "original_claim": "Australian company profit taxed at 25% Base Rate Entity rate; users earn USDC yield cleanly.",
+      "classification": "PARTIALLY VERIFIED",
+      "evidence_path": "audit/REGULATORY_FACT_CHECK.md",
+      "findings": "25% AU Base Rate Entity rate (<A$50M turnover, <=80% passive income — note passive-income test requires active business verification!) is accurate, BUT the prior agent omitted ATO's updated DeFi & Wrapping guidance (19 Aug 2026), which explicitly states depositing crypto into a DeFi vault/pool (`USDC -> crnUSDC`) triggers a taxable CGT event (C2/A1) on BOTH deposit and withdrawal!"
+    },
+    {
+      "id": "CLM-24",
+      "category": "Distribution & Growth",
+      "original_claim": "Organic DeFi aggregator listings, wallets, and B2B partnerships can grow Cairn Base V1 to $100M–$1B TVL without token incentives.",
+      "classification": "UNVERIFIABLE",
+      "evidence_path": "audit/COMPETITIVE_LANDSCAPE.md, audit/FOUNDER_ECONOMICS_V2.md",
+      "findings": "Unverifiable and heavily contradicted by empirical Base base-rates: every comparable non-Coinbase-native multi-protocol aggregator on Base (Yearn V3 $3.11M, Yo Protocol $3.34M, Autofinance $2.69M, Beefy $1.20M) sits under $3.5M TVL despite years of brand equity, while Coinbase Earn routes $1.6B+ directly into Morpho Steakhouse/Gauntlet native vaults at 0%–5% fees."
+    }
+  ]
+}

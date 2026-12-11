@@ -1,0 +1,65 @@
+=== MATCHED FRESH HISTORICAL SERIES ===
+  aave_v3           : aave-v3         USDC         | 1007d (2024-03-10 -> 2026-12-11) | TVL=$ 30.35M
+  compound          : compound-v3     USDC         |  988d (2024-03-27 -> 2026-12-11) | TVL=$  1.68M
+  fluid             : fluid-lending   USDC         |  788d (2024-10-15 -> 2026-12-11) | TVL=$  6.11M
+  morpho_gt         : morpho-blue     GTUSDCP      |  904d (2024-06-18 -> 2026-12-11) | TVL=$298.38M
+  steakhouse_real   : morpho-blue     STEAKUSDC    |  375d (2025-12-02 -> 2026-12-11) | TVL=$153.02M
+  sirloin_real      : morpho-blue     SIRLOINUSDC  |  193d (2026-06-01 -> 2026-12-11) | TVL=$381.51M
+  spark_real        : morpho-blue     SPARKUSDC    |  695d (2025-01-15 -> 2026-12-11) | TVL=$ 11.18M
+  yearn_base        : yearn-finance   USDC         |  543d (2025-05-25 -> 2026-12-11) | TVL=$  1.96M
+  yo_base           : yo-protocol     USDC         |  578d (2025-05-13 -> 2026-12-11) | TVL=$  3.34M
+  autofinance_base  : autofinance     USDC         |  570d (2025-05-21 -> 2026-12-11) | TVL=$  2.69M
+
+=== FULL-WINDOW COMPARISON (EXACT 4 DEPLOYED BASE ADAPTERS, ORGANIC apyBase ONLY) ===
+  Cairn 4-Venue ($1M, No Compression, Gross)         | days=781 | CAGR= 4.83% | NaiveVol=0.090% | NaiveSR=+11.05 | AdjSR(1%tail)=+0.99
+  Cairn 4-Venue ($1M, No Compression, Net 8%)        | days=781 | CAGR= 4.44% | NaiveVol=0.082% | NaiveSR= +7.43 | AdjSR(1%tail)=+0.61
+  Cairn 4-Venue ($1M, With Compression, Net 8%)      | days=781 | CAGR= 4.12% | NaiveVol=0.074% | NaiveSR= +4.22 | AdjSR(1%tail)=+0.31
+  Cairn 4-Venue ($10M, With Compression, Net 8%)     | days=781 | CAGR= 3.23% | NaiveVol=0.050% | NaiveSR=-10.95 | AdjSR(1%tail)=-0.55
+  Cairn 4-Venue ($50M, With Compression, Net 8%)     | days=781 | CAGR= 1.80% | NaiveVol=0.039% | NaiveSR=-49.84 | AdjSR(1%tail)=-1.95
+  Cairn 4-Venue ($100M, With Compression, Net 8%)    | days=781 | CAGR= 1.28% | NaiveVol=0.036% | NaiveSR=-67.53 | AdjSR(1%tail)=-2.46
+  Competitor: Direct Morpho Gauntlet Prime (0% fee)  | days=780 | CAGR= 5.40% | NaiveVol=0.103% | NaiveSR=+14.79 | AdjSR(1%tail)=+1.52
+  Competitor: Direct Base Aave V3 USDC               | days=781 | CAGR= 4.48% | NaiveVol=0.114% | NaiveSR= +5.73 | AdjSR(1%tail)=+0.65
+  Competitor: Direct Base Fluid Lending fUSDC        | days=781 | CAGR= 4.19% | NaiveVol=0.130% | NaiveSR= +2.89 | AdjSR(1%tail)=+0.37
+  Competitor: Direct Base Compound V3 USDC           | days=779 | CAGR= 4.56% | NaiveVol=0.105% | NaiveSR= +6.94 | AdjSR(1%tail)=+0.72
+  Competitor: REAL Morpho Steakhouse Base USDC       | days=375 | CAGR= 4.44% | NaiveVol=0.037% | NaiveSR=+16.38 | AdjSR(1%tail)=+0.61
+  Competitor: REAL Morpho Spark Base USDC            | days=695 | CAGR= 4.87% | NaiveVol=0.060% | NaiveSR=+17.12 | AdjSR(1%tail)=+1.02
+  Competitor: REAL Yearn V3 Base USDC                | days=543 | CAGR=10.38% | NaiveVol=0.791% | NaiveSR= +7.77 | AdjSR(1%tail)=+4.82
+  Competitor: REAL Morpho Sirloin Base (Base Only)   | days=193 | CAGR= 3.06% | NaiveVol=0.032% | NaiveSR=-22.14 | AdjSR(1%tail)=-0.71
+  Competitor: REAL Morpho Sirloin Base (Base+Rew)    | days=193 | CAGR= 5.44% | NaiveVol=0.035% | NaiveSR=+45.13 | AdjSR(1%tail)=+1.57
+
+=== 2026 OUT-OF-SAMPLE COMPARISON (2026-01-01 -> 2026-12-11) ===
+  Cairn 4-Venue ($1M, No Compression, Net 8%)    | days=345 | 2026 CAGR= 3.85% | AdjSR=+0.05
+  Cairn 4-Venue ($1M, Compressed, Net 8%)        | days=345 | 2026 CAGR= 3.61% | AdjSR=-0.18
+  Cairn 4-Venue ($10M, Compressed, Net 8%)       | days=345 | 2026 CAGR= 3.17% | AdjSR=-0.61
+  Cairn 4-Venue ($50M, Compressed, Net 8%)       | days=345 | 2026 CAGR= 2.19% | AdjSR=-1.56
+  Cairn 4-Venue ($100M, Compressed, Net 8%)      | days=345 | 2026 CAGR= 1.81% | AdjSR=-1.94
+  Direct Morpho Gauntlet Prime (0% fee)          | days=345 | 2026 CAGR= 4.38% | AdjSR=+0.56
+  Direct Base Aave V3 USDC                       | days=345 | 2026 CAGR= 3.59% | AdjSR=-0.21
+  Direct Base Fluid fUSDC                        | days=345 | 2026 CAGR= 4.34% | AdjSR=+0.52
+  REAL Morpho Steakhouse Base                    | days=345 | 2026 CAGR= 4.35% | AdjSR=+0.53
+  REAL Yearn V3 Base USDC                        | days=344 | 2026 CAGR=13.17% | AdjSR=+6.21
+
+=== BLOCK-BOOTSTRAP STATISTICAL SIGNIFICANCE (14-DAY BLOCKS, 2000 RUNS) ===
+  full_cairn_10m_vs_base_aave                  | spread=-125.2 bps | 95% CI=[-166.3, -89.4] | p=0.0 | P(>0)=0.0% | sig=True
+  full_cairn_10m_vs_gauntlet_prime             | spread=-216.5 bps | 95% CI=[-249.9, -187.1] | p=0.0 | P(>0)=0.0% | sig=True
+  full_cairn_1m_nocomp_vs_base_aave            | spread=-4.4 bps | 95% CI=[-22.4, 13.6] | p=0.653 | P(>0)=32.6% | sig=False
+  full_cairn_1m_nocomp_vs_gauntlet_prime       | spread=-95.6 bps | 95% CI=[-112.1, -79.0] | p=0.0 | P(>0)=0.0% | sig=True
+  oos2026_cairn_1m_nocomp_vs_base_aave         | spread=26.2 bps | 95% CI=[3.1, 49.2] | p=0.027 | P(>0)=98.7% | sig=True
+  oos2026_cairn_10m_comp_vs_base_aave          | spread=-42.0 bps | 95% CI=[-65.2, -19.9] | p=0.0 | P(>0)=0.0% | sig=True
+  oos2026_cairn_10m_comp_vs_gauntlet_prime     | spread=-121.4 bps | 95% CI=[-131.5, -112.8] | p=0.0 | P(>0)=0.0% | sig=True
+  oos2026_cairn_10m_comp_vs_real_steakhouse    | spread=-118.7 bps | 95% CI=[-129.2, -109.6] | p=0.0 | P(>0)=0.0% | sig=True
+  oos2026_cairn_10m_comp_vs_real_yearn         | spread=-999.9 bps | 95% CI=[-1864.0, -350.2] | p=0.0 | P(>0)=0.0% | sig=True
+
+=== FEE SENSITIVITY ($10M COMPRESSED, FULL WINDOW & 2026 OOS) ===
+  Fee= 0% | Full CAGR=3.52% | 2026 OOS CAGR=3.44%
+  Fee= 5% | Full CAGR=3.34% | 2026 OOS CAGR=3.27%
+  Fee= 8% | Full CAGR=3.23% | 2026 OOS CAGR=3.17%
+  Fee=10% | Full CAGR=3.16% | 2026 OOS CAGR=3.10%
+
+=== TAIL BAD-DEBT SENSITIVITY (IMPACT OF 1 SINGLE-VENUE BAD-DEBT EVENT ON 2-YEAR CAGR) ===
+  - 10% loss on 35%-weighted venue -> Vault Hit=- 3.50% -> Realized 2y CAGR= +1.53%
+  - 25% loss on 35%-weighted venue -> Vault Hit=- 8.75% -> Realized 2y CAGR= -1.09%
+  - 50% loss on 35%-weighted venue -> Vault Hit=-17.50% -> Realized 2y CAGR= -5.65%
+  -100% loss on 35%-weighted venue -> Vault Hit=-35.00% -> Realized 2y CAGR=-15.59%
+
+Saved independent quantitative results to /home/antigravity/cairn-independent-audit/audit/data/independent_quant_results.json

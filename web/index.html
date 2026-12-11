@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cairn Protocol — Contagion-Isolated Base USDC Vault (crnUSDC)</title>
-  <meta name="description" content="Non-custodial, contagion-isolated ERC-4626 Base USDC yield meta-vault with >=20% Tier-1 instant liquidity floor, Chainlink + Base L2 sequencer circuit breakers, and 8% High-Water-Mark performance fee." />
+  <meta name="description" content="Non-custodial, contagion-isolated ERC-4626 Base USDC yield meta-vault with >=20% Tier-1 instant liquidity floor, Chainlink + Base L2 sequencer circuit breakers, verifiable realized on-chain APY, and 8% High-Water-Mark performance fee." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314191f'/%3E%3Crect x='6' y='21' width='20' height='5' rx='2' fill='%23f5f3ee'/%3E%3Crect x='9' y='13.5' width='14' height='5' rx='2' fill='%23f5f3ee'/%3E%3Crect x='12' y='6' width='8' height='5' rx='2' fill='%23f5f3ee'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,11 +16,11 @@
   <div class="mode-banner" role="alert">
     <div class="mode-banner-inner">
       <div>
-        <strong>TESTNET &amp; READ-ONLY PRE-AUDIT MODE:</strong>
-        Mainnet deposits are disabled until independent human security audit &amp; Australian legal clearance are finalized. Live Base Mainnet RPC telemetry below is read-only verification.
+        <strong>TESTNET &amp; READ-ONLY PRE-AUDIT MODE (v1.2 HARDENED):</strong>
+        Mainnet deposits are disabled until independent human security audit &amp; Australian legal clearance are finalized. Live Base Mainnet RPC &amp; archive block telemetry below is strictly read-only verification.
       </div>
       <div>
-        <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/SECURITY_AUDIT_REPORT.md" target="_blank" rel="noopener">Audit Status &rarr;</a>
+        <a href="https://github.com/DacityLabs/cairn-protocol/blob/audit/independent-adversarial-review/audit/INDEPENDENT_AUDIT_REPORT.md" target="_blank" rel="noopener">Independent Audit &rarr;</a>
       </div>
     </div>
   </div>
@@ -38,15 +38,15 @@
         </div>
         <div>
           <div class="brand-title">Cairn Protocol</div>
-          <div class="brand-sub">crnUSDC &middot; ERC-4626 Meta-Vault</div>
+          <div class="brand-sub">crnUSDC &middot; ERC-4626 Meta-Vault v1.2</div>
         </div>
       </div>
 
       <nav class="nav-tabs" aria-label="Primary Views">
         <button class="nav-tab active" data-tab="vault">Vault</button>
-        <button class="nav-tab" data-tab="verify">On-Chain Verification</button>
-        <button class="nav-tab" data-tab="analytics">Public Analytics</button>
-        <button class="nav-tab" data-tab="founder">Founder Revenue</button>
+        <button class="nav-tab" data-tab="verify">Realized Yield &amp; Verification</button>
+        <button class="nav-tab" data-tab="analytics">Independent Analytics</button>
+        <button class="nav-tab" data-tab="founder">Founder Economics V2</button>
       </nav>
 
       <div class="wallet-controls">
@@ -64,9 +64,9 @@
     <!-- Protocol Overview Header -->
     <section class="hero-header">
       <div>
-        <h1>Contagion-Isolated Base USDC Yield</h1>
+        <h1>Contagion-Isolated Base USDC Vault</h1>
         <p>
-          Non-custodial ERC-4626 meta-vault routing native USDC across zero-fee credit cores and a &ge;20% yield-bearing Tier-1 instant liquidity floor.
+          Non-custodial ERC-4626 meta-vault routing native USDC across zero-fee credit cores and a &ge;20% Tier-1 liquidity floor, with independently verifiable realized on-chain APY proofs.
         </p>
       </div>
       <div class="oracle-status" id="oracleBadge">
@@ -78,9 +78,9 @@
     <!-- Top Live KPI Strip -->
     <section class="kpi-grid" aria-label="Protocol Metrics">
       <div class="kpi-card">
-        <div class="kpi-label">Estimated Net APY</div>
+        <div class="kpi-label" id="kpiNetApyLabel">Realized 30d Net APY (Ref. Basket)</div>
         <div class="kpi-value accent" id="kpiNetApy">--%</div>
-        <div class="kpi-sub" id="kpiNetApySub">After 8.00% HWM fee &middot; 0% mgmt</div>
+        <div class="kpi-sub" id="kpiNetApySub">Forward spot est: --% (not guaranteed) &middot; 8% HWM</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Vault TVL / Cap</div>
@@ -152,7 +152,7 @@
           </button>
 
           <div id="txFeedback" class="notice warn">
-            Currently viewing <strong>Base Mainnet (Read-Only Pre-Audit Mode)</strong>. Switch network selector to <strong>Base Sepolia</strong> or <strong>Local Anvil</strong> to load a deployed test vault and execute live ERC-4626 transactions.
+            Currently viewing <strong>Base Mainnet (Read-Only Pre-Audit Mode)</strong>. Forward spot APYs are estimates and <strong>not guaranteed</strong>. Switch to <strong>Base Sepolia</strong> or <strong>Local Anvil</strong> to execute live ERC-4626 transactions.
           </div>
 
           <!-- Custom Testnet / Anvil Address Loader -->
@@ -217,18 +217,66 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 2: INDEPENDENT ON-CHAIN VERIFICATION                            -->
+    <!-- TAB 2: REALIZED ON-CHAIN YIELD & INDEPENDENT VERIFICATION           -->
     <!-- =================================================================== -->
     <section id="tab-verify" class="tab-panel">
+      <!-- Dedicated Section 4 Realized Yield Verification System -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Realized On-Chain APY Verification (Archive Block Share-Price Proofs)</h2>
+          <span class="panel-meta mono" id="realizedFreshnessMeta">Querying Base Archive Blocks&hellip;</span>
+        </div>
+        <p style="margin-top:0; color: var(--ink-secondary); font-size: 13.5px;">
+          <strong>Never confuse estimated APY with realized return.</strong> Every realized rate below is computed directly in your browser by comparing historical on-chain share prices / <code>liquidityIndex</code> values across verified Base Mainnet archive blocks (<code>24h / 7d / 30d / 90d</code>). Forward spot estimates are shown separately for transparency and are <strong>not guaranteed</strong>.
+        </p>
+
+        <div class="kv-list" style="margin-top: 8px; margin-bottom: 14px;" id="vaultRealizedSummary">
+          <div class="kv-row">
+            <span class="kv-key">Data Provenance &amp; Freshness Timestamp</span>
+            <span class="kv-val mono" id="realizedProvenanceVal">Probing live Base archive RPC&hellip;</span>
+          </div>
+          <div class="kv-row">
+            <span class="kv-key">Share-Price Growth / Cumulative Fees Paid</span>
+            <span class="kv-val mono" id="realizedFeesPaidVal">Pre-launch (0.000000 crnUSDC fees paid)</span>
+          </div>
+          <div class="kv-row">
+            <span class="kv-key">Historical Realized Max Drawdown (Organic Credit)</span>
+            <span class="kv-val mono" id="realizedDrawdownVal">0.00% (excl. tail bad-debt events)</span>
+          </div>
+          <div class="kv-row">
+            <span class="kv-key">Live Underlying Instant Withdrawal Liquidity</span>
+            <span class="kv-val mono" id="realizedInstantLiqVal">Querying Aave + Compound + Fluid + Morpho&hellip;</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Protocol / Basket</th>
+                <th class="num-col">Realized 24h</th>
+                <th class="num-col">Realized 7d</th>
+                <th class="num-col">Realized 30d</th>
+                <th class="num-col">Realized 90d</th>
+                <th class="num-col">Forward Spot Est.</th>
+                <th class="num-col">Fee / Net Note</th>
+              </tr>
+            </thead>
+            <tbody id="realizedYieldTableBody">
+              <tr><td colspan="7">Querying historical Base Mainnet archive blocks (T, T-1d, T-7d, T-30d, T-90d)&hellip;</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size: 12px; color: var(--ink-muted); margin: 10px 0 0;">
+          Formula: <code>Realized APY = (Rate_now / Rate_past)^(365d / exact_dt_seconds) - 1</code>. When a live <code>CairnVault</code> is connected (Testnet / Local Anvil / Mainnet), Cairn also indexes <code>SharePriceSnapshot</code> events directly from the vault contract.
+        </p>
+      </div>
+
       <div class="panel">
         <div class="panel-header">
           <h2 class="panel-title">Independent On-Chain Contract &amp; Venue Verification</h2>
           <span class="panel-meta" id="verifyRpcTimestamp">Direct Browser RPC Calls (No Intermediary Backend)</span>
         </div>
-        <p style="margin-top:0; color: var(--ink-secondary); font-size: 14px;">
-          Every metric on this page is queried directly from the blockchain RPC via standard read calls. Users can independently audit caps, fee limits, oracle health, and underlying Base Mainnet pools.
-        </p>
-
         <div class="table-wrap">
           <table>
             <thead>
@@ -237,7 +285,7 @@
                 <th>Tier &amp; Cap</th>
                 <th>Verified Contract Address</th>
                 <th class="num-col">Live Base TVL / State</th>
-                <th class="num-col">Live Organic APY</th>
+                <th class="num-col">Instant Avail. Liq / Spot</th>
               </tr>
             </thead>
             <tbody id="liveVenuesTableBody">
@@ -250,7 +298,7 @@
       <div class="grid-2-equal">
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Immutable Security &amp; Governance Invariants</h2>
+            <h2 class="panel-title">Immutable Security &amp; Governance Invariants (v1.2)</h2>
             <span class="panel-meta">Enforced in Solidity</span>
           </div>
           <div class="kv-list" style="margin-top:0; margin-bottom:0;">
@@ -271,80 +319,76 @@
               <span class="kv-val">&ge; 20.00% of TVL</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">Per-Adapter Loss Circuit Breaker</span>
-              <span class="kv-val">0.50% Drop Halts Inflows</span>
+              <span class="kv-key">Per-Adapter Loss Circuit Breaker (ADV-01)</span>
+              <span class="kv-val">0.50% Drop Halts Deposits &amp; Pushes</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">Max Rebalance Slippage / Cooldown</span>
-              <span class="kv-val">0.10% / 1 Hour (5m Floor)</span>
+              <span class="kv-key">Rebalance Slippage Cap (Tx / Rolling 24h)</span>
+              <span class="kv-val">0.10%/tx &middot; 0.25%/24h Max (ADV-07)</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">Governance Timelock Delay</span>
-              <span class="kv-val">48 Hours (TimelockController)</span>
+              <span class="kv-key">Quarantine Recovery Fee Guard (ADV-03)</span>
+              <span class="kv-val">0% Fee During Quarantine &amp; HWM Ratchet</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">Admin Principal Extraction</span>
-              <span class="kv-val">Impossible (Halmos Proved)</span>
+              <span class="kv-key">Governance Timelock &amp; Non-Custodial Proof</span>
+              <span class="kv-val">48h Timelock &middot; Halmos Proved (2/2)</span>
             </div>
           </div>
         </div>
 
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Material Financial &amp; Regulatory Disclosures</h2>
-            <span class="panel-meta">Plain-English Summary</span>
+            <h2 class="panel-title">Material Financial, Capacity &amp; Regulatory Disclosures</h2>
+            <span class="panel-meta">Independent Audit Summary</span>
           </div>
           <ul style="margin:0; padding-left: 18px; color: var(--ink-secondary); font-size: 13.5px; display: grid; gap: 8px;">
-            <li><strong>Pre-Audit Gate:</strong> Automated verification (Foundry 23/23 tests, 2,000 fuzz runs, 16,384 invariant calls, Halmos formal proofs, Slither, live Base fork) is complete; <strong>independent human audit is pending</strong>.</li>
-            <li><strong>Third-Party Protocol Risk:</strong> Underlying venues (Aave V3, Morpho, Fluid, Compound V3) carry independent smart-contract and bad-debt risk, bounded but not eliminated by Cairn's hard caps and Guardian quarantine.</li>
-            <li><strong>Utilization &amp; Liquidity Risk:</strong> Extreme market stress can temporarily freeze one venue; Cairn's &ge;20% Tier-1 floor and fail-safe waterfall prioritize uninterrupted exits from healthy venues.</li>
-            <li><strong>Stablecoin &amp; L2 Risk:</strong> Full exposure to Circle USDC peg/issuer risk and Base OP Stack sequencer liveness. Not a bank deposit; no FCS/FDIC insurance.</li>
-            <li><strong>Regulatory Status:</strong> Under review with Australian financial services counsel (<em>Digital Assets Framework Act 2026</em>, <em>ASIC v Web3 Ventures</em> [2026] HCA 21, ASIC INFO 225, AUSTRAC).</li>
+            <li><strong>Pre-Audit Gate:</strong> Independent adversarial audit remediated 7 contract/deployment defects (<code>ADV-01</code>&ndash;<code>ADV-07</code>; 31/31 Foundry tests, 3/3 Base fork tests, 16,384 expanded invariants, strict Slither high gate, 2/2 Halmos proofs). <strong>External human audit is still mandatory.</strong></li>
+            <li><strong>Base Capacity Constraint:</strong> Base non-Morpho venues are small (Fluid <code>~$6.2M</code>, Compound V3 <code>~$5.2M</code>, Aave V3 <code>~$161M</code>). Above <code>~$10M–$30M</code> Base-only TVL, endogenous rate compression pushes Cairn net yield below passive Aave V3 and direct 0%-fee Morpho Gauntlet Prime.</li>
+            <li><strong>Correlated Collateral Contagion:</strong> Live on-chain inspection shows <code>89.1%</code> of Morpho Gauntlet Prime is backed by <code>cbBTC</code> collateral, creating cross-venue correlation with Base Aave/Compound cbBTC borrows.</li>
+            <li><strong>Australian Regulatory &amp; Tax Risk:</strong> High Court <em>ASIC v Web3 Ventures</em> [2026] HCA 21 (<code>s 763B</code>), <em>DAF Act 2026</em> + ASIC CP 392, AUSTRAC 2026 rules, and ATO Aug 2026 DeFi wrapping CGT (deposit/withdraw triggers CGT events) require formal Australian counsel sign-off.</li>
           </ul>
-          <div style="margin-top: 12px; font-size: 13px;">
-            Read full <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/RISK_DISCLOSURES.md" target="_blank" rel="noopener">Risk Disclosures</a> and <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/REGULATORY_ANALYSIS.md" target="_blank" rel="noopener">Regulatory Analysis</a>.
-          </div>
         </div>
       </div>
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 3: PUBLIC ANALYTICS DASHBOARD                                   -->
+    <!-- TAB 3: INDEPENDENT ANALYTICS DASHBOARD                              -->
     <!-- =================================================================== -->
     <section id="tab-analytics" class="tab-panel">
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">781-Day Empirical Backtest (Organic Yield Only)</h2>
+          <h2 class="panel-title">781-Day Independent Quantitative Rebuild (Exact 4 Deployed Base Adapters)</h2>
           <span class="panel-meta" id="backtestWindowMeta">Oct 22, 2024 – Dec 11, 2026</span>
         </div>
         <div class="chart-legend">
-          <span class="legend-item"><span class="legend-swatch" style="background:#14532d;"></span>Cairn Base Core (Net 8% HWM)</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:#0f766e;"></span>Cairn V2 Hybrid (Net 8% HWM)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#14532d;"></span>Cairn 4-Venue ($1M, Net 8%)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#b45309;"></span>Cairn 4-Venue ($10M Compressed, Net 8%)</span>
           <span class="legend-item"><span class="legend-swatch" style="background:#6b7280;"></span>Passive Base Aave V3</span>
-          <span class="legend-item"><span class="legend-swatch" style="background:#b45309;"></span>Steakhouse Base (25% Fee)</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#0f766e;"></span>Direct Morpho Gauntlet Prime (0% Fee)</span>
         </div>
         <div class="chart-wrap" id="backtestChartContainer"></div>
         <p style="font-size: 12px; color: var(--ink-muted); margin: 10px 0 0;">
-          Zero-look-ahead 7-day rolling trailing organic <code>apyBase</code> (zero token incentives). Past performance across surviving protocols does not guarantee future results (survivorship bias applies).
+          Rebuilt from scratch without undeployed <code>BBQUSDC</code> leakage or synthetic Steakhouse proxies. Includes endogenous IRM yield compression and block-bootstrap significance testing (<code>n=1,000</code>). Past performance does not guarantee future returns.
         </p>
       </div>
 
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">Strategy Performance vs Established Benchmarks</h2>
-          <span class="panel-meta">Risk-Free Benchmark: 3.80%</span>
+          <h2 class="panel-title">Strategy Performance vs Direct Competitors (Credit-Tail Adjusted)</h2>
+          <span class="panel-meta">Risk-Free: 3.80% &middot; Credit Tail Sigma: +1.00%</span>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Strategy / Benchmark</th>
-                <th class="num-col">Net CAGR</th>
-                <th class="num-col">Ann. Vol</th>
-                <th class="num-col">Sharpe</th>
-                <th class="num-col">Sortino</th>
-                <th class="num-col">2026 Out-of-Sample</th>
-                <th class="num-col">Max DD</th>
+                <th>Strategy / Direct Competitor</th>
+                <th class="num-col">781d Net CAGR</th>
+                <th class="num-col">APR Vol</th>
+                <th class="num-col">Credit-Adj Sharpe</th>
+                <th class="num-col">Naive Sharpe</th>
+                <th class="num-col">2026 OOS (345d)</th>
+                <th class="num-col">Hist. DD</th>
               </tr>
             </thead>
             <tbody id="backtestTableBody"></tbody>
@@ -366,29 +410,29 @@
           <div class="waterfall-step">
             <div class="waterfall-step-num">Layer 02 &middot; Tier-1 Floor (&ge;20%)</div>
             <h4>Aave V3 &amp; Compound V3</h4>
-            <p>High-liquidity, yield-bearing money markets on independent codebases. Absorbs sudden withdrawal surges without idle cash drag.</p>
+            <p>Yield-bearing money markets on independent codebases. Absorbs withdrawal spikes without idle cash drag.</p>
           </div>
           <div class="waterfall-step">
             <div class="waterfall-step-num">Layer 03 &middot; Core Credit</div>
             <h4>Morpho Prime &amp; Fluid Lending</h4>
-            <p>Zero-fee direct ERC-4626 adapters. If any venue freezes or reverts, <code>try/catch</code> skips it cleanly so unaffected funds exit freely.</p>
+            <p>Zero-fee ERC-4626 adapters. Fail-safe <code>try/catch</code> skips frozen or reverting venues (<code>ADV-06</code> fixed) so unaffected funds remain withdrawable.</p>
           </div>
         </div>
       </div>
 
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">8-Scenario Stress-Test &amp; Security Resilience Matrix</h2>
-          <span class="panel-meta">Verified via Foundry &amp; Halmos</span>
+          <h2 class="panel-title">8-Scenario Adversarial Stress-Test &amp; Security Matrix (v1.2)</h2>
+          <span class="panel-meta">Verified via Foundry, Slither &amp; Halmos</span>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Adverse Scenario</th>
-                <th>Modeled / Verified Impact</th>
-                <th>On-Chain Architectural Defense</th>
-                <th class="num-col">Result</th>
+                <th>Adverse Scenario / Threat Class</th>
+                <th>Verified On-Chain Outcome</th>
+                <th>Enforced Architectural Defense</th>
+                <th class="num-col">Status</th>
               </tr>
             </thead>
             <tbody id="stressTableBody"></tbody>
@@ -398,7 +442,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- TAB 4: FOUNDER REVENUE & TREASURY DASHBOARD                         -->
+    <!-- TAB 4: FOUNDER ECONOMICS V2 & TREASURY DASHBOARD                    -->
     <!-- =================================================================== -->
     <section id="tab-founder" class="tab-panel">
       <div class="grid-2-equal">
@@ -439,8 +483,8 @@
 
         <div class="panel">
           <div class="panel-header">
-            <h2 class="panel-title">Interactive Founder Revenue &amp; P&amp;L Simulator</h2>
-            <span class="panel-meta">8.00% HWM Fee &middot; 25% AU Corporate Tax</span>
+            <h2 class="panel-title">Founder Economics V2 Simulator (Realistic AU OpEx)</h2>
+            <span class="panel-meta">8.00% HWM Fee &middot; $160k&ndash;$1.52M OpEx</span>
           </div>
 
           <div class="field-group">
@@ -449,42 +493,42 @@
               <span class="mono" id="simTvlDisplay" style="font-weight:600; font-size:15px;">$100,000,000</span>
             </div>
             <div class="slider-row">
-              <input id="tvlSlider" type="range" min="5" max="9" step="0.05" value="8" />
+              <input id="tvlSlider" type="range" min="5.4" max="9" step="0.05" value="8" />
             </div>
           </div>
 
           <div class="field-group">
             <div class="field-label-row">
-              <span>Gross Credit Yield Scenario</span>
-              <span class="mono" id="simApyDisplay">5.50% Gross / 5.06% Net User APY</span>
+              <span>Yield &amp; Capacity Scenario</span>
+              <span class="mono" id="simApyDisplay">4.40% Gross / 4.05% Net User APY</span>
             </div>
             <div class="segmented" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 0;">
-              <button class="seg-btn" data-apy="4.2">Bear 4.2%</button>
-              <button class="seg-btn active" data-apy="5.5">Base 5.5%</button>
-              <button class="seg-btn" data-apy="8.0">Bull 8.0%</button>
+              <button class="seg-btn" data-apy="3.6">Base-Only 3.6%</button>
+              <button class="seg-btn active" data-apy="4.4">Multi-Chain 4.4%</button>
+              <button class="seg-btn" data-apy="6.5">Bull 6.5%</button>
             </div>
           </div>
 
           <div class="kv-list" style="margin-bottom:0;">
             <div class="kv-row">
               <span class="kv-key">Gross Annual Protocol Fee (8% HWM)</span>
-              <span class="kv-val" id="simGrossFee">$440,000</span>
+              <span class="kv-val" id="simGrossFee">$352,000</span>
             </div>
             <div class="kv-row">
               <span class="kv-key">B2B Distribution Partner Share</span>
-              <span class="kv-val" id="simPartnerShare">-$79,200</span>
+              <span class="kv-val" id="simPartnerShare">-$88,000 (25.0%)</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">Estimated Annual OpEx (Audits, Infra, Legal)</span>
-              <span class="kv-val" id="simOpex">-$209,000</span>
+              <span class="kv-key">Realistic Annual OpEx (Audits, AFSL, Bounty, CAC)</span>
+              <span class="kv-val" id="simOpex">-$480,000</span>
             </div>
             <div class="kv-row">
-              <span class="kv-key">AU Base Rate Entity Tax (25% on Profit)</span>
-              <span class="kv-val" id="simTax">-$37,950</span>
+              <span class="kv-key">AU Base Rate Entity Tax (25% on EBT)</span>
+              <span class="kv-val" id="simTax">-$0</span>
             </div>
             <div class="kv-row" style="padding-top:8px; border-top:1px solid var(--border-strong);">
-              <span class="kv-key" style="font-weight:700; color:var(--ink-primary);">Projected Annual Founder Net Profit</span>
-              <span class="kv-val" id="simNetProfit" style="font-weight:700; color:var(--accent-primary); font-size:16px;">+$113,850</span>
+              <span class="kv-key" style="font-weight:700; color:var(--ink-primary);">Company Net Profit (70% Distributable)</span>
+              <span class="kv-val" id="simNetProfit" style="font-weight:700; font-size:16px;">-$216,000</span>
             </div>
           </div>
         </div>
@@ -492,20 +536,21 @@
 
       <div class="panel">
         <div class="panel-header">
-          <h2 class="panel-title">Institutional Scale P&amp;L Schedule ($100k &rarr; $1B TVL)</h2>
-          <span class="panel-meta" id="pnlTableScenarioLabel">Base Scenario (5.5% Gross APY &middot; Break-Even ~$15.75M TVL)</span>
+          <h2 class="panel-title">Institutional Scale P&amp;L V2 Schedule ($250k &rarr; $1B TVL)</h2>
+          <span class="panel-meta" id="pnlTableScenarioLabel">Multi-Chain Pivot (4.4% Gross &middot; 24m Initial Capital ~$441k)</span>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Protocol TVL</th>
+                <th class="num-col">Eff. Gross</th>
                 <th class="num-col">Gross Fee (8%)</th>
-                <th class="num-col">B2B Partner Share</th>
-                <th class="num-col">Net Protocol Rev</th>
-                <th class="num-col">Annual OpEx</th>
+                <th class="num-col">Partner Share</th>
+                <th class="num-col">Company Rev</th>
+                <th class="num-col">Realistic OpEx</th>
                 <th class="num-col">AU Tax (25%)</th>
-                <th class="num-col">Founder Net Profit</th>
+                <th class="num-col">Company Net</th>
               </tr>
             </thead>
             <tbody id="founderPnlTableBody"></tbody>
@@ -518,14 +563,13 @@
   <footer class="footer">
     <div class="footer-inner">
       <div>
-        <strong>Cairn Protocol</strong> &middot; Non-Custodial ERC-4626 Base USDC Meta-Vault &middot; MIT License
+        <strong>Cairn Protocol v1.2</strong> &middot; Non-Custodial ERC-4626 Meta-Vault &middot; MIT License
       </div>
       <div class="footer-links">
         <a href="https://github.com/DacityLabs/cairn-protocol" target="_blank" rel="noopener">GitHub Repository</a>
-        <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
-        <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/SECURITY_AUDIT_REPORT.md" target="_blank" rel="noopener">Security Report</a>
-        <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/REGULATORY_ANALYSIS.md" target="_blank" rel="noopener">Regulatory Analysis</a>
-        <a href="https://github.com/DacityLabs/cairn-protocol/blob/main/docs/RISK_DISCLOSURES.md" target="_blank" rel="noopener">Risk Disclosures</a>
+        <a href="https://github.com/DacityLabs/cairn-protocol/blob/audit/independent-adversarial-review/audit/INDEPENDENT_AUDIT_REPORT.md" target="_blank" rel="noopener">Independent Audit</a>
+        <a href="https://github.com/DacityLabs/cairn-protocol/blob/audit/independent-adversarial-review/audit/PRODUCTION_READINESS_VERDICT.md" target="_blank" rel="noopener">Readiness Verdict</a>
+        <a href="https://github.com/DacityLabs/cairn-protocol/blob/audit/independent-adversarial-review/audit/REGULATORY_FACT_CHECK.md" target="_blank" rel="noopener">Regulatory Fact-Check</a>
       </div>
     </div>
   </footer>

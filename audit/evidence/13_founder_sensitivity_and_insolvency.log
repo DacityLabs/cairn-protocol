@@ -1,0 +1,37 @@
+=== EXACT BREAK-EVEN TVL MATRIX (8% HWM PERFORMANCE FEE) ===
+  Bear Rates (2.5% Gross)        | Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share) | BE=$ 80.00M (EXCEEDS BASE CAP!)
+  Bear Rates (2.5% Gross)        | Early Growth Compliant ($190k/yr, 15% partner rev-share) | BE=$111.76M (EXCEEDS BASE CAP!)
+  Bear Rates (2.5% Gross)        | Mid-Scale Institutional ($320k/yr, 25% partner rev-share) | BE=$213.33M (EXCEEDS BASE CAP!)
+  Bear Rates (2.5% Gross)        | Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share) | BE=$320.00M (EXCEEDS BASE CAP!)
+  2026 Current Base (3.6% Gross) | Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share) | BE=$ 55.56M (EXCEEDS BASE CAP!)
+  2026 Current Base (3.6% Gross) | Early Growth Compliant ($190k/yr, 15% partner rev-share) | BE=$ 77.61M (EXCEEDS BASE CAP!)
+  2026 Current Base (3.6% Gross) | Mid-Scale Institutional ($320k/yr, 25% partner rev-share) | BE=$148.15M (EXCEEDS BASE CAP!)
+  2026 Current Base (3.6% Gross) | Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share) | BE=$222.22M (EXCEEDS BASE CAP!)
+  Historical Blended (4.4% Gross) | Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share) | BE=$ 45.45M (EXCEEDS BASE CAP!)
+  Historical Blended (4.4% Gross) | Early Growth Compliant ($190k/yr, 15% partner rev-share) | BE=$ 63.50M (EXCEEDS BASE CAP!)
+  Historical Blended (4.4% Gross) | Mid-Scale Institutional ($320k/yr, 25% partner rev-share) | BE=$121.21M (EXCEEDS BASE CAP!)
+  Historical Blended (4.4% Gross) | Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share) | BE=$181.82M (EXCEEDS BASE CAP!)
+  Bull Rates (6.5% Gross)        | Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share) | BE=$ 30.77M (EXCEEDS BASE CAP!)
+  Bull Rates (6.5% Gross)        | Early Growth Compliant ($190k/yr, 15% partner rev-share) | BE=$ 42.99M (EXCEEDS BASE CAP!)
+  Bull Rates (6.5% Gross)        | Mid-Scale Institutional ($320k/yr, 25% partner rev-share) | BE=$ 82.05M (EXCEEDS BASE CAP!)
+  Bull Rates (6.5% Gross)        | Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share) | BE=$123.08M (EXCEEDS BASE CAP!)
+
+=== MULTI-CHAIN PIVOT ECONOMICS (4.4% UNCOMPRESSED GROSS, 5% vs 8% FEE) ===
+  [5pct_fee]
+    TVL=$    10M | NetUser=4.18% | CoRev=$   18,700 | OpEx=$  190,000 | CoNet=$  -171,300 | FounderDist=$        0
+    TVL=$    50M | NetUser=4.18% | CoRev=$   82,500 | OpEx=$  320,000 | CoNet=$  -237,500 | FounderDist=$        0
+    TVL=$   100M | NetUser=4.18% | CoRev=$  165,000 | OpEx=$  480,000 | CoNet=$  -315,000 | FounderDist=$        0
+    TVL=$   250M | NetUser=4.18% | CoRev=$  412,500 | OpEx=$  720,000 | CoNet=$  -307,500 | FounderDist=$        0
+    TVL=$   500M | NetUser=4.03% | CoRev=$  743,155 | OpEx=$  980,000 | CoNet=$  -236,845 | FounderDist=$        0
+    TVL=$  1000M | NetUser=3.90% | CoRev=$1,436,236 | OpEx=$1,520,000 | CoNet=$   -83,764 | FounderDist=$        0
+  [8pct_fee]
+    TVL=$    10M | NetUser=4.05% | CoRev=$   29,920 | OpEx=$  190,000 | CoNet=$  -160,080 | FounderDist=$        0
+    TVL=$    50M | NetUser=4.05% | CoRev=$  132,000 | OpEx=$  320,000 | CoNet=$  -188,000 | FounderDist=$        0
+    TVL=$   100M | NetUser=4.05% | CoRev=$  264,000 | OpEx=$  480,000 | CoNet=$  -216,000 | FounderDist=$        0
+    TVL=$   250M | NetUser=4.05% | CoRev=$  660,000 | OpEx=$  720,000 | CoNet=$   -60,000 | FounderDist=$        0
+    TVL=$   500M | NetUser=3.91% | CoRev=$1,189,047 | OpEx=$  980,000 | CoNet=$  +156,785 | FounderDist=$  109,750
+    TVL=$  1000M | NetUser=3.78% | CoRev=$2,297,978 | OpEx=$1,520,000 | CoNet=$  +583,483 | FounderDist=$  408,438
+
+=== PROBABILITY-WEIGHTED 3-YEAR EXPECTED FOUNDER OUTCOME ===
+  current_base_only_v1_8pct_fee                      | E[3yr Net]=$-360,000 | P(Profit)=2.0%
+  pivoted_multichain_b2b_institutional_5pct_or_saas  | E[3yr Net]=$+284,000 | P(Profit)=50.0%

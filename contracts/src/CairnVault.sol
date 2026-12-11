@@ -46,6 +46,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     uint16 public constant MAX_PERFORMANCE_FEE_BPS = 1_500; // 15.00% hard cap
     uint16 public constant MAX_ADAPTER_CAP_BPS = 5_000;     // 50.00% max single-protocol exposure
     uint16 public constant MAX_SLIPPAGE_BPS = 100;          // 1.00% max rebalance slippage ceiling
+    uint16 public constant MAX_DAILY_SLIPPAGE_BPS = 25;     // 0.25% max cumulative 24h rebalance slippage (ADV-07)
     uint256 public constant MIN_REBALANCE_INTERVAL_FLOOR = 5 minutes; // L-05 anti-churn floor
     uint256 public constant MAX_ADAPTERS = 10;              // Bounded loop ceiling against gas DoS
 
@@ -100,6 +101,9 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     uint16 public maxRebalanceSlippageBps; // Default 10 (0.10% max value drift per rebalance)
     uint256 public minRebalanceInterval;   // Default 1 hours cooldown between keeper rebalances
     uint256 public lastRebalanceAt;
+    uint256 public quarantinedCount;       // ADV-03: freezes performance fee accrual during active quarantine
+    uint256 public dailySlippageWindowStart; // ADV-07: rolling 24h cumulative slippage window start
+    uint256 public dailySlippageUsedBps;   // ADV-07: rolling 24h cumulative slippage consumed
     bool public depositsPaused;
 
     // -------------------------------------------------------------------------
@@ -136,6 +140,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     event PegGuardUpdated(address indexed oldGuard, address indexed newGuard);
     event DepositsPausedUpdated(bool paused, address indexed caller);
     event AdapterAccountingReset(address indexed adapter, uint256 oldRecorded, uint256 newRecorded);
+    event SharePriceSnapshot(uint256 indexed timestamp, uint256 sharePrice, uint256 totalAssets, uint256 totalSupply);
 
     // -------------------------------------------------------------------------
     // Errors
@@ -164,6 +169,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     error AdapterLossCircuitBreaker(address adapter, uint256 currentAssets, uint256 recordedAssets);
     error LiquidityFloorBreached(uint256 availableTier1, uint256 requiredTier1);
     error RebalanceSlippageExceeded(uint256 beforeAssets, uint256 afterAssets);
+    error DailySlippageBudgetExceeded(uint256 usedBps, uint256 maxBps);
     error InsufficientLiquidity(uint256 requested, uint256 available);
     error ProtectedAsset();
 
@@ -274,6 +280,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     function maxDeposit(address) public view override returns (uint256) {
         if (depositsPaused) return 0;
         if (!_isPegHealthy()) return 0;
+        if (!_checkAdaptersHealthyForInflow(false)) return 0;
         uint256 currentAssets = totalAssets();
         if (currentAssets >= depositCap) return 0;
         return depositCap - currentAssets;
@@ -334,6 +341,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     {
         if (depositsPaused) revert DepositsArePaused();
         if (address(pegGuard) != address(0)) pegGuard.checkPeg();
+        _checkAdaptersHealthyForInflow(true);
 
         uint256 supplyBefore = totalSupply();
         _accruePerformanceFee();
@@ -344,6 +352,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         if (supplyBefore == 0 && totalSupply() > 0) {
             highWaterMark = _computeSharePrice(totalAssets(), totalSupply());
         }
+        _emitSharePriceSnapshot();
     }
 
     function mint(uint256 shares, address receiver)
@@ -354,6 +363,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     {
         if (depositsPaused) revert DepositsArePaused();
         if (address(pegGuard) != address(0)) pegGuard.checkPeg();
+        _checkAdaptersHealthyForInflow(true);
 
         uint256 supplyBefore = totalSupply();
         _accruePerformanceFee();
@@ -363,6 +373,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         if (supplyBefore == 0 && totalSupply() > 0) {
             highWaterMark = _computeSharePrice(totalAssets(), totalSupply());
         }
+        _emitSharePriceSnapshot();
     }
 
     function withdraw(uint256 assets, address receiver, address owner)
@@ -376,6 +387,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         if (totalSupply() == 0) {
             highWaterMark = PRICE_SCALE;
         }
+        _emitSharePriceSnapshot();
     }
 
     function redeem(uint256 shares, address receiver, address owner)
@@ -390,6 +402,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         if (totalSupply() == 0) {
             highWaterMark = PRICE_SCALE;
         }
+        _emitSharePriceSnapshot();
     }
 
     /// @dev Deterministic Liquidity Waterfall with fail-safe try/catch (H-01):
@@ -469,9 +482,10 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
 
     /// @dev Uses virtual-offset-consistent share price `(A + 1) / (S + 1e6)` so `deposit()` and `mint()`
     ///      are mathematically HWM-neutral even at tiny supply (completely eliminates C-01).
+    ///      Freezes fee accrual while any adapter is quarantined so forfeited principal is never taxed (ADV-03).
     function _calcPendingFee() internal view returns (uint256 feeShares, uint256 feeAssets) {
         uint256 supply = totalSupply();
-        if (supply == 0 || performanceFeeBps == 0) return (0, 0);
+        if (supply == 0 || performanceFeeBps == 0 || quarantinedCount > 0) return (0, 0);
 
         uint256 assetsNow = totalAssets();
         if (assetsNow == 0) return (0, 0);
@@ -505,6 +519,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         totalFeeAssetsAccrued += feeAssets;
 
         emit PerformanceFeeAccrued(feeRecipient, feeAssets, feeShares, highWaterMark);
+        _emitSharePriceSnapshot();
     }
 
     function _computeSharePrice(uint256 assetsAmount, uint256 supplyAmount) internal pure returns (uint256) {
@@ -521,7 +536,8 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
 
     /// @notice Reallocates capital across whitelisted adapters strictly within on-chain risk constraints.
     /// @dev Remediates H-03 (monotonic watermark + dust tolerance), H-05 (pull-only crisis de-risking),
-    ///      M-05 (rejects empty/duplicate/wash entries & checks caps against totalAfter), and CEI ordering.
+    ///      M-05 (rejects empty/duplicate/wash entries & checks caps against totalAfter), ADV-06 (fail-safe pull),
+    ///      ADV-07 (24h rolling slippage cap), and CEI ordering.
     function rebalance(
         AllocationDelta[] calldata pulls,
         AllocationDelta[] calldata pushes
@@ -547,7 +563,7 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         uint256 totalBefore = totalAssets();
         uint256 tier1Before = tier1LiquidAssets();
 
-        // 1. Execute pulls back to Vault idle balance
+        // 1. Execute pulls back to Vault idle balance (ADV-06: try/catch totalAssets for crisis recovery)
         for (uint256 i = 0; i < pulls.length; ++i) {
             address a = pulls[i].adapter;
             uint256 amt = pulls[i].amount;
@@ -555,7 +571,12 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
             if (!cfg.exists) revert AdapterNotRegistered(a);
             if (amt == 0) revert ZeroAmount();
 
-            uint256 preAssets = IYieldAdapter(a).totalAssets();
+            uint256 preAssets;
+            try IYieldAdapter(a).totalAssets() returns (uint256 ta) {
+                preAssets = ta;
+            } catch {
+                preAssets = amt;
+            }
             uint256 pulled = IYieldAdapter(a).withdraw(amt);
             _updateWatermarkAfterPull(cfg, preAssets, pulled);
         }
@@ -590,11 +611,24 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
             cfg.lastRecordedAssets = postPushAssets > expectedFloor ? postPushAssets : expectedFloor;
         }
 
-        // 3. Validate post-rebalance invariants against `totalAfter` (M-05)
+        // 3. Validate post-rebalance invariants against `totalAfter` (M-05 & ADV-07)
         uint256 totalAfter = totalAssets();
         uint256 minTotalAfter = totalBefore.mulDiv(BPS - maxRebalanceSlippageBps, BPS, Math.Rounding.Floor);
         if (totalAfter < minTotalAfter) {
             revert RebalanceSlippageExceeded(totalBefore, totalAfter);
+        }
+        // ADV-07: Enforce rolling 24h cumulative slippage budget against compromised-keeper churn
+        if (totalAfter < totalBefore && totalBefore > 0) {
+            uint256 lossBps = (totalBefore - totalAfter).mulDiv(BPS, totalBefore, Math.Rounding.Ceil);
+            if (block.timestamp >= dailySlippageWindowStart + 1 days) {
+                dailySlippageWindowStart = block.timestamp;
+                dailySlippageUsedBps = lossBps;
+            } else {
+                dailySlippageUsedBps += lossBps;
+            }
+            if (dailySlippageUsedBps > MAX_DAILY_SLIPPAGE_BPS) {
+                revert DailySlippageBudgetExceeded(dailySlippageUsedBps, MAX_DAILY_SLIPPAGE_BPS);
+            }
         }
 
         for (uint256 i = 0; i < pushes.length; ++i) {
@@ -616,9 +650,14 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         }
 
         emit Rebalanced(msg.sender, totalBefore, totalAfter, tier1After);
+        _emitSharePriceSnapshot();
     }
 
+    /// @notice Ratchets an adapter's watermark upward after organic yield accrual (ADV-02: restricted to Allocator/Guardian).
     function syncAdapterHighWater(address adapter) external {
+        if (!hasRole(ALLOCATOR_ROLE, msg.sender) && !hasRole(GUARDIAN_ROLE, msg.sender)) {
+            _checkRole(ALLOCATOR_ROLE);
+        }
         AdapterConfig storage cfg = adapterConfigs[adapter];
         if (!cfg.exists) revert AdapterNotRegistered(adapter);
         uint256 cur = IYieldAdapter(adapter).totalAssets();
@@ -680,10 +719,9 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         emit EmergencyRecalled(adapter, recovered, msg.sender);
     }
 
-    /// @notice Quarantines a confirmed bad-debt or reverting adapter (C-02).
-    /// @dev Atomically pauses deposits (preventing cheap entry while impaired), zeros adapter cap,
-    ///      and marks adapter valuation strictly to withdrawable liquidity so early exiters cannot
-    ///      drain 100% of healthy venues and leave remaining users with 100% of bad debt.
+    /// @notice Quarantines a confirmed bad-debt or reverting adapter (C-02 & ADV-03).
+    /// @dev Atomically pauses deposits, zeros adapter cap, freezes performance fees while quarantined,
+    ///      and marks adapter valuation strictly to withdrawable liquidity to prevent asymmetric bank runs.
     function quarantineAdapter(address adapter) external onlyRole(GUARDIAN_ROLE) {
         AdapterConfig storage cfg = adapterConfigs[adapter];
         if (!cfg.exists) revert AdapterNotRegistered(adapter);
@@ -691,7 +729,10 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
         uint16 oldCap = cfg.maxAllocationBps;
         cfg.active = false;
         cfg.maxAllocationBps = 0;
-        cfg.quarantined = true;
+        if (!cfg.quarantined) {
+            cfg.quarantined = true;
+            ++quarantinedCount;
+        }
         depositsPaused = true;
 
         if (oldCap > 0) emit AdapterCapUpdated(adapter, oldCap, 0);
@@ -756,11 +797,21 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     }
 
     /// @notice Lifts quarantine after governance confirms an external venue has recovered (timelocked).
+    /// @dev ADV-03: Ratchets highWaterMark to post-recovery share price so recovered principal is never taxed as profit.
     function liftQuarantine(address adapter) external onlyRole(DEFAULT_ADMIN_ROLE) {
         AdapterConfig storage cfg = adapterConfigs[adapter];
         if (!cfg.exists) revert AdapterNotRegistered(adapter);
-        cfg.quarantined = false;
+        if (cfg.quarantined) {
+            cfg.quarantined = false;
+            --quarantinedCount;
+        }
         cfg.lastRecordedAssets = IYieldAdapter(adapter).totalAssets();
+        if (quarantinedCount == 0 && totalSupply() > 0) {
+            uint256 postPrice = _computeSharePrice(totalAssets(), totalSupply());
+            if (postPrice > highWaterMark) {
+                highWaterMark = postPrice;
+            }
+        }
         emit AdapterQuarantined(adapter, false, msg.sender);
     }
 
@@ -989,6 +1040,9 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
     }
 
     function _removeAdapterUnchecked(address adapter, bool forced) internal {
+        if (adapterConfigs[adapter].quarantined && quarantinedCount > 0) {
+            --quarantinedCount;
+        }
         delete adapterConfigs[adapter];
         uint256 len = _adapters.length;
         for (uint256 i = 0; i < len; ++i) {
@@ -999,6 +1053,35 @@ contract CairnVault is ERC4626, AccessControl, ReentrancyGuard {
             }
         }
         emit AdapterRemoved(adapter, forced);
+    }
+
+    /// @dev ADV-01: Halts new user deposits/mints whenever any non-quarantined adapter breaches `maxAdapterLossBps`.
+    function _checkAdaptersHealthyForInflow(bool revertOnFail) internal view returns (bool) {
+        uint256 len = _adapters.length;
+        for (uint256 i = 0; i < len; ++i) {
+            address a = _adapters[i];
+            AdapterConfig storage cfg = adapterConfigs[a];
+            if (cfg.quarantined || cfg.lastRecordedAssets <= LOSS_DUST_TOLERANCE) continue;
+            uint256 cur;
+            try IYieldAdapter(a).totalAssets() returns (uint256 v) {
+                cur = v;
+            } catch {
+                if (revertOnFail) revert AdapterLossCircuitBreaker(a, 0, cfg.lastRecordedAssets);
+                return false;
+            }
+            uint256 minHealthy = cfg.lastRecordedAssets.mulDiv(BPS - maxAdapterLossBps, BPS, Math.Rounding.Floor);
+            if (cur < minHealthy) {
+                if (revertOnFail) revert AdapterLossCircuitBreaker(a, cur, cfg.lastRecordedAssets);
+                return false;
+            }
+        }
+        return true;
+    }
+
+    function _emitSharePriceSnapshot() internal {
+        uint256 s = totalSupply();
+        uint256 a = totalAssets();
+        emit SharePriceSnapshot(block.timestamp, s == 0 ? PRICE_SCALE : _computeSharePrice(a, s), a, s);
     }
 
     function _isPegHealthy() internal view returns (bool) {

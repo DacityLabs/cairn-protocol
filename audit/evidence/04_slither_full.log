@@ -1,0 +1,785 @@
+'forge clean' running (wd: /home/antigravity/cairn-independent-audit/contracts)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /home/antigravity/cairn-independent-audit/contracts)
+INFO:Detectors:
+Detector: reentrancy-balance
+Reentrancy in CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229):
+	External call allowing reentrancy:
+	- redeemed = vault.redeem(toRedeem,address(this),address(this)) (src/CairnFeeSplitter.sol#195)
+	Balance read before the call:
+	- freeShares = vault.balanceOf(address(this)) - totalClaimableShares (src/CairnFeeSplitter.sol#189)
+	Possible stale balance used after the call in a condition:
+	- redeemed == 0 && underlyingAsset.balanceOf(address(this)) <= totalClaimableAssets (src/CairnFeeSplitter.sol#196)
+		- stale variable `redeemed`
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External call allowing reentrancy:
+	- pulled = IYieldAdapter(a).withdraw(amt) (src/CairnVault.sol#559)
+	Balance read before the call:
+	- totalBefore = totalAssets() (src/CairnVault.sol#547)
+	Possible stale balance used after the call in a condition:
+	- totalAfter < minTotalAfter (src/CairnVault.sol#596)
+		- stale variable `minTotalAfter`
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External call allowing reentrancy:
+	- pulled = IYieldAdapter(a).withdraw(amt) (src/CairnVault.sol#559)
+	Balance read before the call:
+	- tier1Before = tier1LiquidAssets() (src/CairnVault.sol#548)
+	Possible stale balance used after the call in a condition:
+	- pushes.length > 0 || tier1After <= tier1Before (src/CairnVault.sol#613)
+		- stale variable `tier1Before`
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External call allowing reentrancy:
+	- deposited = IYieldAdapter(a_scope_1).deposit(amt_scope_2) (src/CairnVault.sol#583)
+	Balance read before the call:
+	- totalBefore = totalAssets() (src/CairnVault.sol#547)
+	Possible stale balance used after the call in a condition:
+	- totalAfter < minTotalAfter (src/CairnVault.sol#596)
+		- stale variable `minTotalAfter`
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External call allowing reentrancy:
+	- deposited = IYieldAdapter(a_scope_1).deposit(amt_scope_2) (src/CairnVault.sol#583)
+	Balance read before the call:
+	- tier1Before = tier1LiquidAssets() (src/CairnVault.sol#548)
+	Possible stale balance used after the call in a condition:
+	- pushes.length > 0 || tier1After <= tier1Before (src/CairnVault.sol#613)
+		- stale variable `tier1Before`
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities
+INFO:Detectors:
+Detector: incorrect-equality
+CairnFeeSplitter._tryTransfer(IERC20,address,uint256) (src/CairnFeeSplitter.sol#273-278) uses a dangerous strict equality:
+	- ok && (ret.length == 0 || abi.decode(ret,(bool))) (src/CairnFeeSplitter.sol#277)
+CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229) uses a dangerous strict equality:
+	- redeemed == 0 && underlyingAsset.balanceOf(address(this)) <= totalClaimableAssets (src/CairnFeeSplitter.sol#196)
+CairnVault._accruePerformanceFee() (src/CairnVault.sol#492-508) uses a dangerous strict equality:
+	- feeShares == 0 (src/CairnVault.sol#495)
+CairnVault._calcPendingFee() (src/CairnVault.sol#472-490) uses a dangerous strict equality:
+	- supply == 0 || performanceFeeBps == 0 (src/CairnVault.sol#474)
+CairnVault._calcPendingFee() (src/CairnVault.sol#472-490) uses a dangerous strict equality:
+	- assetsNow == 0 (src/CairnVault.sol#477)
+CairnVault._calcPendingFee() (src/CairnVault.sol#472-490) uses a dangerous strict equality:
+	- feeAssets == 0 || feeAssets >= effectiveAssets (src/CairnVault.sol#487)
+CairnVault._updateWatermarkAfterPull(CairnVault.AdapterConfig,uint256,uint256) (src/CairnVault.sol#952-965) uses a dangerous strict equality:
+	- pulled == 0 (src/CairnVault.sol#957)
+CairnVault.deposit(uint256,address) (src/CairnVault.sol#329-347) uses a dangerous strict equality:
+	- supplyBefore == 0 && totalSupply() > 0 (src/CairnVault.sol#344)
+CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938) uses a dangerous strict equality:
+	- total == 0 (src/CairnVault.sol#935)
+CairnVault.maxMint(address) (src/CairnVault.sol#282-286) uses a dangerous strict equality:
+	- maxAssets == 0 (src/CairnVault.sol#284)
+CairnVault.mint(uint256,address) (src/CairnVault.sol#349-366) uses a dangerous strict equality:
+	- supplyBefore == 0 && totalSupply() > 0 (src/CairnVault.sol#363)
+CairnVault.redeem(uint256,address,address) (src/CairnVault.sol#381-393) uses a dangerous strict equality:
+	- totalSupply() == 0 (src/CairnVault.sol#390)
+CairnVault.sharePrice() (src/CairnVault.sol#267-272) uses a dangerous strict equality:
+	- supply == 0 (src/CairnVault.sol#269)
+CairnVault.withdraw(uint256,address,address) (src/CairnVault.sol#368-379) uses a dangerous strict equality:
+	- totalSupply() == 0 (src/CairnVault.sol#376)
+AaveV3Adapter.emergencyWithdraw() (src/adapters/AaveV3Adapter.sol#110-130) uses a dangerous strict equality:
+	- poolOut == 0 && IERC20(asset).balanceOf(address(this)) == 0 (src/adapters/AaveV3Adapter.sol#122)
+AaveV3Adapter.emergencyWithdraw() (src/adapters/AaveV3Adapter.sol#110-130) uses a dangerous strict equality:
+	- (toPull == supplied && supplied <= poolLiquidity) (src/adapters/AaveV3Adapter.sol#118-120)
+AaveV3Adapter.withdraw(uint256) (src/adapters/AaveV3Adapter.sol#77-107) uses a dangerous strict equality:
+	- poolOut == 0 && localIdle == 0 (src/adapters/AaveV3Adapter.sol#99)
+AaveV3Adapter.withdraw(uint256) (src/adapters/AaveV3Adapter.sol#77-107) uses a dangerous strict equality:
+	- (toPull == supplied && supplied <= poolLiquidity) (src/adapters/AaveV3Adapter.sol#94-96)
+ERC4626Adapter.emergencyWithdraw() (src/adapters/ERC4626Adapter.sol#159-174) uses a dangerous strict equality:
+	- outAssets == 0 && IERC20(asset).balanceOf(address(this)) == 0 (src/adapters/ERC4626Adapter.sol#167)
+ERC4626Adapter.withdraw(uint256) (src/adapters/ERC4626Adapter.sol#123-156) uses a dangerous strict equality:
+	- outAssets == 0 && localIdle == 0 (src/adapters/ERC4626Adapter.sol#145)
+ERC4626Adapter.withdraw(uint256) (src/adapters/ERC4626Adapter.sol#123-156) uses a dangerous strict equality:
+	- burned == 0 && localIdle == 0 (src/adapters/ERC4626Adapter.sol#149)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: reentrancy-no-eth
+Reentrancy in CairnVault._pullFromAdapters(uint256,bool) (src/CairnVault.sol#419-452):
+	External calls:
+	- pulled = IYieldAdapter(a).withdraw(toPull) (src/CairnVault.sol#443-450)
+	State variables written after the call(s):
+	- _updateWatermarkAfterPull(cfg,preAssets,pulled) (src/CairnVault.sol#445)
+		- cfg.lastRecordedAssets = 0 (src/CairnVault.sol#959)
+		- cfg.lastRecordedAssets = baseline.mulDiv(preAssets - pulled,preAssets,Math.Rounding.Floor) (src/CairnVault.sol#964)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnVault._withdraw(address,address,address,uint256,uint256) (src/CairnVault.sol#397-417):
+	External calls:
+	- remaining = _pullFromAdapters(remaining,true) (src/CairnVault.sol#407)
+		- pulled = IYieldAdapter(a).withdraw(toPull) (src/CairnVault.sol#443-450)
+	- remaining = _pullFromAdapters(remaining,false) (src/CairnVault.sol#409)
+		- pulled = IYieldAdapter(a).withdraw(toPull) (src/CairnVault.sol#443-450)
+	State variables written after the call(s):
+	- remaining = _pullFromAdapters(remaining,false) (src/CairnVault.sol#409)
+		- cfg.lastRecordedAssets = 0 (src/CairnVault.sol#959)
+		- cfg.lastRecordedAssets = baseline.mulDiv(preAssets - pulled,preAssets,Math.Rounding.Floor) (src/CairnVault.sol#964)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#187)
+	- redeemed = vault.redeem(toRedeem,address(this),address(this)) (src/CairnFeeSplitter.sol#195)
+	- ! _tryTransfer(underlyingAsset,p.recipient,pAmount) (src/CairnFeeSplitter.sol#215)
+		- (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	State variables written after the call(s):
+	- partnerAssetsReceived[p.recipient] += pAmount (src/CairnFeeSplitter.sol#214)
+	CairnFeeSplitter.partnerAssetsReceived (src/CairnFeeSplitter.sol#52) can be used in cross function reentrancies:
+	- CairnFeeSplitter.partnerAssetsReceived (src/CairnFeeSplitter.sol#52)
+Reentrancy in CairnFeeSplitter.distributeShares() (src/CairnFeeSplitter.sol#149-182):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#151)
+	- ! _tryTransfer(shareToken,p.recipient,pAmount) (src/CairnFeeSplitter.sol#168)
+		- (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	State variables written after the call(s):
+	- partnerSharesReceived[p.recipient] += pAmount (src/CairnFeeSplitter.sol#167)
+	CairnFeeSplitter.partnerSharesReceived (src/CairnFeeSplitter.sol#51) can be used in cross function reentrancies:
+	- CairnFeeSplitter.partnerSharesReceived (src/CairnFeeSplitter.sol#51)
+Reentrancy in CairnVault.emergencyRecallFromAdapter(address) (src/CairnVault.sol#657-681):
+	External calls:
+	- recovered = IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#675)
+	State variables written after the call(s):
+	- _updateWatermarkAfterPull(cfg,preAssets,recovered) (src/CairnVault.sol#676)
+		- cfg.lastRecordedAssets = 0 (src/CairnVault.sol#959)
+		- cfg.lastRecordedAssets = baseline.mulDiv(preAssets - pulled,preAssets,Math.Rounding.Floor) (src/CairnVault.sol#964)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnVault.forceRemoveAdapter(address) (src/CairnVault.sol#783-790):
+	External calls:
+	- IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#788)
+	State variables written after the call(s):
+	- _removeAdapterUnchecked(adapter,true) (src/CairnVault.sol#789)
+		- delete adapterConfigs[adapter] (src/CairnVault.sol#992)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External calls:
+	- pulled = IYieldAdapter(a).withdraw(amt) (src/CairnVault.sol#559)
+	State variables written after the call(s):
+	- _updateWatermarkAfterPull(cfg,preAssets,pulled) (src/CairnVault.sol#560)
+		- cfg.lastRecordedAssets = 0 (src/CairnVault.sol#959)
+		- cfg.lastRecordedAssets = baseline.mulDiv(preAssets - pulled,preAssets,Math.Rounding.Floor) (src/CairnVault.sol#964)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619):
+	External calls:
+	- pulled = IYieldAdapter(a).withdraw(amt) (src/CairnVault.sol#559)
+	- deposited = IYieldAdapter(a_scope_1).deposit(amt_scope_2) (src/CairnVault.sol#583)
+	State variables written after the call(s):
+	- cfg_scope_3.lastRecordedAssets = postPushAssets (src/CairnVault.sol#590)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+	- cfg_scope_3.lastRecordedAssets = expectedFloor (src/CairnVault.sol#590)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reentrancy in CairnVault.removeAdapter(address) (src/CairnVault.sol#768-780):
+	External calls:
+	- IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#774)
+	State variables written after the call(s):
+	- _removeAdapterUnchecked(adapter,false) (src/CairnVault.sol#779)
+		- delete adapterConfigs[adapter] (src/CairnVault.sol#992)
+	CairnVault.adapterConfigs (src/CairnVault.sol#88) can be used in cross function reentrancies:
+	- CairnVault.adapterConfigs (src/CairnVault.sol#88)
+	- CairnVault.addAdapter(address,uint16,bool) (src/CairnVault.sol#707-734)
+	- CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938)
+	- CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918)
+	- CairnVault.liftQuarantine(address) (src/CairnVault.sol#759-765)
+	- CairnVault.quarantineAdapter(address) (src/CairnVault.sol#687-701)
+	- CairnVault.reduceAdapterCap(address,uint16) (src/CairnVault.sol#641-654)
+	- CairnVault.rescueAdapterToken(address,address,address) (src/CairnVault.sol#874-880)
+	- CairnVault.resetAdapterAccounting(address) (src/CairnVault.sol#792-799)
+	- CairnVault.setAdapterCap(address,uint16) (src/CairnVault.sol#736-746)
+	- CairnVault.setAdapterTier1Status(address,bool) (src/CairnVault.sol#748-756)
+	- CairnVault.syncAdapterHighWater(address) (src/CairnVault.sol#621-628)
+	- CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264)
+	- CairnVault.totalAssets() (src/CairnVault.sol#224-235)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-2
+INFO:Detectors:
+Detector: uninitialized-local
+CairnVault.getPortfolioSnapshot().ta (src/CairnVault.sol#898) is a local variable never initialized
+CairnVault.emergencyRecallFromAdapter(address).preAssets (src/CairnVault.sol#670) is a local variable never initialized
+CairnVault._pullFromAdapters(uint256,bool).preAssets (src/CairnVault.sol#435) is a local variable never initialized
+CairnVault._pullFromAdapters(uint256,bool).available (src/CairnVault.sol#427) is a local variable never initialized
+CairnVault._quarantinedAdapterValue(address).mw (src/CairnVault.sol#946) is a local variable never initialized
+CairnVault.getPortfolioSnapshot().mw (src/CairnVault.sol#899) is a local variable never initialized
+CairnVault._quarantinedAdapterValue(address).ta (src/CairnVault.sol#945) is a local variable never initialized
+CairnVault.getPortfolioSnapshot().apy (src/CairnVault.sol#900) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+INFO:Detectors:
+Detector: unused-return
+CairnFeeSplitter.distributeShares() (src/CairnFeeSplitter.sol#149-182) ignores return value by ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#151)
+CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229) ignores return value by ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#187)
+CairnVault.removeAdapter(address) (src/CairnVault.sol#768-780) ignores return value by IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#774)
+CairnVault.forceRemoveAdapter(address) (src/CairnVault.sol#783-790) ignores return value by IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#788)
+CairnVault._isPegHealthy() (src/CairnVault.sol#1004-1008) ignores return value by (healthy,None,None) = pegGuard.isPegHealthy() (src/CairnVault.sol#1006)
+ChainlinkPegGuard.checkPeg() (src/ChainlinkPegGuard.sol#78-92) ignores return value by (None,answer,None,updatedAt,None) = feed.latestRoundData() (src/ChainlinkPegGuard.sol#81)
+ChainlinkPegGuard.isPegHealthy() (src/ChainlinkPegGuard.sol#95-124) ignores return value by (answer,_updatedAt) = feed.latestRoundData() (src/ChainlinkPegGuard.sol#104-123)
+ChainlinkPegGuard.getLatestPrice() (src/ChainlinkPegGuard.sol#127-139) ignores return value by (None,price,None,updatedAt,None) = feed.latestRoundData() (src/ChainlinkPegGuard.sol#133)
+ChainlinkPegGuard._checkSequencer() (src/ChainlinkPegGuard.sol#141-148) ignores return value by (None,answer,startedAt,None,None) = sequencerUptimeFeed.latestRoundData() (src/ChainlinkPegGuard.sol#143)
+ChainlinkPegGuard._isSequencerHealthy() (src/ChainlinkPegGuard.sol#150-168) ignores return value by (answer,startedAt) = sequencerUptimeFeed.latestRoundData() (src/ChainlinkPegGuard.sol#152-167)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
+INFO:Detectors:
+Detector: calls-loop
+CairnFeeSplitter._tryTransfer(IERC20,address,uint256) (src/CairnFeeSplitter.sol#273-278) has external calls inside a loop: (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	Calls stack containing the loop:
+		CairnFeeSplitter.distributeShares()
+CairnFeeSplitter._tryTransfer(IERC20,address,uint256) (src/CairnFeeSplitter.sol#273-278) has external calls inside a loop: (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	Calls stack containing the loop:
+		CairnFeeSplitter.distributeAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.convertToShares(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.convertToShares(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.convertToShares(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.convertToAssets(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.convertToAssets(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.convertToAssets(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.previewDeposit(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.previewDeposit(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.previewDeposit(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.previewMint(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.previewMint(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.previewMint(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.previewWithdraw(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.previewWithdraw(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.previewWithdraw(uint256)
+		CairnVault._convertToShares(uint256,Math.Rounding)
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		ERC4626.previewRedeem(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		ERC4626.previewRedeem(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		ERC4626.previewRedeem(uint256)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+CairnVault.totalLiquidAssets() (src/CairnVault.sol#242-250) has external calls inside a loop: avail = IYieldAdapter(_adapters[i]).maxWithdraw() (src/CairnVault.sol#246-248)
+CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264) has external calls inside a loop: avail = IYieldAdapter(a).maxWithdraw() (src/CairnVault.sol#259-261)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.sharePrice()
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.sharePrice()
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.sharePrice()
+		CairnVault._pendingFeeShares()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.maxDeposit(address)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.maxDeposit(address)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.maxDeposit(address)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.maxMint(address)
+		CairnVault.maxDeposit(address)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.maxMint(address)
+		CairnVault.maxDeposit(address)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.maxMint(address)
+		CairnVault.maxDeposit(address)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.maxWithdraw(address)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.maxWithdraw(address)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.maxWithdraw(address)
+		CairnVault._convertToAssets(uint256,Math.Rounding)
+CairnVault.totalLiquidAssets() (src/CairnVault.sol#242-250) has external calls inside a loop: avail = IYieldAdapter(_adapters[i]).maxWithdraw() (src/CairnVault.sol#246-248)
+	Calls stack containing the loop:
+		CairnVault.maxWithdraw(address)
+CairnVault.totalLiquidAssets() (src/CairnVault.sol#242-250) has external calls inside a loop: avail = IYieldAdapter(_adapters[i]).maxWithdraw() (src/CairnVault.sol#246-248)
+	Calls stack containing the loop:
+		CairnVault.maxRedeem(address)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.maxRedeem(address)
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.maxRedeem(address)
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.maxRedeem(address)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.deposit(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.deposit(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.deposit(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.mint(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.mint(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.mint(uint256,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.withdraw(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.withdraw(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.withdraw(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.redeem(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.redeem(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.redeem(uint256,address,address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.accruePerformanceFee()
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.accruePerformanceFee()
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.accruePerformanceFee()
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.previewPendingFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.previewPendingFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.previewPendingFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[])
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[])
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[])
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault.tier1LiquidAssets() (src/CairnVault.sol#253-264) has external calls inside a loop: avail = IYieldAdapter(a).maxWithdraw() (src/CairnVault.sol#259-261)
+	Calls stack containing the loop:
+		CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[])
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: preAssets = IYieldAdapter(a).totalAssets() (src/CairnVault.sol#558)
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: pulled = IYieldAdapter(a).withdraw(amt) (src/CairnVault.sol#559)
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: prePushAssets = IYieldAdapter(a_scope_1).totalAssets() (src/CairnVault.sol#574)
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: deposited = IYieldAdapter(a_scope_1).deposit(amt_scope_2) (src/CairnVault.sol#583)
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: postPushAssets = IYieldAdapter(a_scope_1).totalAssets() (src/CairnVault.sol#588)
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has external calls inside a loop: adapterBal = IYieldAdapter(a_scope_5).totalAssets() (src/CairnVault.sol#602)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.setPerformanceFeeBps(uint16)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.setPerformanceFeeBps(uint16)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.setPerformanceFeeBps(uint16)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.setFeeRecipient(address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.setFeeRecipient(address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+		CairnVault.totalAssets()
+CairnVault.totalAssets() (src/CairnVault.sol#224-235) has external calls inside a loop: total += IYieldAdapter(a).totalAssets() (src/CairnVault.sol#232)
+	Calls stack containing the loop:
+		CairnVault.setFeeRecipient(address)
+		CairnVault._accruePerformanceFee()
+		CairnVault._calcPendingFee()
+CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918) has external calls inside a loop: v = adapter.totalAssets() (src/CairnVault.sol#901)
+CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918) has external calls inside a loop: v_scope_0 = adapter.maxWithdraw() (src/CairnVault.sol#902)
+CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918) has external calls inside a loop: v_scope_1 = adapter.estimatedApyBps() (src/CairnVault.sol#903)
+CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918) has external calls inside a loop: snapshots[i] = AdapterSnapshot({adapter:a,protocolName:adapter.protocolName(),active:cfg.active,isTier1Liquid:cfg.isTier1Liquid,quarantined:cfg.quarantined,maxAllocationBps:cfg.maxAllocationBps,totalAssets:Math.min(ta,mw),maxWithdraw:mw,estimatedApyBps:apy,lastRecordedAssets:cfg.lastRecordedAssets}) (src/CairnVault.sol#905-916)
+CairnVault.getPortfolioSnapshot() (src/CairnVault.sol#890-918) has external calls inside a loop: snapshots[i] = AdapterSnapshot({adapter:a,protocolName:adapter.protocolName(),active:cfg.active,isTier1Liquid:cfg.isTier1Liquid,quarantined:cfg.quarantined,maxAllocationBps:cfg.maxAllocationBps,totalAssets:ta,maxWithdraw:mw,estimatedApyBps:apy,lastRecordedAssets:cfg.lastRecordedAssets}) (src/CairnVault.sol#905-916)
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v = IYieldAdapter(adapter).totalAssets() (src/CairnVault.sol#947)
+	Calls stack containing the loop:
+		CairnVault.estimatedVaultApyBps()
+CairnVault._quarantinedAdapterValue(address) (src/CairnVault.sol#944-950) has external calls inside a loop: v_scope_0 = IYieldAdapter(adapter).maxWithdraw() (src/CairnVault.sol#948)
+	Calls stack containing the loop:
+		CairnVault.estimatedVaultApyBps()
+CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938) has external calls inside a loop: apy = IYieldAdapter(a).estimatedApyBps() (src/CairnVault.sol#930-932)
+CairnVault.estimatedVaultApyBps() (src/CairnVault.sol#920-938) has external calls inside a loop: bal = IYieldAdapter(a).totalAssets() (src/CairnVault.sol#927)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Detectors:
+Detector: reentrancy-benign
+Reentrancy in CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#187)
+	- redeemed = vault.redeem(toRedeem,address(this),address(this)) (src/CairnFeeSplitter.sol#195)
+	State variables written after the call(s):
+	- claimableAssets[p.recipient] += pAmount (src/CairnFeeSplitter.sol#216)
+	- totalClaimableAssets += pAmount (src/CairnFeeSplitter.sol#217)
+Reentrancy in CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#187)
+	- redeemed = vault.redeem(toRedeem,address(this),address(this)) (src/CairnFeeSplitter.sol#195)
+	- ! _tryTransfer(underlyingAsset,p.recipient,pAmount) (src/CairnFeeSplitter.sol#215)
+		- (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	State variables written after the call(s):
+	- founderAssetsReceived += founderAmount (src/CairnFeeSplitter.sol#224)
+	- totalAssetsDistributed += assetsDistributed (src/CairnFeeSplitter.sol#225)
+Reentrancy in CairnFeeSplitter.distributeShares() (src/CairnFeeSplitter.sol#149-182):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#151)
+	State variables written after the call(s):
+	- claimableShares[p.recipient] += pAmount (src/CairnFeeSplitter.sol#169)
+	- totalClaimableShares += pAmount (src/CairnFeeSplitter.sol#170)
+Reentrancy in CairnFeeSplitter.distributeShares() (src/CairnFeeSplitter.sol#149-182):
+	External calls:
+	- ICairnVaultFeeAccrual(address(vault)).accruePerformanceFee() (src/CairnFeeSplitter.sol#151)
+	- ! _tryTransfer(shareToken,p.recipient,pAmount) (src/CairnFeeSplitter.sol#168)
+		- (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+	State variables written after the call(s):
+	- founderSharesReceived += founderAmount (src/CairnFeeSplitter.sol#177)
+	- totalSharesDistributed += distributed (src/CairnFeeSplitter.sol#178)
+Reentrancy in CairnVault.forceRemoveAdapter(address) (src/CairnVault.sol#783-790):
+	External calls:
+	- IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#788)
+	State variables written after the call(s):
+	- _removeAdapterUnchecked(adapter,true) (src/CairnVault.sol#789)
+		- _adapters[i] = _adapters[len - 1] (src/CairnVault.sol#996)
+		- _adapters.pop() (src/CairnVault.sol#997)
+Reentrancy in CairnVault.removeAdapter(address) (src/CairnVault.sol#768-780):
+	External calls:
+	- IYieldAdapter(adapter).emergencyWithdraw() (src/CairnVault.sol#774)
+	State variables written after the call(s):
+	- _removeAdapterUnchecked(adapter,false) (src/CairnVault.sol#779)
+		- _adapters[i] = _adapters[len - 1] (src/CairnVault.sol#996)
+		- _adapters.pop() (src/CairnVault.sol#997)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-3
+INFO:Detectors:
+Detector: timestamp
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) uses timestamp for comparisons
+	Dangerous comparisons:
+	- lastRebalanceAt != 0 && block.timestamp < lastRebalanceAt + minRebalanceInterval (src/CairnVault.sol#536)
+ChainlinkPegGuard.checkPeg() (src/ChainlinkPegGuard.sol#78-92) uses timestamp for comparisons
+	Dangerous comparisons:
+	- updatedAt == 0 || updatedAt > block.timestamp (src/ChainlinkPegGuard.sol#83)
+	- block.timestamp - updatedAt > maxStaleness (src/ChainlinkPegGuard.sol#86)
+ChainlinkPegGuard.isPegHealthy() (src/ChainlinkPegGuard.sol#95-124) uses timestamp for comparisons
+	Dangerous comparisons:
+	- healthy = (answer > 0 && _updatedAt != 0 && _updatedAt <= block.timestamp && (block.timestamp - _updatedAt) <= maxStaleness && answer >= minPrice && answer <= maxPrice) (src/ChainlinkPegGuard.sol#113-120)
+ChainlinkPegGuard.getLatestPrice() (src/ChainlinkPegGuard.sol#127-139) uses timestamp for comparisons
+	Dangerous comparisons:
+	- updatedAt == 0 || updatedAt > block.timestamp || block.timestamp - updatedAt > maxStaleness (src/ChainlinkPegGuard.sol#135)
+ChainlinkPegGuard._checkSequencer() (src/ChainlinkPegGuard.sol#141-148) uses timestamp for comparisons
+	Dangerous comparisons:
+	- startedAt == 0 || block.timestamp < startedAt (src/ChainlinkPegGuard.sol#145)
+	- timeSinceUp <= gracePeriod (src/ChainlinkPegGuard.sol#147)
+ChainlinkPegGuard._isSequencerHealthy() (src/ChainlinkPegGuard.sol#150-168) uses timestamp for comparisons
+	Dangerous comparisons:
+	- (answer == 0 && startedAt != 0 && block.timestamp >= startedAt && (block.timestamp - startedAt) > gracePeriod) (src/ChainlinkPegGuard.sol#159-164)
+ERC4626Adapter.estimatedApyBps() (src/adapters/ERC4626Adapter.sol#68-83) uses timestamp for comparisons
+	Dangerous comparisons:
+	- elapsed >= MIN_RATE_WINDOW && lastShareRate > 0 (src/adapters/ERC4626Adapter.sol#70)
+	- bps > MAX_ESTIMATED_APY_BPS (src/adapters/ERC4626Adapter.sol#78)
+ERC4626Adapter.refreshRateCheckpoint() (src/adapters/ERC4626Adapter.sol#86-103) uses timestamp for comparisons
+	Dangerous comparisons:
+	- elapsed < MIN_RATE_WINDOW (src/adapters/ERC4626Adapter.sol#88)
+	- bps > MAX_ESTIMATED_APY_BPS (src/adapters/ERC4626Adapter.sol#97)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: costly-loop
+CairnFeeSplitter.distributeShares() (src/CairnFeeSplitter.sol#149-182) has costly operations inside a loop:
+	- totalClaimableShares += pAmount (src/CairnFeeSplitter.sol#170)
+CairnFeeSplitter.distributeAssets() (src/CairnFeeSplitter.sol#185-229) has costly operations inside a loop:
+	- totalClaimableAssets += pAmount (src/CairnFeeSplitter.sol#217)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#costly-operations-inside-a-loop
+INFO:Detectors:
+Detector: cyclomatic-complexity
+CairnFeeSplitter.configureSplit(address[],uint16[],string[]) (src/CairnFeeSplitter.sol#106-146) has a high cyclomatic complexity (13).
+CairnVault._pullFromAdapters(uint256,bool) (src/CairnVault.sol#419-452) has a high cyclomatic complexity (13).
+CairnVault.rebalance(CairnVault.AllocationDelta[],CairnVault.AllocationDelta[]) (src/CairnVault.sol#525-619) has a high cyclomatic complexity (23).
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#cyclomatic-complexity
+INFO:Detectors:
+Detector: dead-code
+CairnVault._pullFromAdapters(uint256,bool) (src/CairnVault.sol#419-452) is never used and should be removed
+CairnVault._withdraw(address,address,address,uint256,uint256) (src/CairnVault.sol#397-417) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in CairnFeeSplitter._tryTransfer(IERC20,address,uint256) (src/CairnFeeSplitter.sol#273-278):
+	- (ok,ret) = address(token).call(abi.encodeCall(IERC20.transfer,(to,amount))) (src/CairnFeeSplitter.sol#274-276)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Detectors:
+Detector: missing-inheritance
+CairnVault (src/CairnVault.sol#28-1009) should inherit from ICairnVaultFeeAccrual (src/CairnFeeSplitter.sol#10-12)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-inheritance
+INFO:Detectors:
+Detector: naming-convention
+Parameter CairnVault.setRiskParams(uint16,uint16,uint16,uint256)._minLiquidTierBps (src/CairnVault.sol#826) is not in mixedCase
+Parameter CairnVault.setRiskParams(uint16,uint16,uint16,uint256)._maxAdapterLossBps (src/CairnVault.sol#827) is not in mixedCase
+Parameter CairnVault.setRiskParams(uint16,uint16,uint16,uint256)._maxRebalanceSlippageBps (src/CairnVault.sol#828) is not in mixedCase
+Parameter CairnVault.setRiskParams(uint16,uint16,uint16,uint256)._minRebalanceInterval (src/CairnVault.sol#829) is not in mixedCase
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions
+INFO:Slither:. analyzed (34 contracts with 102 detectors), 165 result(s) found

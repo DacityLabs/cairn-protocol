@@ -1,0 +1,14 @@
+{
+  "independent_quant_results.json": {
+    "bytes": 10169,
+    "sha256": "78b228b2c383ec9b2fecdcdffdbee021ff29e8cf10e9542dc4490dde7275d112"
+  },
+  "realized_vs_advertised_apy.json": {
+    "bytes": 6288,
+    "sha256": "1f1e6149ae3a692572de11e7d3171163b6d387981f101785f1695a4980b2d995"
+  },
+  "capacity_and_founder_v2.json": {
+    "bytes": 42447,
+    "sha256": "0e47804d0eef0065eebde950b8b5ef7a048a9f01546543bf6f677a761b67f5eb"
+  }
+}

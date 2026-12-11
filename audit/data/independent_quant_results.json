@@ -1,0 +1,389 @@
+{
+  "full_window_comparison": {
+    "Cairn 4-Venue ($1M, No Compression, Gross)": {
+      "days": 781,
+      "cagr_pct": 4.833,
+      "naive_vol_pct": 0.0896,
+      "naive_sharpe": 11.05,
+      "credit_adj_sharpe_1pct_tail": 0.99,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($1M, No Compression, Net 8%)": {
+      "days": 781,
+      "cagr_pct": 4.438,
+      "naive_vol_pct": 0.0824,
+      "naive_sharpe": 7.43,
+      "credit_adj_sharpe_1pct_tail": 0.61,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($1M, With Compression, Net 8%)": {
+      "days": 781,
+      "cagr_pct": 4.125,
+      "naive_vol_pct": 0.074,
+      "naive_sharpe": 4.22,
+      "credit_adj_sharpe_1pct_tail": 0.31,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($10M, With Compression, Net 8%)": {
+      "days": 781,
+      "cagr_pct": 3.23,
+      "naive_vol_pct": 0.0503,
+      "naive_sharpe": -10.95,
+      "credit_adj_sharpe_1pct_tail": -0.55,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($50M, With Compression, Net 8%)": {
+      "days": 781,
+      "cagr_pct": 1.796,
+      "naive_vol_pct": 0.0391,
+      "naive_sharpe": -49.84,
+      "credit_adj_sharpe_1pct_tail": -1.95,
+      "max_dd_pct": -0.0
+    },
+    "Cairn 4-Venue ($100M, With Compression, Net 8%)": {
+      "days": 781,
+      "cagr_pct": 1.279,
+      "naive_vol_pct": 0.0364,
+      "naive_sharpe": -67.53,
+      "credit_adj_sharpe_1pct_tail": -2.46,
+      "max_dd_pct": -0.001
+    },
+    "Competitor: Direct Morpho Gauntlet Prime (0% fee)": {
+      "days": 780,
+      "cagr_pct": 5.397,
+      "naive_vol_pct": 0.1033,
+      "naive_sharpe": 14.79,
+      "credit_adj_sharpe_1pct_tail": 1.52,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: Direct Base Aave V3 USDC": {
+      "days": 781,
+      "cagr_pct": 4.482,
+      "naive_vol_pct": 0.1144,
+      "naive_sharpe": 5.73,
+      "credit_adj_sharpe_1pct_tail": 0.65,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: Direct Base Fluid Lending fUSDC": {
+      "days": 781,
+      "cagr_pct": 4.191,
+      "naive_vol_pct": 0.1301,
+      "naive_sharpe": 2.89,
+      "credit_adj_sharpe_1pct_tail": 0.37,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: Direct Base Compound V3 USDC": {
+      "days": 779,
+      "cagr_pct": 4.558,
+      "naive_vol_pct": 0.1049,
+      "naive_sharpe": 6.94,
+      "credit_adj_sharpe_1pct_tail": 0.72,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: REAL Morpho Steakhouse Base USDC": {
+      "days": 375,
+      "cagr_pct": 4.436,
+      "naive_vol_pct": 0.0373,
+      "naive_sharpe": 16.38,
+      "credit_adj_sharpe_1pct_tail": 0.61,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: REAL Morpho Spark Base USDC": {
+      "days": 695,
+      "cagr_pct": 4.866,
+      "naive_vol_pct": 0.0597,
+      "naive_sharpe": 17.12,
+      "credit_adj_sharpe_1pct_tail": 1.02,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: REAL Yearn V3 Base USDC": {
+      "days": 543,
+      "cagr_pct": 10.379,
+      "naive_vol_pct": 0.7914,
+      "naive_sharpe": 7.77,
+      "credit_adj_sharpe_1pct_tail": 4.82,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: REAL Morpho Sirloin Base (Base Only)": {
+      "days": 193,
+      "cagr_pct": 3.062,
+      "naive_vol_pct": 0.0322,
+      "naive_sharpe": -22.14,
+      "credit_adj_sharpe_1pct_tail": -0.71,
+      "max_dd_pct": 0.0
+    },
+    "Competitor: REAL Morpho Sirloin Base (Base+Rew)": {
+      "days": 193,
+      "cagr_pct": 5.438,
+      "naive_vol_pct": 0.0347,
+      "naive_sharpe": 45.13,
+      "credit_adj_sharpe_1pct_tail": 1.57,
+      "max_dd_pct": 0.0
+    }
+  },
+  "oos_2026_comparison": {
+    "Cairn 4-Venue ($1M, No Compression, Net 8%)": {
+      "days": 345,
+      "cagr_pct": 3.848,
+      "naive_vol_pct": 0.034,
+      "naive_sharpe": 1.35,
+      "credit_adj_sharpe_1pct_tail": 0.05,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($1M, Compressed, Net 8%)": {
+      "days": 345,
+      "cagr_pct": 3.612,
+      "naive_vol_pct": 0.0343,
+      "naive_sharpe": -5.29,
+      "credit_adj_sharpe_1pct_tail": -0.18,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($10M, Compressed, Net 8%)": {
+      "days": 345,
+      "cagr_pct": 3.166,
+      "naive_vol_pct": 0.0251,
+      "naive_sharpe": -24.47,
+      "credit_adj_sharpe_1pct_tail": -0.61,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($50M, Compressed, Net 8%)": {
+      "days": 345,
+      "cagr_pct": 2.191,
+      "naive_vol_pct": 0.0162,
+      "naive_sharpe": -96.38,
+      "credit_adj_sharpe_1pct_tail": -1.56,
+      "max_dd_pct": 0.0
+    },
+    "Cairn 4-Venue ($100M, Compressed, Net 8%)": {
+      "days": 345,
+      "cagr_pct": 1.809,
+      "naive_vol_pct": 0.0151,
+      "naive_sharpe": -128.53,
+      "credit_adj_sharpe_1pct_tail": -1.94,
+      "max_dd_pct": 0.0
+    },
+    "Direct Morpho Gauntlet Prime (0% fee)": {
+      "days": 345,
+      "cagr_pct": 4.38,
+      "naive_vol_pct": 0.0314,
+      "naive_sharpe": 17.76,
+      "credit_adj_sharpe_1pct_tail": 0.56,
+      "max_dd_pct": 0.0
+    },
+    "Direct Base Aave V3 USDC": {
+      "days": 345,
+      "cagr_pct": 3.586,
+      "naive_vol_pct": 0.0526,
+      "naive_sharpe": -3.93,
+      "credit_adj_sharpe_1pct_tail": -0.21,
+      "max_dd_pct": 0.0
+    },
+    "Direct Base Fluid fUSDC": {
+      "days": 345,
+      "cagr_pct": 4.343,
+      "naive_vol_pct": 0.11,
+      "naive_sharpe": 4.74,
+      "credit_adj_sharpe_1pct_tail": 0.52,
+      "max_dd_pct": 0.0
+    },
+    "REAL Morpho Steakhouse Base": {
+      "days": 345,
+      "cagr_pct": 4.352,
+      "naive_vol_pct": 0.0359,
+      "naive_sharpe": 14.76,
+      "credit_adj_sharpe_1pct_tail": 0.53,
+      "max_dd_pct": 0.0
+    },
+    "REAL Yearn V3 Base USDC": {
+      "days": 344,
+      "cagr_pct": 13.166,
+      "naive_vol_pct": 0.9697,
+      "naive_sharpe": 8.92,
+      "credit_adj_sharpe_1pct_tail": 6.21,
+      "max_dd_pct": 0.0
+    }
+  },
+  "block_bootstrap_significance": {
+    "full_cairn_10m_vs_base_aave": {
+      "overlap_days": 781,
+      "observed_spread_bps": -125.2,
+      "boot_mean_bps": -125.2,
+      "ci_95_bps": [
+        -166.3,
+        -89.4
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "full_cairn_10m_vs_gauntlet_prime": {
+      "overlap_days": 780,
+      "observed_spread_bps": -216.5,
+      "boot_mean_bps": -216.4,
+      "ci_95_bps": [
+        -249.9,
+        -187.1
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "full_cairn_1m_nocomp_vs_base_aave": {
+      "overlap_days": 781,
+      "observed_spread_bps": -4.4,
+      "boot_mean_bps": -4.3,
+      "ci_95_bps": [
+        -22.4,
+        13.6
+      ],
+      "prob_positive_pct": 32.6,
+      "two_sided_p_value": 0.653,
+      "statistically_significant_5pct": false
+    },
+    "full_cairn_1m_nocomp_vs_gauntlet_prime": {
+      "overlap_days": 780,
+      "observed_spread_bps": -95.6,
+      "boot_mean_bps": -95.4,
+      "ci_95_bps": [
+        -112.1,
+        -79.0
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "oos2026_cairn_1m_nocomp_vs_base_aave": {
+      "overlap_days": 345,
+      "observed_spread_bps": 26.2,
+      "boot_mean_bps": 26.4,
+      "ci_95_bps": [
+        3.1,
+        49.2
+      ],
+      "prob_positive_pct": 98.7,
+      "two_sided_p_value": 0.027,
+      "statistically_significant_5pct": true
+    },
+    "oos2026_cairn_10m_comp_vs_base_aave": {
+      "overlap_days": 345,
+      "observed_spread_bps": -42.0,
+      "boot_mean_bps": -41.7,
+      "ci_95_bps": [
+        -65.2,
+        -19.9
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "oos2026_cairn_10m_comp_vs_gauntlet_prime": {
+      "overlap_days": 345,
+      "observed_spread_bps": -121.4,
+      "boot_mean_bps": -121.5,
+      "ci_95_bps": [
+        -131.5,
+        -112.8
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "oos2026_cairn_10m_comp_vs_real_steakhouse": {
+      "overlap_days": 345,
+      "observed_spread_bps": -118.7,
+      "boot_mean_bps": -118.7,
+      "ci_95_bps": [
+        -129.2,
+        -109.6
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    },
+    "oos2026_cairn_10m_comp_vs_real_yearn": {
+      "overlap_days": 344,
+      "observed_spread_bps": -999.9,
+      "boot_mean_bps": -998.8,
+      "ci_95_bps": [
+        -1864.0,
+        -350.2
+      ],
+      "prob_positive_pct": 0.0,
+      "two_sided_p_value": 0.0,
+      "statistically_significant_5pct": true
+    }
+  },
+  "fee_sensitivity_10m_compressed": {
+    "0pct": {
+      "full_cagr": 3.515,
+      "oos2026_cagr": 3.445
+    },
+    "5pct": {
+      "full_cagr": 3.337,
+      "oos2026_cagr": 3.27
+    },
+    "8pct": {
+      "full_cagr": 3.23,
+      "oos2026_cagr": 3.166
+    },
+    "10pct": {
+      "full_cagr": 3.158,
+      "oos2026_cagr": 3.096
+    }
+  },
+  "bad_debt_sensitivity": {
+    "10pct_loss_on_35pct_venue": {
+      "vault_hit_pct": 3.5,
+      "post_event_2y_cagr_pct": 1.53
+    },
+    "25pct_loss_on_35pct_venue": {
+      "vault_hit_pct": 8.75,
+      "post_event_2y_cagr_pct": -1.09
+    },
+    "50pct_loss_on_35pct_venue": {
+      "vault_hit_pct": 17.5,
+      "post_event_2y_cagr_pct": -5.65
+    },
+    "100pct_loss_on_35pct_venue": {
+      "vault_hit_pct": 35.0,
+      "post_event_2y_cagr_pct": -15.59
+    }
+  },
+  "avg_weights_pct": {
+    "1m_no_compression": {
+      "aave_v3": 23.31,
+      "compound": 23.09,
+      "fluid": 13.02,
+      "morpho_gt": 37.13,
+      "idle": 3.44
+    },
+    "10m_compressed": {
+      "aave_v3": 32.0,
+      "compound": 6.01,
+      "fluid": 26.54,
+      "morpho_gt": 28.4,
+      "idle": 7.06
+    },
+    "50m_compressed": {
+      "aave_v3": 24.41,
+      "compound": 0.43,
+      "fluid": 12.33,
+      "morpho_gt": 23.06,
+      "idle": 39.78
+    },
+    "100m_compressed": {
+      "aave_v3": 17.43,
+      "compound": 0.0,
+      "fluid": 5.8,
+      "morpho_gt": 21.06,
+      "idle": 55.71
+    }
+  },
+  "rebalance_counts": {
+    "1m_nc": 16,
+    "1m": 20,
+    "10m": 13,
+    "50m": 32,
+    "100m": 20
+  }
+}

@@ -28,6 +28,9 @@ export const CAIRN_VAULT_ABI = [
   "function maxRebalanceSlippageBps() view returns (uint16)",
   "function minRebalanceInterval() view returns (uint256)",
   "function depositsPaused() view returns (bool)",
+  "function quarantinedCount() view returns (uint256)",
+  "function MAX_DAILY_SLIPPAGE_BPS() view returns (uint16)",
+  "function dailySlippageUsedBps() view returns (uint256)",
   "function feeRecipient() view returns (address)",
   "function pegGuard() view returns (address)",
   "function totalFeeSharesMinted() view returns (uint256)",
@@ -44,6 +47,7 @@ export const CAIRN_VAULT_ABI = [
   "function withdraw(uint256 assets, address receiver, address owner) returns (uint256 shares)",
   "function redeem(uint256 shares, address receiver, address owner) returns (uint256 assets)",
   "function accruePerformanceFee() returns (uint256 feeShares)",
+  "event SharePriceSnapshot(uint256 indexed timestamp, uint256 sharePrice, uint256 totalAssets, uint256 totalSupply)",
 ];
 
 export const CAIRN_FEE_SPLITTER_ABI = [
@@ -82,10 +86,13 @@ export const COMPOUND_COMET_ABI = [
   "function getUtilization() view returns (uint256)",
   "function getSupplyRate(uint256 utilization) view returns (uint64)",
   "function totalSupply() view returns (uint256)",
+  "function totalBorrow() view returns (uint256)",
   "function isWithdrawPaused() view returns (bool)",
 ];
 
 export const ERC4626_MIN_ABI = [
   "function totalAssets() view returns (uint256)",
+  "function decimals() view returns (uint8)",
+  "function convertToAssets(uint256 shares) view returns (uint256)",
   "function symbol() view returns (string)",
 ];

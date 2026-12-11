@@ -96,8 +96,12 @@ contract DeployBaseMainnet is Script {
         vault.addAdapter(address(fluidAdapter), 3_000, false);  // 30% cap, Fluid Lending High-Efficiency Core
         vault.addAdapter(address(compAdapter), 2_500, true);    // 25% cap, Tier-1 Independent Codebase Backup
 
-        // 7. Atomic Dead-Share Seed Deposit ($100 USDC burned to 0x...dEaD) anchoring HWM = 1.000000e18 permanently
-        if (IERC20(BASE_USDC).balanceOf(deployer) >= DEAD_SEED_AMOUNT) {
+        // 7. Atomic Dead-Share Seed Deposit ($100 USDC burned to 0x...dEaD) anchoring HWM = 1.000000e18 permanently (ADV-05)
+        if (!vm.envOr("ALLOW_UNSEEDED_DRY_RUN", false)) {
+            require(
+                IERC20(BASE_USDC).balanceOf(deployer) >= DEAD_SEED_AMOUNT,
+                "INSUFFICIENT_DEAD_SEED_USDC"
+            );
             IERC20(BASE_USDC).approve(address(vault), DEAD_SEED_AMOUNT);
             vault.deposit(DEAD_SEED_AMOUNT, DEAD_ADDRESS);
         }

@@ -1,0 +1,1330 @@
+{
+  "live_base_venues": {
+    "aave_v3": {
+      "name": "Aave V3 Base USDC",
+      "cap_pct": 35.0,
+      "target_pct": 25.0,
+      "tier1": true,
+      "total_supply_usd": 161398872.911363,
+      "total_borrow_usd": 131111116.993971,
+      "avail_liq_usd": 30287755.917392,
+      "util_pct": 81.23422092666941,
+      "live_apy_pct": 3.2806872224169226,
+      "kink": 0.9,
+      "rf": 0.1
+    },
+    "compound_v3": {
+      "name": "Compound V3 Base cUSDCv3",
+      "cap_pct": 25.0,
+      "target_pct": 12.0,
+      "tier1": true,
+      "total_supply_usd": 5245011.821952,
+      "total_borrow_usd": 3593881.938942,
+      "avail_liq_usd": 2484835.398869,
+      "util_pct": 68.51999692165592,
+      "live_apy_pct": 2.4667195622112,
+      "kink": 0.9,
+      "rf": 0.1
+    },
+    "fluid_fusdc": {
+      "name": "Fluid Lending Base fUSDC",
+      "cap_pct": 30.0,
+      "target_pct": 25.0,
+      "tier1": false,
+      "total_supply_usd": 6209932.753281,
+      "total_borrow_usd": 5278442.84028885,
+      "avail_liq_usd": 931489.9129921502,
+      "util_pct": 85.0,
+      "live_apy_pct": 5.15,
+      "kink": 0.88,
+      "rf": 0.1
+    },
+    "morpho_gtusdcp": {
+      "name": "Morpho Gauntlet Prime (gtUSDCp)",
+      "cap_pct": 40.0,
+      "target_pct": 35.0,
+      "tier1": false,
+      "vault_tvl_usd": 298392906.36164933,
+      "total_supply_usd": 1329927602.4272797,
+      "total_borrow_usd": 1065320183.0594993,
+      "avail_liq_usd": 264614170.53487688,
+      "util_pct": 80.10362226599105,
+      "live_apy_pct": 3.6633025111999595,
+      "avg_apy_pct": 4.339704052979787,
+      "kink": 0.9,
+      "rf": 0.0
+    }
+  },
+  "morpho_gtusdcp_markets": [
+    {
+      "collateral": "wstETH",
+      "gt_alloc_usd": 462930.39,
+      "mkt_supply_usd": 1921441.14,
+      "mkt_borrow_usd": 1539887.98,
+      "mkt_liq_usd": 381553.16,
+      "utilization_pct": 80.14,
+      "supply_apy_pct": 3.67
+    },
+    {
+      "collateral": "cbETH",
+      "gt_alloc_usd": 4524664.97,
+      "mkt_supply_usd": 17942495.44,
+      "mkt_borrow_usd": 14339338.38,
+      "mkt_liq_usd": 3603157.07,
+      "utilization_pct": 79.92,
+      "supply_apy_pct": 3.66
+    },
+    {
+      "collateral": "WETH",
+      "gt_alloc_usd": 27433868.51,
+      "mkt_supply_usd": 84511315.31,
+      "mkt_borrow_usd": 68182712.19,
+      "mkt_liq_usd": 16328603.12,
+      "utilization_pct": 80.68,
+      "supply_apy_pct": 3.67
+    },
+    {
+      "collateral": "cbBTC",
+      "gt_alloc_usd": 265964595.72,
+      "mkt_supply_usd": 1225552350.53,
+      "mkt_borrow_usd": 981258244.51,
+      "mkt_liq_usd": 244294106.02,
+      "utilization_pct": 80.07,
+      "supply_apy_pct": 3.66
+    }
+  ],
+  "morpho_gtusdcp_collateral_concentration": {
+    "wstETH": 462930.39,
+    "cbETH": 4524664.97,
+    "WETH": 27433868.51,
+    "cbBTC": 265964595.72
+  },
+  "capacity_tiers": [
+    {
+      "tvl_usd": 250000,
+      "gross_apy_pct": 3.86,
+      "net_apy_8pct_fee": 3.55,
+      "spread_vs_aave_bps": 27.2,
+      "spread_vs_gtusdcp_spot_bps": -11.1,
+      "idle_pct": 3.0,
+      "tier1_floor_pct": 30.0,
+      "stress_max_atomic_exit_pct": 100.0,
+      "two_venue_freeze_exit_pct": 12.4,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 49.8
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 24.9
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 16.6
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 12.4
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 67500.0,
+          "weight_pct": 27.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 81.2,
+          "post_apy_pct": 3.28,
+          "stress_withdrawable_usd": 67500.0
+        },
+        "compound_v3": {
+          "deployed_usd": 0.0,
+          "weight_pct": 0.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 68.5,
+          "post_apy_pct": 2.47,
+          "stress_withdrawable_usd": 0.0
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 75000.0,
+          "weight_pct": 30.0,
+          "share_of_venue_pct": 1.2,
+          "post_util_pct": 84.0,
+          "post_apy_pct": 5.04,
+          "stress_withdrawable_usd": 75000.0
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 100000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 80.1,
+          "post_apy_pct": 3.66,
+          "stress_withdrawable_usd": 100000.0
+        }
+      }
+    },
+    {
+      "tvl_usd": 1000000,
+      "gross_apy_pct": 3.76,
+      "net_apy_8pct_fee": 3.46,
+      "spread_vs_aave_bps": 18.2,
+      "spread_vs_gtusdcp_spot_bps": -20.0,
+      "idle_pct": 3.0,
+      "tier1_floor_pct": 30.0,
+      "stress_max_atomic_exit_pct": 100.0,
+      "two_venue_freeze_exit_pct": 12.4,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 49.8
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 24.9
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 16.6
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 12.4
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 270000.0,
+          "weight_pct": 27.0,
+          "share_of_venue_pct": 0.2,
+          "post_util_pct": 81.1,
+          "post_apy_pct": 3.27,
+          "stress_withdrawable_usd": 270000.0
+        },
+        "compound_v3": {
+          "deployed_usd": 0.0,
+          "weight_pct": 0.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 68.5,
+          "post_apy_pct": 2.47,
+          "stress_withdrawable_usd": 0.0
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 300000.0,
+          "weight_pct": 30.0,
+          "share_of_venue_pct": 4.6,
+          "post_util_pct": 81.1,
+          "post_apy_pct": 4.72,
+          "stress_withdrawable_usd": 300000.0
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 400000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 80.1,
+          "post_apy_pct": 3.66,
+          "stress_withdrawable_usd": 400000.0
+        }
+      }
+    },
+    {
+      "tvl_usd": 10000000,
+      "gross_apy_pct": 3.21,
+      "net_apy_8pct_fee": 2.96,
+      "spread_vs_aave_bps": -32.5,
+      "spread_vs_gtusdcp_spot_bps": -70.8,
+      "idle_pct": 3.0,
+      "tier1_floor_pct": 38.0,
+      "stress_max_atomic_exit_pct": 90.6,
+      "two_venue_freeze_exit_pct": 15.2,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 61.0
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 30.5
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 20.3
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 90.6,
+          "two_venue_freeze_filled_pct": 15.2
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 3500000.0,
+          "weight_pct": 35.0,
+          "share_of_venue_pct": 2.1,
+          "post_util_pct": 79.5,
+          "post_apy_pct": 3.15,
+          "stress_withdrawable_usd": 3500000.0
+        },
+        "compound_v3": {
+          "deployed_usd": 0.0,
+          "weight_pct": 0.0,
+          "share_of_venue_pct": 0.0,
+          "post_util_pct": 68.5,
+          "post_apy_pct": 2.47,
+          "stress_withdrawable_usd": 0.0
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 2200000.0,
+          "weight_pct": 22.0,
+          "share_of_venue_pct": 26.2,
+          "post_util_pct": 62.8,
+          "post_apy_pct": 2.96,
+          "stress_withdrawable_usd": 1379446.97
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 4000000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 0.3,
+          "post_util_pct": 79.9,
+          "post_apy_pct": 3.64,
+          "stress_withdrawable_usd": 4000000.0
+        }
+      }
+    },
+    {
+      "tvl_usd": 50000000,
+      "gross_apy_pct": 2.63,
+      "net_apy_8pct_fee": 2.42,
+      "spread_vs_aave_bps": -86.3,
+      "spread_vs_gtusdcp_spot_bps": -124.6,
+      "idle_pct": 3.0,
+      "tier1_floor_pct": 43.0,
+      "stress_max_atomic_exit_pct": 84.7,
+      "two_venue_freeze_exit_pct": 17.0,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 68.0
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 34.0
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 22.7
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 84.7,
+          "two_venue_freeze_filled_pct": 17.0
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 17500000.0,
+          "weight_pct": 35.0,
+          "share_of_venue_pct": 9.8,
+          "post_util_pct": 73.3,
+          "post_apy_pct": 2.72,
+          "stress_withdrawable_usd": 17500000.0
+        },
+        "compound_v3": {
+          "deployed_usd": 2500000.0,
+          "weight_pct": 5.0,
+          "share_of_venue_pct": 32.3,
+          "post_util_pct": 46.4,
+          "post_apy_pct": 1.23,
+          "stress_withdrawable_usd": 1995450.62
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 8500000.0,
+          "weight_pct": 17.0,
+          "share_of_venue_pct": 57.8,
+          "post_util_pct": 35.9,
+          "post_apy_pct": 1.11,
+          "stress_withdrawable_usd": 4529446.97
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 20000000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 1.5,
+          "post_util_pct": 78.9,
+          "post_apy_pct": 3.56,
+          "stress_withdrawable_usd": 20000000.0
+        }
+      }
+    },
+    {
+      "tvl_usd": 100000000,
+      "gross_apy_pct": 2.32,
+      "net_apy_8pct_fee": 2.14,
+      "spread_vs_aave_bps": -114.5,
+      "spread_vs_gtusdcp_spot_bps": -152.8,
+      "idle_pct": 3.0,
+      "tier1_floor_pct": 45.0,
+      "stress_max_atomic_exit_pct": 77.5,
+      "two_venue_freeze_exit_pct": 17.7,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 70.8
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 35.4
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 23.6
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 77.5,
+          "two_venue_freeze_filled_pct": 17.7
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 35000000.0,
+          "weight_pct": 35.0,
+          "share_of_venue_pct": 17.8,
+          "post_util_pct": 66.8,
+          "post_apy_pct": 2.29,
+          "stress_withdrawable_usd": 26586326.78
+        },
+        "compound_v3": {
+          "deployed_usd": 7000000.0,
+          "weight_pct": 7.0,
+          "share_of_venue_pct": 57.2,
+          "post_util_pct": 29.3,
+          "post_apy_pct": 0.57,
+          "stress_withdrawable_usd": 4245450.62
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 15000000.0,
+          "weight_pct": 15.0,
+          "share_of_venue_pct": 70.7,
+          "post_util_pct": 24.9,
+          "post_apy_pct": 0.61,
+          "stress_withdrawable_usd": 7779446.97
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 40000000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 2.9,
+          "post_util_pct": 77.8,
+          "post_apy_pct": 3.47,
+          "stress_withdrawable_usd": 40000000.0
+        }
+      }
+    },
+    {
+      "tvl_usd": 500000000,
+      "gross_apy_pct": 1.47,
+      "net_apy_8pct_fee": 1.35,
+      "spread_vs_aave_bps": -192.9,
+      "spread_vs_gtusdcp_spot_bps": -231.1,
+      "idle_pct": 16.0,
+      "tier1_floor_pct": 54.0,
+      "stress_max_atomic_exit_pct": 67.8,
+      "two_venue_freeze_exit_pct": 29.3,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 58.6
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 90.4,
+          "two_venue_freeze_filled_pct": 39.1
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 67.8,
+          "two_venue_freeze_filled_pct": 29.3
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 175000000.0,
+          "weight_pct": 35.0,
+          "share_of_venue_pct": 52.0,
+          "post_util_pct": 39.0,
+          "post_apy_pct": 0.89,
+          "stress_withdrawable_usd": 96586326.78
+        },
+        "compound_v3": {
+          "deployed_usd": 15000000.0,
+          "weight_pct": 3.0,
+          "share_of_venue_pct": 74.1,
+          "post_util_pct": 17.8,
+          "post_apy_pct": 0.25,
+          "stress_withdrawable_usd": 8245450.62
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 30000000.0,
+          "weight_pct": 6.0,
+          "share_of_venue_pct": 82.9,
+          "post_util_pct": 14.6,
+          "post_apy_pct": 0.26,
+          "stress_withdrawable_usd": 15279446.97
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 200000000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 13.1,
+          "post_util_pct": 69.6,
+          "post_apy_pct": 2.84,
+          "stress_withdrawable_usd": 179384251.16
+        }
+      }
+    },
+    {
+      "tvl_usd": 1000000000,
+      "gross_apy_pct": 1.08,
+      "net_apy_8pct_fee": 0.99,
+      "spread_vs_aave_bps": -229.1,
+      "spread_vs_gtusdcp_spot_bps": -267.3,
+      "idle_pct": 21.0,
+      "tier1_floor_pct": 57.0,
+      "stress_max_atomic_exit_pct": 55.4,
+      "two_venue_freeze_exit_pct": 33.6,
+      "withdraw_simulations": {
+        "10pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "25pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 100.0
+        },
+        "50pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 100.0,
+          "two_venue_freeze_filled_pct": 67.2
+        },
+        "75pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 73.9,
+          "two_venue_freeze_filled_pct": 44.8
+        },
+        "100pct": {
+          "normal_atomic_filled_pct": 100.0,
+          "correlated_stress_filled_pct": 55.4,
+          "two_venue_freeze_filled_pct": 33.6
+        }
+      },
+      "venues": {
+        "aave_v3": {
+          "deployed_usd": 350000000.0,
+          "weight_pct": 35.0,
+          "share_of_venue_pct": 68.4,
+          "post_util_pct": 25.6,
+          "post_apy_pct": 0.44,
+          "stress_withdrawable_usd": 184086326.78
+        },
+        "compound_v3": {
+          "deployed_usd": 10000000.0,
+          "weight_pct": 1.0,
+          "share_of_venue_pct": 65.6,
+          "post_util_pct": 23.6,
+          "post_apy_pct": 0.4,
+          "stress_withdrawable_usd": 5745450.62
+        },
+        "fluid_fusdc": {
+          "deployed_usd": 30000000.0,
+          "weight_pct": 3.0,
+          "share_of_venue_pct": 82.9,
+          "post_util_pct": 14.6,
+          "post_apy_pct": 0.26,
+          "stress_withdrawable_usd": 15279446.97
+        },
+        "morpho_gtusdcp": {
+          "deployed_usd": 400000000.0,
+          "weight_pct": 40.0,
+          "share_of_venue_pct": 23.1,
+          "post_util_pct": 61.6,
+          "post_apy_pct": 2.27,
+          "stress_withdrawable_usd": 279384251.16
+        }
+      }
+    }
+  ],
+  "founder_economics_v2": {
+    "Conservative (3.6% Base Gross, Compressed at Scale)": [
+      {
+        "tvl_usd": 250000,
+        "effective_gross_apy_pct": 3.6,
+        "net_user_apy_pct": 3.31,
+        "protocol_gross_fee_usd": 720,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 720,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -159280,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -159280,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000,
+        "effective_gross_apy_pct": 3.6,
+        "net_user_apy_pct": 3.31,
+        "protocol_gross_fee_usd": 2880,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 2880,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -157120,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -157120,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 10000000,
+        "effective_gross_apy_pct": 3.6,
+        "net_user_apy_pct": 3.31,
+        "protocol_gross_fee_usd": 28800,
+        "partner_rev_share_usd": 4320,
+        "company_revenue_usd": 24480,
+        "realistic_opex_usd": 190000,
+        "company_ebt_usd": -165520,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -165520,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 50000000,
+        "effective_gross_apy_pct": 2.89,
+        "net_user_apy_pct": 2.66,
+        "protocol_gross_fee_usd": 115696,
+        "partner_rev_share_usd": 28924,
+        "company_revenue_usd": 86772,
+        "realistic_opex_usd": 320000,
+        "company_ebt_usd": -233228,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -233228,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 100000000,
+        "effective_gross_apy_pct": 2.67,
+        "net_user_apy_pct": 2.45,
+        "protocol_gross_fee_usd": 213333,
+        "partner_rev_share_usd": 53333,
+        "company_revenue_usd": 160000,
+        "realistic_opex_usd": 480000,
+        "company_ebt_usd": -320000,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -320000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 500000000,
+        "effective_gross_apy_pct": 2.26,
+        "net_user_apy_pct": 2.08,
+        "protocol_gross_fee_usd": 903025,
+        "partner_rev_share_usd": 270908,
+        "company_revenue_usd": 632118,
+        "realistic_opex_usd": 980000,
+        "company_ebt_usd": -347882,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -347882,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000000,
+        "effective_gross_apy_pct": 2.12,
+        "net_user_apy_pct": 1.95,
+        "protocol_gross_fee_usd": 1694118,
+        "partner_rev_share_usd": 508235,
+        "company_revenue_usd": 1185882,
+        "realistic_opex_usd": 1520000,
+        "company_ebt_usd": -334118,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -334118,
+        "founder_distributable_usd": 0
+      }
+    ],
+    "Base (4.4% Blended Gross, Compressed at Scale)": [
+      {
+        "tvl_usd": 250000,
+        "effective_gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 880,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 880,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -159120,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -159120,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000,
+        "effective_gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 3520,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 3520,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -156480,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -156480,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 10000000,
+        "effective_gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 35200,
+        "partner_rev_share_usd": 5280,
+        "company_revenue_usd": 29920,
+        "realistic_opex_usd": 190000,
+        "company_ebt_usd": -160080,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -160080,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 50000000,
+        "effective_gross_apy_pct": 3.54,
+        "net_user_apy_pct": 3.25,
+        "protocol_gross_fee_usd": 141406,
+        "partner_rev_share_usd": 35352,
+        "company_revenue_usd": 106055,
+        "realistic_opex_usd": 320000,
+        "company_ebt_usd": -213945,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -213945,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 100000000,
+        "effective_gross_apy_pct": 3.26,
+        "net_user_apy_pct": 3.0,
+        "protocol_gross_fee_usd": 260741,
+        "partner_rev_share_usd": 65185,
+        "company_revenue_usd": 195556,
+        "realistic_opex_usd": 480000,
+        "company_ebt_usd": -284444,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -284444,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 500000000,
+        "effective_gross_apy_pct": 2.76,
+        "net_user_apy_pct": 2.54,
+        "protocol_gross_fee_usd": 1103698,
+        "partner_rev_share_usd": 331109,
+        "company_revenue_usd": 772588,
+        "realistic_opex_usd": 980000,
+        "company_ebt_usd": -207412,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -207412,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000000,
+        "effective_gross_apy_pct": 2.59,
+        "net_user_apy_pct": 2.38,
+        "protocol_gross_fee_usd": 2070588,
+        "partner_rev_share_usd": 621176,
+        "company_revenue_usd": 1449412,
+        "realistic_opex_usd": 1520000,
+        "company_ebt_usd": -70588,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -70588,
+        "founder_distributable_usd": 0
+      }
+    ],
+    "Optimistic (6.5% Multi-Chain Bull Gross)": [
+      {
+        "tvl_usd": 250000,
+        "effective_gross_apy_pct": 6.5,
+        "net_user_apy_pct": 5.98,
+        "protocol_gross_fee_usd": 1300,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 1300,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -158700,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -158700,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000,
+        "effective_gross_apy_pct": 6.5,
+        "net_user_apy_pct": 5.98,
+        "protocol_gross_fee_usd": 5200,
+        "partner_rev_share_usd": 0,
+        "company_revenue_usd": 5200,
+        "realistic_opex_usd": 160000,
+        "company_ebt_usd": -154800,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -154800,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 10000000,
+        "effective_gross_apy_pct": 6.5,
+        "net_user_apy_pct": 5.98,
+        "protocol_gross_fee_usd": 52000,
+        "partner_rev_share_usd": 7800,
+        "company_revenue_usd": 44200,
+        "realistic_opex_usd": 190000,
+        "company_ebt_usd": -145800,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -145800,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 50000000,
+        "effective_gross_apy_pct": 6.5,
+        "net_user_apy_pct": 5.98,
+        "protocol_gross_fee_usd": 260000,
+        "partner_rev_share_usd": 65000,
+        "company_revenue_usd": 195000,
+        "realistic_opex_usd": 320000,
+        "company_ebt_usd": -125000,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -125000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 100000000,
+        "effective_gross_apy_pct": 6.5,
+        "net_user_apy_pct": 5.98,
+        "protocol_gross_fee_usd": 520000,
+        "partner_rev_share_usd": 130000,
+        "company_revenue_usd": 390000,
+        "realistic_opex_usd": 480000,
+        "company_ebt_usd": -90000,
+        "au_corp_tax_25pct_usd": 0,
+        "company_net_profit_usd": -90000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 500000000,
+        "effective_gross_apy_pct": 5.88,
+        "net_user_apy_pct": 5.41,
+        "protocol_gross_fee_usd": 2353270,
+        "partner_rev_share_usd": 705981,
+        "company_revenue_usd": 1647289,
+        "realistic_opex_usd": 980000,
+        "company_ebt_usd": 667289,
+        "au_corp_tax_25pct_usd": 166822,
+        "company_net_profit_usd": 500467,
+        "founder_distributable_usd": 350327
+      },
+      {
+        "tvl_usd": 1000000000,
+        "effective_gross_apy_pct": 5.65,
+        "net_user_apy_pct": 5.2,
+        "protocol_gross_fee_usd": 4521739,
+        "partner_rev_share_usd": 1356522,
+        "company_revenue_usd": 3165217,
+        "realistic_opex_usd": 1520000,
+        "company_ebt_usd": 1645217,
+        "au_corp_tax_25pct_usd": 411304,
+        "company_net_profit_usd": 1233913,
+        "founder_distributable_usd": 863739
+      }
+    ]
+  },
+  "breakeven_tvl_matrix": [
+    {
+      "rate_regime": "Bear Rates (2.5% Gross)",
+      "gross_apy_pct": 2.5,
+      "cost_profile": "Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share)",
+      "annual_opex_usd": 160000,
+      "partner_rev_share_pct": 0.0,
+      "breakeven_tvl_usd": 80000000,
+      "breakeven_tvl_m": 80.0,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bear Rates (2.5% Gross)",
+      "gross_apy_pct": 2.5,
+      "cost_profile": "Early Growth Compliant ($190k/yr, 15% partner rev-share)",
+      "annual_opex_usd": 190000,
+      "partner_rev_share_pct": 15.0,
+      "breakeven_tvl_usd": 111764706,
+      "breakeven_tvl_m": 111.76,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bear Rates (2.5% Gross)",
+      "gross_apy_pct": 2.5,
+      "cost_profile": "Mid-Scale Institutional ($320k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 320000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 213333333,
+      "breakeven_tvl_m": 213.33,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bear Rates (2.5% Gross)",
+      "gross_apy_pct": 2.5,
+      "cost_profile": "Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 480000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 320000000,
+      "breakeven_tvl_m": 320.0,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "2026 Current Base (3.6% Gross)",
+      "gross_apy_pct": 3.6,
+      "cost_profile": "Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share)",
+      "annual_opex_usd": 160000,
+      "partner_rev_share_pct": 0.0,
+      "breakeven_tvl_usd": 55555556,
+      "breakeven_tvl_m": 55.56,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "2026 Current Base (3.6% Gross)",
+      "gross_apy_pct": 3.6,
+      "cost_profile": "Early Growth Compliant ($190k/yr, 15% partner rev-share)",
+      "annual_opex_usd": 190000,
+      "partner_rev_share_pct": 15.0,
+      "breakeven_tvl_usd": 77614379,
+      "breakeven_tvl_m": 77.61,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "2026 Current Base (3.6% Gross)",
+      "gross_apy_pct": 3.6,
+      "cost_profile": "Mid-Scale Institutional ($320k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 320000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 148148148,
+      "breakeven_tvl_m": 148.15,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "2026 Current Base (3.6% Gross)",
+      "gross_apy_pct": 3.6,
+      "cost_profile": "Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 480000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 222222222,
+      "breakeven_tvl_m": 222.22,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Historical Blended (4.4% Gross)",
+      "gross_apy_pct": 4.4,
+      "cost_profile": "Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share)",
+      "annual_opex_usd": 160000,
+      "partner_rev_share_pct": 0.0,
+      "breakeven_tvl_usd": 45454545,
+      "breakeven_tvl_m": 45.45,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Historical Blended (4.4% Gross)",
+      "gross_apy_pct": 4.4,
+      "cost_profile": "Early Growth Compliant ($190k/yr, 15% partner rev-share)",
+      "annual_opex_usd": 190000,
+      "partner_rev_share_pct": 15.0,
+      "breakeven_tvl_usd": 63502674,
+      "breakeven_tvl_m": 63.5,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Historical Blended (4.4% Gross)",
+      "gross_apy_pct": 4.4,
+      "cost_profile": "Mid-Scale Institutional ($320k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 320000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 121212121,
+      "breakeven_tvl_m": 121.21,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Historical Blended (4.4% Gross)",
+      "gross_apy_pct": 4.4,
+      "cost_profile": "Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 480000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 181818182,
+      "breakeven_tvl_m": 181.82,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bull Rates (6.5% Gross)",
+      "gross_apy_pct": 6.5,
+      "cost_profile": "Lean Minimal Compliant (Off-chain/Solo, $160k/yr, 0% rev-share)",
+      "annual_opex_usd": 160000,
+      "partner_rev_share_pct": 0.0,
+      "breakeven_tvl_usd": 30769231,
+      "breakeven_tvl_m": 30.77,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bull Rates (6.5% Gross)",
+      "gross_apy_pct": 6.5,
+      "cost_profile": "Early Growth Compliant ($190k/yr, 15% partner rev-share)",
+      "annual_opex_usd": 190000,
+      "partner_rev_share_pct": 15.0,
+      "breakeven_tvl_usd": 42986425,
+      "breakeven_tvl_m": 42.99,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bull Rates (6.5% Gross)",
+      "gross_apy_pct": 6.5,
+      "cost_profile": "Mid-Scale Institutional ($320k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 320000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 82051282,
+      "breakeven_tvl_m": 82.05,
+      "exceeds_base_v1_capacity_30m": true
+    },
+    {
+      "rate_regime": "Bull Rates (6.5% Gross)",
+      "gross_apy_pct": 6.5,
+      "cost_profile": "Full AU AFSL + Tier-1 Scale ($480k/yr, 25% partner rev-share)",
+      "annual_opex_usd": 480000,
+      "partner_rev_share_pct": 25.0,
+      "breakeven_tvl_usd": 123076923,
+      "breakeven_tvl_m": 123.08,
+      "exceeds_base_v1_capacity_30m": true
+    }
+  ],
+  "multichain_pivot_economics": {
+    "5pct_fee": [
+      {
+        "tvl_usd": 10000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.18,
+        "protocol_gross_fee_usd": 22000,
+        "company_revenue_usd": 18700,
+        "opex_usd": 190000,
+        "company_ebt_usd": -171300,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -171300,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 50000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.18,
+        "protocol_gross_fee_usd": 110000,
+        "company_revenue_usd": 82500,
+        "opex_usd": 320000,
+        "company_ebt_usd": -237500,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -237500,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 100000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.18,
+        "protocol_gross_fee_usd": 220000,
+        "company_revenue_usd": 165000,
+        "opex_usd": 480000,
+        "company_ebt_usd": -315000,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -315000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 250000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.18,
+        "protocol_gross_fee_usd": 550000,
+        "company_revenue_usd": 412500,
+        "opex_usd": 720000,
+        "company_ebt_usd": -307500,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -307500,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 500000000,
+        "gross_apy_pct": 4.25,
+        "net_user_apy_pct": 4.03,
+        "protocol_gross_fee_usd": 1061649,
+        "company_revenue_usd": 743155,
+        "opex_usd": 980000,
+        "company_ebt_usd": -236845,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -236845,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 1000000000,
+        "gross_apy_pct": 4.1,
+        "net_user_apy_pct": 3.9,
+        "protocol_gross_fee_usd": 2051766,
+        "company_revenue_usd": 1436236,
+        "opex_usd": 1520000,
+        "company_ebt_usd": -83764,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -83764,
+        "founder_distributable_usd": 0
+      }
+    ],
+    "8pct_fee": [
+      {
+        "tvl_usd": 10000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 35200,
+        "company_revenue_usd": 29920,
+        "opex_usd": 190000,
+        "company_ebt_usd": -160080,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -160080,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 50000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 176000,
+        "company_revenue_usd": 132000,
+        "opex_usd": 320000,
+        "company_ebt_usd": -188000,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -188000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 100000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 352000,
+        "company_revenue_usd": 264000,
+        "opex_usd": 480000,
+        "company_ebt_usd": -216000,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -216000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 250000000,
+        "gross_apy_pct": 4.4,
+        "net_user_apy_pct": 4.05,
+        "protocol_gross_fee_usd": 880000,
+        "company_revenue_usd": 660000,
+        "opex_usd": 720000,
+        "company_ebt_usd": -60000,
+        "au_corp_tax_usd": 0,
+        "company_net_profit_usd": -60000,
+        "founder_distributable_usd": 0
+      },
+      {
+        "tvl_usd": 500000000,
+        "gross_apy_pct": 4.25,
+        "net_user_apy_pct": 3.91,
+        "protocol_gross_fee_usd": 1698639,
+        "company_revenue_usd": 1189047,
+        "opex_usd": 980000,
+        "company_ebt_usd": 209047,
+        "au_corp_tax_usd": 52262,
+        "company_net_profit_usd": 156785,
+        "founder_distributable_usd": 109750
+      },
+      {
+        "tvl_usd": 1000000000,
+        "gross_apy_pct": 4.1,
+        "net_user_apy_pct": 3.78,
+        "protocol_gross_fee_usd": 3282825,
+        "company_revenue_usd": 2297978,
+        "opex_usd": 1520000,
+        "company_ebt_usd": 777978,
+        "au_corp_tax_usd": 194494,
+        "company_net_profit_usd": 583483,
+        "founder_distributable_usd": 408438
+      }
+    ]
+  },
+  "initial_capital_and_runway": {
+    "tier1_external_security_audit_usd": 90000,
+    "secondary_audit_or_contest_usd": 45000,
+    "australian_afsl_legal_opinion_and_structuring_usd": 65000,
+    "initial_bug_bounty_escrow_usd": 50000,
+    "vault_dead_seed_and_liquidity_test_usd": 1000,
+    "year1_infra_rpc_monitoring_accounting_usd": 30000,
+    "year2_operating_reserve_before_breakeven_usd": 160000,
+    "total_24m_capital_required_usd": 441000,
+    "prior_agent_claimed_initial_capital_usd": 15000
+  },
+  "correlated_insolvency_scenarios": [
+    {
+      "scenario": "Single-Venue Bad Debt: Morpho gtUSDCp suffers 25% bad debt (cbBTC flash crash)",
+      "affected_venues": [
+        "morpho_gtusdcp"
+      ],
+      "vault_principal_loss_pct": 10.0,
+      "instant_exit_liquidity_pct": 60.0,
+      "years_of_net_yield_erased_at_3pct": 3.33,
+      "quarantine_required": true
+    },
+    {
+      "scenario": "Dual-Venue Freeze: Morpho + Fluid simultaneously illiquid (100% util during panic)",
+      "affected_venues": [
+        "morpho_gtusdcp",
+        "fluid_fusdc"
+      ],
+      "vault_principal_loss_pct": 0.0,
+      "instant_exit_liquidity_pct": 19.0,
+      "max_atomic_exit_before_revert_usd": 9500000,
+      "quarantine_required": false
+    },
+    {
+      "scenario": "Correlated cbBTC/Coinbase Bridge Contagion (89.1% of gtUSDCp + Aave/Comp cbBTC markets)",
+      "affected_venues": [
+        "morpho_gtusdcp",
+        "aave_v3",
+        "compound_v3"
+      ],
+      "vault_principal_loss_pct": 16.0,
+      "instant_exit_liquidity_pct": 5.5,
+      "years_of_net_yield_erased_at_3pct": 5.33,
+      "quarantine_required": true
+    },
+    {
+      "scenario": "Total Single-Venue Exploit (100% loss on Fluid fUSDC at 30% cap / 17% deployed)",
+      "affected_venues": [
+        "fluid_fusdc"
+      ],
+      "vault_principal_loss_pct": 17.0,
+      "cap_worst_case_loss_pct": 30.0,
+      "instant_exit_liquidity_pct": 83.0,
+      "quarantine_required": true
+    },
+    {
+      "scenario": "USDC Depeg to $0.96 (SVB-style) + 50% Simultaneous Depositor Exit",
+      "affected_venues": [
+        "all_venues_peg_guard"
+      ],
+      "vault_principal_loss_pct": 0.0,
+      "usd_mtm_drawdown_pct": 4.0,
+      "deposits_paused_by_pegguard": true,
+      "withdrawals_remain_open": true,
+      "instant_exit_liquidity_pct": 84.7
+    }
+  ],
+  "outflow_shock_50pct": {
+    "starting_tvl_usd": 100000000,
+    "post_shock_tvl_usd": 50000000,
+    "starting_committed_opex_usd": 480000,
+    "post_shock_company_rev_base_usd": 106055,
+    "post_shock_annual_burn_usd": -373945,
+    "hwm_fee_lockout_note": "If outflows coincide with even a -1.5% bad-debt drawdown, HWM locks protocol fee revenue to $0 for ~6 months until share price recovers above prior HWM."
+  },
+  "probability_weighted_outcomes": {
+    "current_base_only_v1_8pct_fee": {
+      "outcomes": [
+        {
+          "state": "Stagnation (<$5M TVL, matches Yearn/Yo/Beefy Base peers)",
+          "prob": 0.65,
+          "3yr_net_usd": -380000
+        },
+        {
+          "state": "Niche Survival ($10M-$25M TVL, below AU break-even)",
+          "prob": 0.25,
+          "3yr_net_usd": -320000
+        },
+        {
+          "state": "Moderate Breakout ($50M TVL, Base compression drags APY)",
+          "prob": 0.08,
+          "3yr_net_usd": -450000
+        },
+        {
+          "state": "Tail Breakout ($150M+ via Coinbase/Partner deal)",
+          "prob": 0.02,
+          "3yr_net_usd": 150000
+        }
+      ],
+      "expected_3yr_net_usd": -360000,
+      "probability_of_profitability_pct": 2.0
+    },
+    "pivoted_multichain_b2b_institutional_5pct_or_saas": {
+      "outcomes": [
+        {
+          "state": "Fails to secure institutional/DAO B2B distribution",
+          "prob": 0.5,
+          "3yr_net_usd": -350000
+        },
+        {
+          "state": "Mid-Market B2B ($50M-$150M multi-chain + SaaS/white-label)",
+          "prob": 0.3,
+          "3yr_net_usd": 180000
+        },
+        {
+          "state": "Strong Institutional Mandate ($300M-$500M multi-chain)",
+          "prob": 0.15,
+          "3yr_net_usd": 1200000
+        },
+        {
+          "state": "Category Winner ($1B+ multi-chain)",
+          "prob": 0.05,
+          "3yr_net_usd": 4500000
+        }
+      ],
+      "expected_3yr_net_usd": 284000,
+      "probability_of_profitability_pct": 50.0
+    }
+  }
+}
